@@ -1,12 +1,12 @@
 /* =====================================================
-   LayerLab — Variant helpers + localStorage cart
+   NexusForge Studio — Variant helpers + localStorage cart
    ===================================================== */
 
 (function () {
   "use strict";
 
   const LL = window.LL;
-  const KEY = "layerlab:cart:v1";
+  const KEY = "NexusForge Studio:cart:v1";
 
   /* Variants --------------------------------------------- */
 

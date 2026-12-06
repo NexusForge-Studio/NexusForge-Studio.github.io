@@ -1,5 +1,5 @@
 /* =====================================================
-   LayerLab — Small shared helpers
+   NexusForge Studio — Small shared helpers
    ===================================================== */
 
 (function () {

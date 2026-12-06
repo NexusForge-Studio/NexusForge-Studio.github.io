@@ -1,5 +1,5 @@
 /* =====================================================
-   LayerLab — Reusable markup builders
+   NexusForge Studio — Reusable markup builders
    ===================================================== */
 
 (function () {

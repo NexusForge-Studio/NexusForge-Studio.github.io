@@ -1,5 +1,5 @@
 /* =====================================================
-   LayerLab — Bilingual copy (EN / BG)
+   NexusForge Studio — Bilingual copy (EN / BG)
    English markup is the source of truth. Bulgarian strings
    are applied on top of [data-i18n] nodes, or pulled through
    LL.i18n.t() when markup is generated in JavaScript.
@@ -10,7 +10,7 @@
 
   const LL = (window.LL = window.LL || {});
 
-  const STORAGE_KEY = "layerlab:lang";
+  const STORAGE_KEY = "NexusForge Studio:lang";
   const SUPPORTED = ["en", "bg"];
 
   const readStored = () => {
@@ -62,7 +62,7 @@
       shippingFlat: money(site.shippingFlat),
       leadTime: lead || site.leadTime || "",
       returns: returns || site.returnsWindow || "",
-      brand: site.brand || "LayerLab",
+      brand: site.brand || "NexusForge Studio",
       year: typeof LL.year === "function" ? LL.year() : new Date().getFullYear(),
     };
   };

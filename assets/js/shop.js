@@ -1,5 +1,5 @@
 /* =====================================================
-   LayerLab — Shop page: filter, search & sort
+   NexusForge Studio — Shop page: filter, search & sort
    ===================================================== */
 
 (function () {

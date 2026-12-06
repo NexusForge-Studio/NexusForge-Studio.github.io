@@ -1,5 +1,5 @@
 /* =====================================================
-   LayerLab — Bulgarian product catalogue overlay
+   NexusForge Studio — Bulgarian product catalogue overlay
    English strings in data/products.js stay canonical.
    This overlay is merged per slug and only read when the
    active language is Bulgarian.
@@ -12,8 +12,8 @@
   if (!i18n) return;
 
   const DETAIL_ALT = "Макро изглед на слоестите линии от печат";
-  const PACK_ALT = "Крафт опаковка на LayerLab";
-  const FARM_ALT = "Фермата за печат на LayerLab";
+  const PACK_ALT = "Крафт опаковка на NexusForge Studio";
+  const FARM_ALT = "Фермата за печат на NexusForge Studio";
 
   const COLOUR = {
     Ink: "Мастилено",

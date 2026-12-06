@@ -1,14 +1,14 @@
 /* =====================================================
-   LayerLab — Site configuration
+   NexusForge Studio — Site configuration
    Change your contact details, currency and shipping here.
    ===================================================== */
 
 window.SITE = {
-  brand: "LayerLab",
+  brand: "NexusForge Studio",
   tagline: "Made-to-order FDM printing",
 
   // Contact
-  email: "hello@layerlab.studio",
+  email: "hello@NexusForge Studio.studio",
   phone: "+31 6 1234 5678",
   phoneHref: "+31612345678",
   whatsapp: "31612345678", // digits only, international format

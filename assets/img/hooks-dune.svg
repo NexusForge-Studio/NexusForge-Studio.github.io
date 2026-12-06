@@ -98,7 +98,7 @@
     <path d="M344 658V874M456 658V874" stroke="#C4B8A5" stroke-width="2" stroke-dasharray="4 6" opacity="0.7"/>
     <g transform="translate(356 790)">
       <rect width="88" height="30" rx="6" fill="#D8FF4F"/>
-      <text x="44" y="20" fill="#12140F" font-family="'JetBrains Mono', monospace" font-size="10" letter-spacing="1.4" text-anchor="middle">LAYERLAB</text>
+      <text x="44" y="20" fill="#12140F" font-family="'JetBrains Mono', monospace" font-size="10" letter-spacing="1.4" text-anchor="middle">NexusForge Studio</text>
     </g>
   </g>
 

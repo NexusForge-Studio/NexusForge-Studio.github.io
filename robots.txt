@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 
 # Update the host below to your live domain before launch.
-Sitemap: https://layerlab.studio/sitemap.xml
+Sitemap: https://NexusForge Studio.studio/sitemap.xml

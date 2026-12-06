@@ -1,5 +1,5 @@
 /* =====================================================
-   LayerLab — Product catalogue
+   NexusForge Studio — Product catalogue
    This is the single source of truth for the storefront.
    Add a product here and it appears everywhere.
    ===================================================== */
@@ -69,7 +69,7 @@
       images: [
         { src: "assets/img/planter-hexa.svg", alt: "Terracotta Hexa Planter with a trailing plant" },
         { src: "assets/img/detail-layers.svg", alt: "Macro view of printed layer lines" },
-        { src: "assets/img/detail-packaging.svg", alt: "LayerLab kraft packaging" },
+        { src: "assets/img/detail-packaging.svg", alt: "NexusForge Studio kraft packaging" },
       ],
       highlights: [
         "Hidden water reservoir holds 180 ml",
@@ -135,7 +135,7 @@
       images: [
         { src: "assets/img/vase-ripple.svg", alt: "Sage Ripple Vase with a single stem" },
         { src: "assets/img/detail-layers.svg", alt: "Macro view of printed layer lines" },
-        { src: "assets/img/detail-packaging.svg", alt: "LayerLab kraft packaging" },
+        { src: "assets/img/detail-packaging.svg", alt: "NexusForge Studio kraft packaging" },
       ],
       highlights: [
         "Printed in one continuous spiral",
@@ -203,7 +203,7 @@
       images: [
         { src: "assets/img/shelf-arc.svg", alt: "Ink Arc Desk Shelf with a keyboard underneath" },
         { src: "assets/img/detail-layers.svg", alt: "Macro view of printed layer lines" },
-        { src: "assets/img/workshop.svg", alt: "LayerLab print farm" },
+        { src: "assets/img/workshop.svg", alt: "NexusForge Studio print farm" },
       ],
       highlights: [
         "60 cm span fits a 27-inch display",
@@ -265,7 +265,7 @@
       images: [
         { src: "assets/img/cable-clips.svg", alt: "Six black Tidy Cable Clips holding lime cables" },
         { src: "assets/img/detail-layers.svg", alt: "Macro view of printed layer lines" },
-        { src: "assets/img/detail-packaging.svg", alt: "LayerLab kraft packaging" },
+        { src: "assets/img/detail-packaging.svg", alt: "NexusForge Studio kraft packaging" },
       ],
       highlights: [
         "6 clips + 2 spare adhesive pads",
@@ -333,7 +333,7 @@
       images: [
         { src: "assets/img/controller-dock.svg", alt: "Controller Dock with a dark controller seated upright" },
         { src: "assets/img/detail-layers.svg", alt: "Macro view of printed layer lines" },
-        { src: "assets/img/workshop.svg", alt: "LayerLab print farm" },
+        { src: "assets/img/workshop.svg", alt: "NexusForge Studio print farm" },
       ],
       highlights: [
         "Fits PS5, Xbox and Switch Pro",
@@ -402,7 +402,7 @@
       images: [
         { src: "assets/img/dragon-lowpoly.svg", alt: "Lime low-poly dragon" },
         { src: "assets/img/detail-layers.svg", alt: "Macro view of printed layer lines" },
-        { src: "assets/img/detail-packaging.svg", alt: "LayerLab kraft packaging" },
+        { src: "assets/img/detail-packaging.svg", alt: "NexusForge Studio kraft packaging" },
       ],
       highlights: [
         "248 individual facets",
@@ -468,7 +468,7 @@
       images: [
         { src: "assets/img/hooks-dune.svg", alt: "Three terracotta Dune wall hooks holding a tote and keys" },
         { src: "assets/img/detail-layers.svg", alt: "Macro view of printed layer lines" },
-        { src: "assets/img/workshop.svg", alt: "LayerLab print farm" },
+        { src: "assets/img/workshop.svg", alt: "NexusForge Studio print farm" },
       ],
       highlights: [
         "Set of three hooks",
@@ -532,7 +532,7 @@
       images: [
         { src: "assets/img/moon-lamp.svg", alt: "Glowing Moon Lamp on a wooden base" },
         { src: "assets/img/detail-layers.svg", alt: "Macro view of printed layer lines" },
-        { src: "assets/img/detail-packaging.svg", alt: "LayerLab kraft packaging" },
+        { src: "assets/img/detail-packaging.svg", alt: "NexusForge Studio kraft packaging" },
       ],
       highlights: [
         "Warm white LED, dimmable",

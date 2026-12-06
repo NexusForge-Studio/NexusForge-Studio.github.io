@@ -1,4 +1,4 @@
-# LayerLab — static print-farm storefront
+# NexusForge Studio — static print-farm storefront
 
 A fast, backend-free storefront for a made-to-order FDM print studio. Product
 browsing, variants, a saved cart and an order-request flow (email / WhatsApp)
@@ -21,7 +21,7 @@ all run in the browser — no server, no payment provider, no build step.
 ## How ordering works
 
 There is no checkout and no payment. A cart is stored in your visitors' browser
-(`localStorage`, key `layerlab:cart:v1`). On `cart.html` the order is turned into
+(`localStorage`, key `NexusForge Studio:cart:v1`). On `cart.html` the order is turned into
 a pre-filled email or WhatsApp message; you reply with availability, shipping
 and an invoice. The cart is not cleared automatically, so it survives reloads
 and return visits.
@@ -74,7 +74,7 @@ shipping over €60, flat €4.90, plus free studio pickup.
 
 The storefront is bilingual. English is the source of truth in the markup; a
 Bulgarian layer sits on top and can be switched at any time from the **header**
-or the **footer**. The choice is saved in `localStorage` (`layerlab:lang`) and
+or the **footer**. The choice is saved in `localStorage` (`NexusForge Studio:lang`) and
 restored on the next page, and `<html lang>` plus the page title/description are
 updated on every switch. Prices stay in EUR — only the copy changes.
 
@@ -137,5 +137,5 @@ python -m http.server
 - No build tools, no dependencies, no framework. Classic scripts in load order:
   `config → utils → data/products → i18n → data/i18n-pages → data/i18n-products → cart → components → ui → page`.
 - Respects `prefers-reduced-motion` and keeps keyboard focus visible.
-- Content is illustrative (LayerLab is a placeholder brand). Replace the
+- Content is illustrative (NexusForge Studio is a placeholder brand). Replace the
   placeholder email, phone and WhatsApp number in `config.js` before launch.

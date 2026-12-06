@@ -1,5 +1,5 @@
 /* =====================================================
-   LayerLab — Dynamic product page
+   NexusForge Studio — Dynamic product page
    ===================================================== */
 
 (function () {

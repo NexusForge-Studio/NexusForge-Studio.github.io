@@ -1,5 +1,5 @@
 /* =====================================================
-   LayerLab — Shared UI: header, footer, dialogs, toasts
+   NexusForge Studio — Shared UI: header, footer, dialogs, toasts
    ===================================================== */
 
 (function () {

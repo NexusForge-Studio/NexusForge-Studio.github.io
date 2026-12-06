@@ -44,7 +44,7 @@
   <ellipse cx="400" cy="776" rx="206" ry="40" fill="#2A2F24"/>
   <ellipse cx="400" cy="772" rx="164" ry="28" fill="#1B1E17"/>
   <ellipse cx="400" cy="772" rx="164" ry="28" stroke="#454C3B" stroke-width="2"/>
-  <text x="400" y="782" fill="#D8FF4F" font-family="'JetBrains Mono', monospace" font-size="11" letter-spacing="4" text-anchor="middle" opacity="0.85">LAYERLAB / 05</text>
+  <text x="400" y="782" fill="#D8FF4F" font-family="'JetBrains Mono', monospace" font-size="11" letter-spacing="4" text-anchor="middle" opacity="0.85">NexusForge Studio / 05</text>
 
   <!-- controller shadow -->
   <ellipse cx="400" cy="706" rx="140" ry="26" fill="#000" opacity="0.5" filter="url(#soft)"/>
