@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#E2EAD8"/>
+      <stop offset="1" stop-color="#D3DFC6"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.7" cy="0.2" r="0.7">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="50" height="50" patternUnits="userSpaceOnUse">
+      <path d="M50 0H0V50" stroke="#33402C" stroke-opacity="0.09" stroke-width="1"/>
+    </pattern>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="22"/>
+    </filter>
+    <linearGradient id="faceLeft" x1="0" y1="0" x2="1" y2="0.6">
+      <stop offset="0" stop-color="#A95436"/>
+      <stop offset="1" stop-color="#C06A49"/>
+    </linearGradient>
+    <linearGradient id="faceRight" x1="0" y1="0" x2="1" y2="0.4">
+      <stop offset="0" stop-color="#CE7C59"/>
+      <stop offset="1" stop-color="#B96243"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <rect width="800" height="1000" fill="url(#grid)"/>
+  <rect width="800" height="1000" fill="url(#glow)"/>
+
+  <!-- soft ground shadow -->
+  <ellipse cx="402" cy="792" rx="235" ry="46" fill="#2C3525" opacity="0.28" filter="url(#blur)"/>
+
+  <!-- plant -->
+  <g stroke="#4E6B40" stroke-width="7" stroke-linecap="round">
+    <path d="M400 470C392 400 382 340 368 262"/>
+    <path d="M400 470C352 420 318 388 286 336"/>
+    <path d="M400 470C448 420 486 384 520 330"/>
+  </g>
+  <g>
+    <path d="M400 452C362 416 342 376 332 334C372 354 396 396 400 452Z" fill="#6F8A5C"/>
+    <path d="M400 452C438 414 462 370 472 328C432 348 406 394 400 452Z" fill="#59744A"/>
+    <path d="M378 352C344 330 326 290 328 256C362 278 384 310 378 352Z" fill="#7E9A6A"/>
+    <path d="M383 280C364 244 366 206 384 174C404 206 408 246 383 280Z" fill="#5F7A4C"/>
+    <path d="M402 456C436 438 476 430 512 434C478 458 438 466 402 456Z" fill="#6C8757"/>
+    <path d="M396 262C382 224 388 184 404 152C416 188 412 228 396 262Z" fill="#829E6D"/>
+    <path d="M415 400C452 392 482 368 500 340C462 350 432 370 415 400Z" fill="#4E6B40" opacity="0.85"/>
+    <g stroke="#3F5734" stroke-width="2.5" stroke-linecap="round" opacity="0.45">
+      <path d="M392 428C382 386 372 356 352 336"/>
+      <path d="M410 424C430 384 446 356 462 340"/>
+      <path d="M390 300C382 270 380 240 386 210"/>
+    </g>
+  </g>
+
+  <!-- planter body -->
+  <path d="M245 440L400 500V770L280 725V440Z" fill="url(#faceLeft)"/>
+  <path d="M555 440L400 500V770L520 725V440Z" fill="url(#faceRight)"/>
+  <path d="M245 440L400 500L555 440L520 725L400 770L280 725Z" fill="none" stroke="#6E3925" stroke-opacity="0.28" stroke-width="2"/>
+  <g stroke="#6E3925" stroke-opacity="0.22" stroke-width="2">
+    <path d="M280 725L245 440"/>
+    <path d="M520 725L555 440"/>
+    <path d="M400 500V770"/>
+    <path d="M322 470V744" opacity="0.55"/>
+    <path d="M478 470V744" opacity="0.55"/>
+  </g>
+  <g fill="#F5C5AC" opacity="0.16">
+    <path d="M258 450L322 474V738L286 714Z"/>
+    <path d="M542 450L478 474V738L514 714Z"/>
+  </g>
+  <!-- layer lines -->
+  <g stroke="#6E3925" stroke-opacity="0.12" stroke-width="1.5">
+    <path d="M279 690L399 737L521 690"/>
+    <path d="M272 642L398 694L528 642"/>
+    <path d="M266 592L398 648L536 592"/>
+    <path d="M259 542L398 602L543 540"/>
+    <path d="M252 492L397 556L549 490"/>
+  </g>
+
+  <!-- rim -->
+  <path d="M400 288L558 348L558 442L400 502L242 442L242 348Z" fill="#D68E68"/>
+  <path d="M400 288L558 348L558 442L400 502L242 442L242 348Z" fill="none" stroke="#8F4E33" stroke-opacity="0.35" stroke-width="2"/>
+  <path d="M400 322L522 366L522 426L400 472L278 426L278 366Z" fill="#4B2D20"/>
+  <path d="M400 322L522 366L522 426L400 472L278 426L278 366Z" fill="none" stroke="#2F1A10" stroke-opacity="0.6" stroke-width="4"/>
+  <path d="M400 334L506 370L506 418L400 456L294 418L294 370Z" fill="#332016"/>
+  <g stroke="#8F4E33" stroke-opacity="0.25" stroke-width="1.5">
+    <path d="M400 288V322"/>
+    <path d="M558 348L522 366"/>
+    <path d="M558 442L522 426"/>
+    <path d="M400 502L400 472"/>
+    <path d="M242 442L278 426"/>
+    <path d="M242 348L278 366"/>
+  </g>
+
+  <!-- technical marks -->
+  <g stroke="#33402C" stroke-opacity="0.55" stroke-width="1.5">
+    <path d="M62 128V62H128"/>
+    <path d="M738 872V938H672"/>
+    <path d="M680 348H708M680 770H708M694 348V770"/>
+    <path d="M688 348L694 340L700 348M688 770L694 778L700 770"/>
+  </g>
+  <g fill="#33402C" font-family="'JetBrains Mono', monospace">
+    <text x="62" y="892" font-size="19" letter-spacing="3">HEXA PLANTER</text>
+    <text x="62" y="924" font-size="14" letter-spacing="2" opacity="0.65">MATTE PLA+ / 0.2 MM</text>
+    <text x="718" y="566" font-size="13" letter-spacing="2" opacity="0.65" transform="rotate(90 718 566)">270 MM</text>
+    <text x="700" y="92" font-size="16" letter-spacing="2" text-anchor="middle">01</text>
+    <text x="62" y="164" font-size="12" letter-spacing="2" opacity="0.6">FDM / PRINTED TO ORDER</text>
+  </g>
+  <circle cx="700" cy="78" r="30" stroke="#33402C" stroke-opacity="0.5" stroke-width="1.5"/>
+</svg>

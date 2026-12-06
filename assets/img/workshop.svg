@@ -1,0 +1,186 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#EDE7DC"/>
+      <stop offset="1" stop-color="#E2DACD"/>
+    </linearGradient>
+    <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M60 0H0V60" stroke="#2C2F26" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+    <pattern id="peg" width="34" height="34" patternUnits="userSpaceOnUse">
+      <circle cx="17" cy="17" r="1.8" fill="#A89C88" opacity="0.55"/>
+    </pattern>
+    <radialGradient id="lamp" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FFE9B0" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#FFE9B0" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="base" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#33382C"/>
+      <stop offset="1" stop-color="#1E221A"/>
+    </linearGradient>
+    <filter id="blur" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="20"/>
+    </filter>
+    <filter id="soft" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+
+    <g id="printer">
+      <!-- frame -->
+      <rect x="20" y="0" width="16" height="360" fill="#3B4133"/>
+      <rect x="280" y="0" width="16" height="360" fill="#4A5240"/>
+      <rect x="20" y="0" width="276" height="16" fill="#4A5240"/>
+      <rect x="20" y="344" width="276" height="16" fill="#2B2F25"/>
+      <rect x="36" y="16" width="248" height="328" fill="none" stroke="#596148" stroke-opacity="0.25" stroke-width="1.5"/>
+      <!-- z rods -->
+      <rect x="50" y="40" width="5" height="270" fill="#7A8368" opacity="0.6"/>
+      <rect x="261" y="40" width="5" height="270" fill="#7A8368" opacity="0.6"/>
+      <!-- gantry -->
+      <rect x="44" y="132" width="228" height="12" rx="3" fill="#4E5542"/>
+      <rect x="110" y="144" width="86" height="54" rx="8" fill="#23271F"/>
+      <rect x="120" y="154" width="66" height="18" rx="4" fill="#383E2E"/>
+      <path d="M148 198H158L154 214L150 214Z" fill="#B9C0A6"/>
+      <circle cx="184" cy="162" r="4" fill="#D8FF4F"/>
+      <!-- bed -->
+      <rect x="45" y="300" width="226" height="14" rx="3" fill="#4E5542"/>
+      <rect x="45" y="314" width="226" height="8" rx="2" fill="#2E3327"/>
+      <path d="M70 322V344M246 322V344" stroke="#3B4133" stroke-width="8"/>
+      <!-- base -->
+      <rect x="0" y="360" width="316" height="100" rx="12" fill="url(#base)"/>
+      <rect x="16" y="374" width="284" height="72" rx="8" fill="none" stroke="#596148" stroke-opacity="0.35" stroke-width="1.5"/>
+      <rect x="196" y="394" width="80" height="34" rx="5" fill="#12140F"/>
+      <rect x="204" y="402" width="64" height="18" rx="2" fill="#D8FF4F" opacity="0.9"/>
+      <circle cx="44" cy="410" r="9" fill="#12140F" stroke="#596148"/>
+      <circle cx="70" cy="410" r="9" fill="#12140F" stroke="#596148"/>
+    </g>
+  </defs>
+
+  <rect width="1600" height="1000" fill="url(#bg)"/>
+  <rect width="1600" height="1000" fill="url(#grid)"/>
+
+  <!-- pegboard -->
+  <rect x="0" y="58" width="1600" height="560" fill="#E5DED1"/>
+  <rect x="0" y="58" width="1600" height="560" fill="url(#peg)"/>
+  <rect x="0" y="600" width="1600" height="10" fill="#CEC4B3"/>
+  <rect x="0" y="610" width="1600" height="18" fill="#DCD4C6"/>
+
+  <!-- lamps -->
+  <g>
+    <g stroke="#2C2F26" stroke-width="3">
+      <path d="M240 0V100M800 0V100M1360 0V100"/>
+    </g>
+    <circle cx="240" cy="138" r="90" fill="url(#lamp)"/>
+    <circle cx="800" cy="138" r="90" fill="url(#lamp)"/>
+    <circle cx="1360" cy="138" r="90" fill="url(#lamp)"/>
+    <path d="M206 100H274L262 138H218Z" fill="#2C2F26"/>
+    <path d="M766 100H834L822 138H778Z" fill="#2C2F26"/>
+    <path d="M1326 100H1394L1382 138H1338Z" fill="#2C2F26"/>
+    <ellipse cx="240" cy="140" rx="20" ry="6" fill="#FFE9B0"/>
+    <ellipse cx="800" cy="140" rx="20" ry="6" fill="#FFE9B0"/>
+    <ellipse cx="1360" cy="140" rx="20" ry="6" fill="#FFE9B0"/>
+  </g>
+
+  <!-- wall spools -->
+  <g opacity="0.9">
+    <g transform="translate(120 250)">
+      <circle r="42" fill="#BD6B4B"/>
+      <circle r="20" fill="#E5DED1"/>
+      <circle r="7" fill="#2C2F26"/>
+    </g>
+    <g transform="translate(292 250)">
+      <circle r="42" fill="#A9B79A"/>
+      <circle r="20" fill="#E5DED1"/>
+      <circle r="7" fill="#2C2F26"/>
+    </g>
+    <g transform="translate(1308 250)">
+      <circle r="42" fill="#2C2F26"/>
+      <circle r="20" fill="#E5DED1"/>
+      <circle r="7" fill="#2C2F26"/>
+    </g>
+    <g transform="translate(1480 250)">
+      <circle r="42" fill="#D8FF4F"/>
+      <circle r="20" fill="#E5DED1"/>
+      <circle r="7" fill="#2C2F26"/>
+    </g>
+  </g>
+
+  <!-- shadows -->
+  <ellipse cx="310" cy="805" rx="190" ry="22" fill="#6A5A44" opacity="0.2" filter="url(#blur)"/>
+  <ellipse cx="800" cy="805" rx="190" ry="22" fill="#6A5A44" opacity="0.2" filter="url(#blur)"/>
+  <ellipse cx="1290" cy="805" rx="190" ry="22" fill="#6A5A44" opacity="0.2" filter="url(#blur)"/>
+
+  <!-- printers -->
+  <g transform="translate(150 330)">
+    <use href="#printer"/>
+    <g>
+      <circle cx="158" cy="-58" r="56" fill="#BD6B4B"/>
+      <circle cx="158" cy="-58" r="37" fill="none" stroke="#8F4E33" stroke-opacity="0.5" stroke-width="2"/>
+      <circle cx="158" cy="-58" r="18" fill="#EAE4D9"/>
+      <circle cx="158" cy="-58" r="6" fill="#2C2F26"/>
+      <path d="M158 2C158 60 150 100 154 150" stroke="#BD6B4B" stroke-width="4" fill="none"/>
+      <path d="M160 250L178 250L172 298H166Z" fill="#D8FF4F"/>
+    </g>
+  </g>
+  <g transform="translate(642 330)">
+    <use href="#printer"/>
+    <g>
+      <circle cx="158" cy="-58" r="56" fill="#A9B79A"/>
+      <circle cx="158" cy="-58" r="37" fill="none" stroke="#7D9070" stroke-opacity="0.5" stroke-width="2"/>
+      <circle cx="158" cy="-58" r="18" fill="#EAE4D9"/>
+      <circle cx="158" cy="-58" r="6" fill="#2C2F26"/>
+      <path d="M158 2C158 60 166 100 162 150" stroke="#A9B79A" stroke-width="4" fill="none"/>
+      <path d="M146 298V250H162V262H174V298Z" fill="#BD6B4B"/>
+    </g>
+  </g>
+  <g transform="translate(1134 330)">
+    <use href="#printer"/>
+    <g>
+      <circle cx="158" cy="-58" r="56" fill="#D8FF4F"/>
+      <circle cx="158" cy="-58" r="37" fill="none" stroke="#9BC427" stroke-opacity="0.55" stroke-width="2"/>
+      <circle cx="158" cy="-58" r="18" fill="#EAE4D9"/>
+      <circle cx="158" cy="-58" r="6" fill="#2C2F26"/>
+      <path d="M158 2C158 60 150 100 154 150" stroke="#C2EE2B" stroke-width="4" fill="none"/>
+      <path d="M150 298L166 298L170 270L174 298H184L176 250H160Z" fill="#2C2F26"/>
+    </g>
+  </g>
+
+  <!-- print status chips -->
+  <g transform="translate(228 404)">
+    <rect width="132" height="30" rx="15" fill="#D8FF4F"/>
+    <circle cx="18" cy="15" r="4" fill="#12140F"/>
+    <text x="30" y="19" fill="#12140F" font-family="'JetBrains Mono', monospace" font-size="10" letter-spacing="1.4">PRINTING</text>
+  </g>
+  <g transform="translate(720 404)">
+    <rect width="132" height="30" rx="15" fill="#12140F"/>
+    <circle cx="18" cy="15" r="4" fill="#D8FF4F"/>
+    <text x="30" y="19" fill="#F4F1EA" font-family="'JetBrains Mono', monospace" font-size="10" letter-spacing="1.4">PRINTING</text>
+  </g>
+  <g transform="translate(1212 404)">
+    <rect width="132" height="30" rx="15" fill="#D8FF4F"/>
+    <circle cx="18" cy="15" r="4" fill="#12140F"/>
+    <text x="30" y="19" fill="#12140F" font-family="'JetBrains Mono', monospace" font-size="10" letter-spacing="1.4">PRINTING</text>
+  </g>
+
+  <!-- bench -->
+  <rect x="0" y="790" width="1600" height="30" fill="#C9BFAD"/>
+  <rect x="0" y="820" width="1600" height="62" fill="#B5A995"/>
+  <rect x="0" y="882" width="1600" height="10" fill="#9C907C"/>
+  <rect x="60" y="882" width="26" height="108" fill="#A39682"/>
+  <rect x="1514" y="882" width="26" height="108" fill="#A39682"/>
+  <rect x="60" y="960" width="1480" height="16" fill="#8D816E"/>
+
+  <!-- floor -->
+  <rect x="0" y="892" width="1600" height="108" fill="#DED7CA"/>
+  <rect x="0" y="892" width="1600" height="108" fill="url(#grid)"/>
+
+  <!-- labels -->
+  <g fill="#2C2F26" font-family="'JetBrains Mono', monospace">
+    <text x="70" y="936" font-size="22" letter-spacing="4">THE FARM</text>
+    <text x="70" y="964" font-size="13" letter-spacing="2" opacity="0.6">12 PRINTERS / ONE MAKER / PRINTED TO ORDER</text>
+    <text x="1530" y="86" font-size="13" letter-spacing="2" text-anchor="end" opacity="0.55">EST. 2021 — EUROPE</text>
+  </g>
+  <g transform="translate(1210 840)">
+    <rect width="170" height="34" rx="17" fill="#BD6B4B"/>
+    <text x="85" y="22" fill="#FFF7F1" font-family="'JetBrains Mono', monospace" font-size="11" letter-spacing="1.6" text-anchor="middle">SMALL BATCH</text>
+  </g>
+</svg>

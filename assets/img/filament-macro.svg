@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F2EDE4"/>
+      <stop offset="1" stop-color="#E7DFD2"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.15" r="0.75">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M60 0H0V60" stroke="#5A3A2B" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+    <filter id="blur" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="24"/>
+    </filter>
+    <filter id="soft" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="1000" fill="url(#bg)"/>
+  <rect width="1600" height="1000" fill="url(#grid)"/>
+  <rect width="1600" height="1000" fill="url(#glow)"/>
+
+  <ellipse cx="760" cy="820" rx="620" ry="70" fill="#7A6350" opacity="0.2" filter="url(#blur)"/>
+
+  <!-- loose filament -->
+  <g stroke-linecap="round" fill="none">
+    <path d="M486 560C600 760 670 780 780 700" stroke="#BD6B4B" stroke-width="7"/>
+    <path d="M910 640C980 780 1060 760 1120 680" stroke="#A9B79A" stroke-width="7"/>
+    <path d="M1030 400C1080 300 1160 300 1220 370" stroke="#2C2F26" stroke-width="7"/>
+    <path d="M1360 700C1440 780 1510 750 1540 680" stroke="#D8FF4F" stroke-width="7"/>
+  </g>
+
+  <!-- spool 1 -->
+  <g>
+    <ellipse cx="318" cy="800" rx="210" ry="34" fill="#7A6350" opacity="0.22" filter="url(#blur)"/>
+    <circle cx="290" cy="520" r="224" fill="#8F4E33"/>
+    <circle cx="308" cy="500" r="224" fill="#BD6B4B"/>
+    <circle cx="308" cy="500" r="170" fill="#A9553A"/>
+    <g stroke="#E3A78A" stroke-opacity="0.35" stroke-width="3" fill="none">
+      <circle cx="308" cy="500" r="206"/>
+      <circle cx="308" cy="500" r="188"/>
+      <circle cx="308" cy="500" r="152"/>
+      <circle cx="308" cy="500" r="134"/>
+    </g>
+    <circle cx="308" cy="500" r="112" fill="#BD6B4B"/>
+    <circle cx="308" cy="500" r="42" fill="#EDE7DC"/>
+    <circle cx="308" cy="500" r="42" stroke="#8F4E33" stroke-width="3"/>
+    <path d="M308 500L500 430" stroke="#8F4E33" stroke-width="4" opacity="0.4"/>
+  </g>
+
+  <!-- spool 2 -->
+  <g>
+    <ellipse cx="764" cy="812" rx="238" ry="38" fill="#7A6350" opacity="0.22" filter="url(#blur)"/>
+    <circle cx="734" cy="540" r="250" fill="#7D9070"/>
+    <circle cx="756" cy="516" r="250" fill="#A9B79A"/>
+    <circle cx="756" cy="516" r="190" fill="#92A382"/>
+    <g stroke="#E7EFD9" stroke-opacity="0.4" stroke-width="3" fill="none">
+      <circle cx="756" cy="516" r="230"/>
+      <circle cx="756" cy="516" r="210"/>
+      <circle cx="756" cy="516" r="170"/>
+      <circle cx="756" cy="516" r="150"/>
+    </g>
+    <circle cx="756" cy="516" r="126" fill="#A9B79A"/>
+    <circle cx="756" cy="516" r="46" fill="#EDE7DC"/>
+    <circle cx="756" cy="516" r="46" stroke="#7D9070" stroke-width="3"/>
+    <path d="M756 516L946 470" stroke="#6F8262" stroke-width="4" opacity="0.35"/>
+  </g>
+
+  <!-- spool 3 -->
+  <g>
+    <ellipse cx="1196" cy="810" rx="220" ry="36" fill="#7A6350" opacity="0.22" filter="url(#blur)"/>
+    <circle cx="1168" cy="532" r="232" fill="#0D0F0B"/>
+    <circle cx="1190" cy="510" r="232" fill="#2C2F26"/>
+    <circle cx="1190" cy="510" r="177" fill="#21251D"/>
+    <g stroke="#5B634F" stroke-opacity="0.55" stroke-width="3" fill="none">
+      <circle cx="1190" cy="510" r="213"/>
+      <circle cx="1190" cy="510" r="194"/>
+      <circle cx="1190" cy="510" r="158"/>
+      <circle cx="1190" cy="510" r="139"/>
+    </g>
+    <circle cx="1190" cy="510" r="116" fill="#2C2F26"/>
+    <circle cx="1190" cy="510" r="44" fill="#EDE7DC"/>
+    <circle cx="1190" cy="510" r="44" stroke="#596148" stroke-width="3"/>
+    <path d="M1190 510L1370 452" stroke="#596148" stroke-width="4" opacity="0.5"/>
+  </g>
+
+  <!-- spool 4 -->
+  <g>
+    <ellipse cx="1462" cy="810" rx="170" ry="30" fill="#7A6350" opacity="0.22" filter="url(#blur)"/>
+    <circle cx="1440" cy="600" r="180" fill="#9BC427"/>
+    <circle cx="1462" cy="578" r="180" fill="#D8FF4F"/>
+    <circle cx="1462" cy="578" r="136" fill="#C2EE2B"/>
+    <g stroke="#F4FFC7" stroke-opacity="0.55" stroke-width="2.5" fill="none">
+      <circle cx="1462" cy="578" r="164"/>
+      <circle cx="1462" cy="578" r="149"/>
+      <circle cx="1462" cy="578" r="120"/>
+      <circle cx="1462" cy="578" r="105"/>
+    </g>
+    <circle cx="1462" cy="578" r="86" fill="#D8FF4F"/>
+    <circle cx="1462" cy="578" r="33" fill="#EDE7DC"/>
+    <circle cx="1462" cy="578" r="33" stroke="#9BC427" stroke-width="3"/>
+  </g>
+
+  <!-- labels -->
+  <g fill="#4C3125" font-family="'JetBrains Mono', monospace">
+    <text x="70" y="908" font-size="22" letter-spacing="4">MATERIALS</text>
+    <text x="70" y="940" font-size="13" letter-spacing="2" opacity="0.6">PLA+ / PETG / TPU / RECYCLED — TANGIBLE QUALITY</text>
+    <text x="1530" y="80" font-size="13" letter-spacing="2" text-anchor="end" opacity="0.55">STOCKED IN 14 COLOURS</text>
+  </g>
+
+  <g stroke="#5A3A2B" stroke-opacity="0.45" stroke-width="1.5">
+    <path d="M70 140V70H140"/>
+    <path d="M1530 920V990H1460"/>
+  </g>
+
+  <g transform="translate(1160 80)">
+    <rect width="170" height="34" rx="17" fill="#BD6B4B"/>
+    <text x="85" y="22" fill="#FFF7F1" font-family="'JetBrains Mono', monospace" font-size="11" letter-spacing="1.6" text-anchor="middle">SPOOLED IN-HOUSE</text>
+  </g>
+</svg>

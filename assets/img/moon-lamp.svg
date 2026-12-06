@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" fill="none">
+  <defs>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FFD98A" stop-opacity="0.4"/>
+      <stop offset="0.5" stop-color="#FFD98A" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#FFD98A" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="moon" cx="0.38" cy="0.32" r="0.78">
+      <stop offset="0" stop-color="#FFFCEC"/>
+      <stop offset="0.55" stop-color="#F4E6BE"/>
+      <stop offset="1" stop-color="#C7AD75"/>
+    </radialGradient>
+    <radialGradient id="shade" cx="0.72" cy="0.8" r="0.7">
+      <stop offset="0" stop-color="#6B4B15" stop-opacity="0.35"/>
+      <stop offset="0.6" stop-color="#6B4B15" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#6B4B15" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="50" height="50" patternUnits="userSpaceOnUse">
+      <path d="M50 0H0V50" stroke="#D8FF4F" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+    <clipPath id="sphereClip">
+      <circle cx="400" cy="468" r="192"/>
+    </clipPath>
+    <filter id="blur" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="1000" fill="#10120E"/>
+  <rect width="800" height="1000" fill="url(#grid)"/>
+  <circle cx="400" cy="468" r="330" fill="url(#glow)"/>
+
+  <!-- stars -->
+  <g fill="#F4F1EA">
+    <circle cx="130" cy="230" r="1.5" opacity="0.5"/>
+    <circle cx="670" cy="190" r="2" opacity="0.4"/>
+    <circle cx="720" cy="360" r="1.5" opacity="0.35"/>
+    <circle cx="170" cy="610" r="1.5" opacity="0.3"/>
+    <circle cx="590" cy="110" r="1.2" opacity="0.45"/>
+  </g>
+
+  <!-- table shadow -->
+  <ellipse cx="400" cy="842" rx="230" ry="30" fill="#000" opacity="0.6" filter="url(#blur)"/>
+
+  <!-- base -->
+  <ellipse cx="400" cy="836" rx="164" ry="32" fill="#5C3F22"/>
+  <ellipse cx="400" cy="828" rx="164" ry="32" fill="#8A6239"/>
+  <ellipse cx="400" cy="824" rx="128" ry="23" fill="#A87B49" opacity="0.55"/>
+  <path d="M342 760H458V792H342Z" fill="#6F4E2E"/>
+  <path d="M356 760H444V775H356Z" fill="#946A3F"/>
+  <ellipse cx="400" cy="760" rx="58" ry="12" fill="#B38754"/>
+  <ellipse cx="400" cy="758" rx="35" ry="7" fill="#D2AF74" opacity="0.6"/>
+
+  <!-- moon -->
+  <circle cx="400" cy="468" r="192" fill="url(#moon)"/>
+  <g clip-path="url(#sphereClip)">
+    <circle cx="400" cy="468" r="192" fill="url(#shade)"/>
+    <g fill="#A98A52" opacity="0.24">
+      <circle cx="338" cy="386" r="34"/>
+      <circle cx="470" cy="416" r="22"/>
+      <circle cx="430" cy="532" r="42"/>
+      <circle cx="318" cy="520" r="18"/>
+      <circle cx="502" cy="560" r="14"/>
+      <circle cx="390" cy="330" r="16"/>
+      <circle cx="520" cy="340" r="10"/>
+      <circle cx="356" cy="592" r="20"/>
+      <circle cx="462" cy="606" r="9"/>
+    </g>
+    <g fill="#FFF4CE" opacity="0.28">
+      <circle cx="328" cy="376" r="24"/>
+      <circle cx="458" cy="408" r="13"/>
+      <circle cx="416" cy="518" r="28"/>
+      <circle cx="306" cy="514" r="10"/>
+      <circle cx="386" cy="324" r="9"/>
+      <circle cx="346" cy="582" r="12"/>
+    </g>
+    <g fill="#8B6D3C" opacity="0.3">
+      <circle cx="344" cy="398" r="9"/>
+      <circle cx="480" cy="424" r="7"/>
+      <circle cx="442" cy="548" r="11"/>
+      <circle cx="368" cy="604" r="7"/>
+    </g>
+    <circle cx="400" cy="468" r="192" stroke="#7E6234" stroke-opacity="0.25" stroke-width="2"/>
+  </g>
+
+  <!-- light halo -->
+  <circle cx="400" cy="468" r="208" stroke="#FFE6A9" stroke-opacity="0.22" stroke-width="1.5"/>
+
+  <!-- callout -->
+  <g stroke="#D8FF4F" stroke-opacity="0.5" stroke-width="1.5">
+    <path d="M62 132V62H132"/>
+    <path d="M738 868V938H668"/>
+    <path d="M582 560L660 624V700"/>
+    <circle cx="582" cy="560" r="3.5" fill="#D8FF4F" stroke="none"/>
+  </g>
+  <text x="660" y="716" fill="#D8FF4F" font-family="'JetBrains Mono', monospace" font-size="12" letter-spacing="2" opacity="0.65" text-anchor="end">DIMMABLE</text>
+
+  <!-- labels -->
+  <g fill="#F4F1EA" font-family="'JetBrains Mono', monospace">
+    <text x="62" y="888" font-size="19" letter-spacing="3">MOON LAMP</text>
+    <text x="62" y="920" font-size="14" letter-spacing="2" opacity="0.5">WARM WHITE LED / 15 CM / PLA</text>
+    <text x="700" y="92" font-size="16" letter-spacing="2" text-anchor="middle">08</text>
+    <text x="62" y="168" font-size="12" letter-spacing="2" opacity="0.5">LITHOPHANE SURFACE / USB-C</text>
+  </g>
+  <circle cx="700" cy="78" r="30" stroke="#D8FF4F" stroke-opacity="0.4" stroke-width="1.5"/>
+  <g transform="translate(62 820)">
+    <rect width="150" height="34" rx="17" fill="#D8FF4F"/>
+    <text x="75" y="22" fill="#12140F" font-family="'JetBrains Mono', monospace" font-size="11" letter-spacing="1.6" text-anchor="middle">GLOWS WARM</text>
+  </g>
+</svg>

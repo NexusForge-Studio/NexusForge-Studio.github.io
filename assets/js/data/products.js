@@ -1,0 +1,579 @@
+/* =====================================================
+   LayerLab — Product catalogue
+   This is the single source of truth for the storefront.
+   Add a product here and it appears everywhere.
+   ===================================================== */
+
+(function () {
+  "use strict";
+
+  const COLOR_INK = { label: "Ink", hex: "#12140F" };
+  const COLOR_BONE = { label: "Bone", hex: "#ECE7DD" };
+  const COLOR_TERRA = { label: "Terracotta", hex: "#BD6B4B" };
+  const COLOR_SAGE = { label: "Sage", hex: "#A9B79A" };
+  const COLOR_LIME = { label: "Lime", hex: "#D8FF4F" };
+
+  const colour = (values) => ({
+    name: "Colour",
+    type: "swatch",
+    values,
+  });
+
+  const size = (values) => ({
+    name: "Size",
+    type: "pill",
+    values,
+  });
+
+  const finish = (values) => ({
+    name: "Finish",
+    type: "pill",
+    values,
+  });
+
+  window.PRODUCTS = [
+    {
+      slug: "hexa-planter",
+      title: "Hexa Planter",
+      category: "Home",
+      price: 34,
+      compareAt: 39,
+      rating: 4.9,
+      reviewCount: 128,
+      stock: 14,
+      featured: true,
+      badge: "Best seller",
+      short: "A faceted, self-watering planter that keeps herbs happy and windowsills tidy.",
+      description: [
+        "The Hexa Planter is built from six tapered faces that catch the light differently through the day. It prints as a single piece with a hidden reservoir, so your herbs drink from below and the top soil stays dry.",
+        "We print each one in matte PLA+ at 0.2 mm layers, then hand-check the rim and base before it leaves the farm. It is designed to live on a kitchen sill, a desk corner or a shelf that needs a little green.",
+      ],
+      options: [
+        colour([
+          { ...COLOR_TERRA, price: 0 },
+          { ...COLOR_BONE, price: 0 },
+          { ...COLOR_SAGE, price: 0 },
+          { ...COLOR_INK, price: 2 },
+          { ...COLOR_LIME, price: 2 },
+        ]),
+        size([
+          { label: "Small · 12 cm", value: "small", price: 0 },
+          { label: "Medium · 16 cm", value: "medium", price: 6 },
+          { label: "Large · 20 cm", value: "large", price: 12 },
+        ]),
+      ],
+      soldOut: [
+        ["Ink", "Small"],
+        ["Lime", "Large"],
+      ],
+      images: [
+        { src: "assets/img/planter-hexa.svg", alt: "Terracotta Hexa Planter with a trailing plant" },
+        { src: "assets/img/detail-layers.svg", alt: "Macro view of printed layer lines" },
+        { src: "assets/img/detail-packaging.svg", alt: "LayerLab kraft packaging" },
+      ],
+      highlights: [
+        "Hidden water reservoir holds 180 ml",
+        "Drainage grate printed into the base",
+        "Matte, fingerprint-resistant surface",
+        "Fits a 9 cm nursery pot",
+      ],
+      specs: [
+        ["Material", "PLA+ (plant-based)"],
+        ["Layer height", "0.2 mm"],
+        ["Wall count", "3 perimeters"],
+        ["Weight", "310 g"],
+        ["Reservoir", "180 ml"],
+      ],
+      care: "Wipe with a damp cloth. Do not put it in the dishwasher — heat above 55 °C will soften PLA.",
+      related: ["ripple-vase", "dune-hooks", "moon-lamp"],
+      reviews: [
+        {
+          name: "Marta K.",
+          rating: 5,
+          date: "March 2026",
+          title: "Basil has never looked better",
+          body: "The reservoir actually works. I fill it once a week and the soil stays evenly damp. The terracotta colour is warmer in person.",
+        },
+        {
+          name: "Jonas B.",
+          rating: 5,
+          date: "February 2026",
+          title: "Perfectly finished",
+          body: "No stringing, no rough edges. You can see the layer lines but they feel intentional. Packed really well too.",
+        },
+      ],
+    },
+    {
+      slug: "ripple-vase",
+      title: "Ripple Vase",
+      category: "Home",
+      price: 42,
+      compareAt: null,
+      rating: 4.8,
+      reviewCount: 86,
+      stock: 9,
+      featured: true,
+      badge: "New",
+      short: "One continuous spiral, printed tall and thin. Holds dried stems and single branches.",
+      description: [
+        "Printed in spiral vase mode, the Ripple Vase is a single unbroken wall with a soft, rippled silhouette. It is light enough to move with one hand and sturdy enough for a full arm of eucalyptus.",
+        "Because every vase is one continuous line of plastic, no two pieces have exactly the same shimmer. The sage and bone versions show the ripples most clearly; ink reads almost sculptural.",
+      ],
+      options: [
+        colour([
+          { ...COLOR_SAGE, price: 0 },
+          { ...COLOR_BONE, price: 0 },
+          { ...COLOR_TERRA, price: 0 },
+          { ...COLOR_INK, price: 2 },
+        ]),
+        size([
+          { label: "Slim · 22 cm", value: "slim", price: 0 },
+          { label: "Tall · 28 cm", value: "tall", price: 8 },
+        ]),
+      ],
+      soldOut: [["Bone", "Tall"]],
+      images: [
+        { src: "assets/img/vase-ripple.svg", alt: "Sage Ripple Vase with a single stem" },
+        { src: "assets/img/detail-layers.svg", alt: "Macro view of printed layer lines" },
+        { src: "assets/img/detail-packaging.svg", alt: "LayerLab kraft packaging" },
+      ],
+      highlights: [
+        "Printed in one continuous spiral",
+        "Watertight inner coating",
+        "Weighs just 240 g",
+        "Ships in a moulded pulp insert",
+      ],
+      specs: [
+        ["Material", "PLA+ (plant-based)"],
+        ["Layer height", "0.6 mm"],
+        ["Wall", "1.2 mm spiral"],
+        ["Weight", "240 g"],
+        ["Opening", "38 mm"],
+      ],
+      care: "Rinse with cool water. For fresh flowers, use the supplied glass insert to keep the print dry.",
+      related: ["hexa-planter", "moon-lamp", "arc-shelf"],
+      reviews: [
+        {
+          name: "Elena R.",
+          rating: 5,
+          date: "April 2026",
+          title: "Looks like ceramic",
+          body: "Guests always pick it up to check. The spiral seam is barely visible and the sage is a beautiful muted green.",
+        },
+        {
+          name: "Tom H.",
+          rating: 4,
+          date: "January 2026",
+          title: "Lovely, slightly light",
+          body: "Great for dried flowers. I would not trust it with a heavy bouquet, but that is what the glass insert is for.",
+        },
+      ],
+    },
+    {
+      slug: "arc-shelf",
+      title: "Arc Desk Shelf",
+      category: "Desk",
+      price: 58,
+      compareAt: 66,
+      rating: 4.9,
+      reviewCount: 64,
+      stock: 7,
+      featured: true,
+      badge: "Studio pick",
+      short: "A riser that tucks under your monitor and lifts the keyboard to a cleaner line.",
+      description: [
+        "The Arc Desk Shelf is a 60 cm monitor riser with arched legs and a slim top. It clears space underneath for a keyboard or a notebook, and puts your screen at a more comfortable height without a bulky stand.",
+        "The top is printed in two pieces and joined with a hidden dovetail, so it stays flat across the full span. Rubber feet come pre-fitted and spare pads are in the box.",
+      ],
+      options: [
+        colour([
+          { ...COLOR_INK, price: 0 },
+          { ...COLOR_BONE, price: 0 },
+          { ...COLOR_SAGE, price: 4 },
+        ]),
+        finish([
+          { label: "Matte", value: "matte", price: 0 },
+          { label: "Satin", value: "satin", price: 5 },
+        ]),
+      ],
+      soldOut: [
+        ["Bone", "Satin"],
+        ["Sage", "Satin"],
+      ],
+      images: [
+        { src: "assets/img/shelf-arc.svg", alt: "Ink Arc Desk Shelf with a keyboard underneath" },
+        { src: "assets/img/detail-layers.svg", alt: "Macro view of printed layer lines" },
+        { src: "assets/img/workshop.svg", alt: "LayerLab print farm" },
+      ],
+      highlights: [
+        "60 cm span fits a 27-inch display",
+        "Hidden dovetail join, no visible seam",
+        "Pre-fitted rubber feet",
+        "Cable gap along the back edge",
+      ],
+      specs: [
+        ["Material", "PLA+ (plant-based)"],
+        ["Layer height", "0.2 mm"],
+        ["Load", "Up to 12 kg"],
+        ["Weight", "1.4 kg"],
+        ["Clearance", "9.5 cm"],
+      ],
+      care: "Dust with a dry cloth. Keep out of direct sunlight for long periods to avoid colour fade.",
+      related: ["tidy-clips", "controller-dock", "hexa-planter"],
+      reviews: [
+        {
+          name: "Priya S.",
+          rating: 5,
+          date: "March 2026",
+          title: "Finally a riser that looks grown up",
+          body: "The arch legs make it feel like furniture rather than office gear. My keyboard slides under with room to spare.",
+        },
+        {
+          name: "Lukas M.",
+          rating: 5,
+          date: "February 2026",
+          title: "Solid and flat",
+          body: "I was worried a printed shelf would sag. Two months with a 27-inch monitor and it is still dead flat.",
+        },
+      ],
+    },
+    {
+      slug: "tidy-clips",
+      title: "Tidy Cable Clips",
+      category: "Desk",
+      price: 12,
+      compareAt: null,
+      rating: 4.7,
+      reviewCount: 212,
+      stock: 40,
+      featured: true,
+      badge: "6-pack",
+      short: "Six springy TPU clips that hold cables where you want them, without adhesive residue.",
+      description: [
+        "A small thing that fixes a daily annoyance. Each Tidy Clip flexes open to grip cables from 3 to 7 mm and clamps onto a desk edge with a low-tack adhesive pad.",
+        "The pack includes six clips in a single colour, plus two spare adhesive pads. They are printed in TPU so they grip without scratching, and they peel off cleanly when you move things around.",
+      ],
+      options: [
+        colour([
+          { ...COLOR_INK, price: 0 },
+          { ...COLOR_BONE, price: 0 },
+          { ...COLOR_TERRA, price: 0 },
+          { ...COLOR_LIME, price: 2 },
+        ]),
+      ],
+      soldOut: [],
+      images: [
+        { src: "assets/img/cable-clips.svg", alt: "Six black Tidy Cable Clips holding lime cables" },
+        { src: "assets/img/detail-layers.svg", alt: "Macro view of printed layer lines" },
+        { src: "assets/img/detail-packaging.svg", alt: "LayerLab kraft packaging" },
+      ],
+      highlights: [
+        "6 clips + 2 spare adhesive pads",
+        "Fits cables from 3–7 mm",
+        "Flexible TPU, no sharp edges",
+        "Peels off without residue",
+      ],
+      specs: [
+        ["Material", "TPU (flexible)"],
+        ["Layer height", "0.16 mm"],
+        ["Clip size", "28 × 16 × 14 mm"],
+        ["Pack", "6 clips"],
+        ["Adhesive", "3M low-tack"],
+      ],
+      care: "Wipe with water. Replace the adhesive pad if you move the clip to a new surface.",
+      related: ["arc-shelf", "controller-dock", "dune-hooks"],
+      reviews: [
+        {
+          name: "Ana P.",
+          rating: 5,
+          date: "May 2026",
+          title: "Small purchase, big difference",
+          body: "My desk cables finally stay behind the monitor instead of sliding onto the floor. The lime clips are a fun detail.",
+        },
+        {
+          name: "Derek W.",
+          rating: 4,
+          date: "April 2026",
+          title: "Does the job",
+          body: "Grippy and well printed. The adhesive is gentle, which is what I wanted for a rental desk.",
+        },
+      ],
+    },
+    {
+      slug: "controller-dock",
+      title: "Controller Dock",
+      category: "Gaming",
+      price: 36,
+      compareAt: null,
+      rating: 4.8,
+      reviewCount: 94,
+      stock: 11,
+      featured: true,
+      badge: "Universal",
+      short: "A weighted cradle that stands your controller upright and keeps the charging port in reach.",
+      description: [
+        "The Controller Dock holds PS5, Xbox and Switch Pro controllers at a slight lean, with a cut-out at the base so the charging cable can stay plugged in. The wide, weighted foot keeps it from tipping when you drop the controller in.",
+        "The cradle arms are lined with a soft printed lip so nothing gets scuffed. A small hook on the back takes a headset or a spare cable.",
+      ],
+      options: [
+        colour([
+          { ...COLOR_INK, price: 0 },
+          { ...COLOR_BONE, price: 0 },
+          { ...COLOR_TERRA, price: 3 },
+        ]),
+        finish([
+          { label: "Matte", value: "matte", price: 0 },
+          { label: "Satin", value: "satin", price: 4 },
+        ]),
+      ],
+      soldOut: [
+        ["Bone", "Satin"],
+        ["Terracotta", "Satin"],
+      ],
+      images: [
+        { src: "assets/img/controller-dock.svg", alt: "Controller Dock with a dark controller seated upright" },
+        { src: "assets/img/detail-layers.svg", alt: "Macro view of printed layer lines" },
+        { src: "assets/img/workshop.svg", alt: "LayerLab print farm" },
+      ],
+      highlights: [
+        "Fits PS5, Xbox and Switch Pro",
+        "Cable channel keeps charging connected",
+        "Weighted non-slip base",
+        "Rear hook for a headset",
+      ],
+      specs: [
+        ["Material", "PLA+ (plant-based)"],
+        ["Layer height", "0.2 mm"],
+        ["Footprint", "16 × 12 cm"],
+        ["Weight", "420 g"],
+        ["Base", "Silicone pads"],
+      ],
+      care: "Wipe with a dry cloth. Avoid leaving it in a hot car — PLA softens in strong heat.",
+      related: ["tidy-clips", "arc-shelf", "moon-lamp"],
+      reviews: [
+        {
+          name: "Sami L.",
+          rating: 5,
+          date: "April 2026",
+          title: "Fits my Elite controller",
+          body: "I have a chunky third-party controller and it still sits nicely. The cable channel is a smart detail.",
+        },
+        {
+          name: "Nina G.",
+          rating: 4,
+          date: "March 2026",
+          title: "Bought two",
+          body: "One for the living room, one for the desk. Looks much better than a controller lying on the shelf.",
+        },
+      ],
+    },
+    {
+      slug: "lowpoly-dragon",
+      title: "Low-Poly Wyrm",
+      category: "Gifts",
+      price: 28,
+      compareAt: 34,
+      rating: 5,
+      reviewCount: 156,
+      stock: 6,
+      featured: false,
+      badge: "Small batch",
+      short: "A 150 mm desk dragon with 248 facets, printed solid in a single run.",
+      description: [
+        "The Wyrm is our take on the classic desk dragon: low-poly, chunky and satisfying to hold. It prints as one solid piece with articulated-looking wings and a curled tail, so there are no glued-on parts to snap off.",
+        "Each one is printed in a single colour and then checked by hand. The lime version is the loudest; ink and terracotta read more like a sculpture.",
+      ],
+      options: [
+        colour([
+          { ...COLOR_LIME, price: 0 },
+          { ...COLOR_INK, price: 0 },
+          { ...COLOR_TERRA, price: 0 },
+          { ...COLOR_SAGE, price: 0 },
+        ]),
+        size([
+          { label: "Desk · 15 cm", value: "desk", price: 0 },
+          { label: "Shelf · 22 cm", value: "shelf", price: 10 },
+        ]),
+      ],
+      soldOut: [
+        ["Lime", "Shelf"],
+        ["Sage", "Shelf"],
+      ],
+      images: [
+        { src: "assets/img/dragon-lowpoly.svg", alt: "Lime low-poly dragon" },
+        { src: "assets/img/detail-layers.svg", alt: "Macro view of printed layer lines" },
+        { src: "assets/img/detail-packaging.svg", alt: "LayerLab kraft packaging" },
+      ],
+      highlights: [
+        "248 individual facets",
+        "Prints as one solid piece",
+        "Weighted tail keeps it upright",
+        "Designed in-house",
+      ],
+      specs: [
+        ["Material", "PLA+ (plant-based)"],
+        ["Layer height", "0.2 mm"],
+        ["Height", "150 mm"],
+        ["Weight", "260 g"],
+        ["Infill", "12%"],
+      ],
+      care: "Dust with a soft brush. Keep away from direct heat.",
+      related: ["moon-lamp", "hexa-planter", "controller-dock"],
+      reviews: [
+        {
+          name: "Rafael D.",
+          rating: 5,
+          date: "May 2026",
+          title: "Gift hit",
+          body: "Bought it for my brother and immediately ordered a second for myself. The facets catch the light really nicely.",
+        },
+        {
+          name: "Chloe T.",
+          rating: 5,
+          date: "April 2026",
+          title: "Heavy in a good way",
+          body: "Feels solid, not hollow or fragile. The packaging was lovely too.",
+        },
+      ],
+    },
+    {
+      slug: "dune-hooks",
+      title: "Dune Wall Hooks",
+      category: "Home",
+      price: 26,
+      compareAt: null,
+      rating: 4.8,
+      reviewCount: 73,
+      stock: 18,
+      featured: false,
+      badge: "3-pack",
+      short: "Sculptural hooks that hold bags and keys without drilling holes if you prefer.",
+      description: [
+        "Dune hooks are shaped like small dunes: a rounded wall plate and a curved arm deep enough for a tote handle or a bunch of keys. They come as a set of three and can be screwed in or mounted with the included adhesive strips.",
+        "The arm is printed thicker than it looks, so it holds a loaded bag without flexing. A small lip at the tip stops straps from sliding off.",
+      ],
+      options: [
+        colour([
+          { ...COLOR_TERRA, price: 0 },
+          { ...COLOR_BONE, price: 0 },
+          { ...COLOR_SAGE, price: 0 },
+          { ...COLOR_INK, price: 2 },
+        ]),
+        finish([
+          { label: "Adhesive mount", value: "adhesive", price: 0 },
+          { label: "Screw mount", value: "screw", price: 0 },
+        ]),
+      ],
+      soldOut: [["Ink", "Adhesive"]],
+      images: [
+        { src: "assets/img/hooks-dune.svg", alt: "Three terracotta Dune wall hooks holding a tote and keys" },
+        { src: "assets/img/detail-layers.svg", alt: "Macro view of printed layer lines" },
+        { src: "assets/img/workshop.svg", alt: "LayerLab print farm" },
+      ],
+      highlights: [
+        "Set of three hooks",
+        "Holds up to 15 kg per hook",
+        "Adhesive or screw mounting",
+        "Curved arm keeps straps in place",
+      ],
+      specs: [
+        ["Material", "PETG (tough)"],
+        ["Layer height", "0.2 mm"],
+        ["Load", "15 kg per hook"],
+        ["Depth", "62 mm"],
+        ["Pack", "3 hooks"],
+      ],
+      care: "Wipe with a damp cloth. For adhesive mounting, let the strips cure for 24 hours before loading.",
+      related: ["hexa-planter", "ripple-vase", "tidy-clips"],
+      reviews: [
+        {
+          name: "Iris V.",
+          rating: 5,
+          date: "March 2026",
+          title: "No drilling, still strong",
+          body: "I used the adhesive mounts in a rental and they have held a heavy canvas tote for months.",
+        },
+        {
+          name: "Marco F.",
+          rating: 4,
+          date: "February 2026",
+          title: "Nice shape",
+          body: "The terracotta is a bit more pink in person, but the shape is great and they feel very solid.",
+        },
+      ],
+    },
+    {
+      slug: "moon-lamp",
+      title: "Moon Lamp",
+      category: "Gifts",
+      price: 48,
+      compareAt: null,
+      rating: 4.9,
+      reviewCount: 119,
+      stock: 8,
+      featured: true,
+      badge: "Glows warm",
+      short: "A 15 cm lithophane moon on a wooden base. USB-C, dimmable, warm white.",
+      description: [
+        "The Moon Lamp is printed as a thin lithophane shell, so the surface glows with the moon's texture when the warm LED inside is on. In daylight it reads as a pale, matte sphere — at night it becomes the softest light in the room.",
+        "The base is printed in a wood-fibre filament and holds a USB-C dimmer. It comes with a warm white bulb already fitted and a braided cable in the box.",
+      ],
+      options: [
+        colour([
+          { label: "Warm white", value: "warm", price: 0 },
+          { label: "Amber", value: "amber", price: 3 },
+        ]),
+        size([
+          { label: "15 cm", value: "15", price: 0 },
+          { label: "20 cm", value: "20", price: 14 },
+        ]),
+      ],
+      soldOut: [["Amber", "20"]],
+      images: [
+        { src: "assets/img/moon-lamp.svg", alt: "Glowing Moon Lamp on a wooden base" },
+        { src: "assets/img/detail-layers.svg", alt: "Macro view of printed layer lines" },
+        { src: "assets/img/detail-packaging.svg", alt: "LayerLab kraft packaging" },
+      ],
+      highlights: [
+        "Warm white LED, dimmable",
+        "USB-C powered with braided cable",
+        "Lithophane surface with real moon texture",
+        "Wood-fibre base",
+      ],
+      specs: [
+        ["Material", "PLA (lithophane)"],
+        ["Layer height", "0.12 mm"],
+        ["Diameter", "150 mm"],
+        ["Power", "USB-C, 5 V"],
+        ["Cable", "1.8 m braided"],
+      ],
+      care: "Dust with a soft dry cloth only. Do not use water near the base or the LED.",
+      related: ["lowpoly-dragon", "ripple-vase", "controller-dock"],
+      reviews: [
+        {
+          name: "Sofia A.",
+          rating: 5,
+          date: "May 2026",
+          title: "The nicest light in the house",
+          body: "It is genuinely calming. The texture shows up beautifully when it is dimmed low.",
+        },
+        {
+          name: "Ben C.",
+          rating: 5,
+          date: "April 2026",
+          title: "Better than the photos",
+          body: "Feels like a real object, not a novelty. The wood base is a nice touch and the cable is good quality.",
+        },
+      ],
+    },
+  ];
+
+  /* Derived helpers -------------------------------------- */
+
+  window.PRODUCT_MAP = window.PRODUCTS.reduce((map, product) => {
+    map[product.slug] = product;
+    return map;
+  }, {});
+
+  window.CATEGORIES = ["All", ...Array.from(new Set(window.PRODUCTS.map((p) => p.category)))];
+})();

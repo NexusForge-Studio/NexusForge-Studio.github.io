@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>About the farm — LayerLab</title>
+    <meta name="description" content="LayerLab is a one-person FDM print farm making small-batch objects for the home, desk and shelf. Twelve printers, plant-based materials, packed by hand.">
+    <meta name="theme-color" content="#f4f1ea">
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&family=Inter:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/tokens.css">
+    <link rel="stylesheet" href="assets/css/base.css">
+    <link rel="stylesheet" href="assets/css/components.css">
+    <link rel="stylesheet" href="assets/css/layout.css">
+    <link rel="stylesheet" href="assets/css/pages.css">
+  </head>
+  <body data-page="about" id="top">
+    <a class="skip-link" href="#main" data-i18n="common.skip">Skip to content</a>
+    <div data-header-mount></div>
+
+    <main id="main">
+      <section class="page-hero">
+        <div class="container">
+          <nav class="breadcrumbs" data-i18n-aria="a11y.breadcrumb" aria-label="Breadcrumb">
+            <a href="index.html" data-i18n="crumb.home">Home</a>
+            <span class="breadcrumbs__sep" aria-hidden="true">/</span>
+            <span aria-current="page" data-i18n="crumb.about">About</span>
+          </nav>
+
+          <div class="page-hero__grid">
+            <div class="page-hero__copy">
+              <span class="eyebrow" data-reveal data-i18n="about.hero.eyebrow"><span class="eyebrow__dot"></span>A one-person print farm</span>
+              <h1 class="h1" data-reveal data-i18n-html="about.hero.titleHtml">Small objects, made <span class="serif">slowly</span> on purpose.</h1>
+              <p class="lede" data-reveal data-i18n="about.hero.lede">LayerLab started with one printer on a kitchen table and a list of things that were annoying to buy. It is still the same idea: make the useful thing, make it well, and only make it when someone asks.</p>
+              <div class="page-hero__actions" data-reveal>
+                <a class="btn btn--accent" href="shop.html" data-i18n="about.hero.shop">Shop the objects</a>
+                <a class="btn btn--ghost" href="contact.html" data-i18n="about.hero.hello">Say hello</a>
+              </div>
+            </div>
+            <figure class="page-hero__media" data-reveal="scale">
+              <img src="assets/img/workshop.svg" alt="Three 3D printers running on a workbench with a pegboard of filament spools" width="1600" height="1000" data-i18n-alt="about.imgAlt">
+              <figcaption><span data-i18n="about.figLabel">PRINT FARM</span><span data-i18n="about.figMeta">12 machines · 1 maker</span></figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="stats-strip">
+        <div class="container stats-strip__grid">
+          <div class="stat">
+            <strong>2021</strong>
+            <span data-i18n="about.stats.1">First printer, first sale</span>
+          </div>
+          <div class="stat">
+            <strong>12</strong>
+            <span data-i18n="about.stats.2">Machines in the farm</span>
+          </div>
+          <div class="stat">
+            <strong>2.4<small>t</small></strong>
+            <span data-i18n="about.stats.3">Filament printed</span>
+          </div>
+          <div class="stat">
+            <strong>0</strong>
+            <span data-i18n="about.stats.4">Warehouse</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section story-section">
+        <div class="container story">
+          <div class="story__media" data-reveal="left">
+            <img src="assets/img/detail-packaging.svg" alt="A LayerLab order packed in recycled kraft with a hand-written card" width="800" height="1000" loading="lazy" data-i18n-alt="about.story.imgAlt">
+            <div class="story__sticker" data-i18n="about.story.sticker">Packed by hand</div>
+          </div>
+          <div class="story__copy" data-reveal="right">
+            <span class="eyebrow" data-i18n="about.story.eyebrow"><span class="eyebrow__dot"></span>Why made to order</span>
+            <h2 class="h2" data-i18n="about.story.title">No pallets. No dead stock.</h2>
+            <div class="story__body">
+              <p data-i18n="about.story.p1">Most homeware is made far away, in enormous runs, and shipped to a warehouse where it waits to maybe sell. Printing to order flips that: the object only exists once you want it.</p>
+              <p data-i18n="about.story.p2">It also means we can keep more colours and sizes available without holding stock, and change a design when a better version exists. The trade-off is a two to three day lead time — worth it for the waste it avoids.</p>
+              <p data-i18n="about.story.p3">Every order is still opened, checked and packed by one person. That's the part that doesn't scale, and that's fine.</p>
+            </div>
+            <ul class="check-list">
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12 5 5L20 6"/></svg>
+                <span data-i18n="about.story.check1">Plant-based PLA, PETG and TPU — no mystery plastics</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12 5 5L20 6"/></svg>
+                <span data-i18n="about.story.check2">Spools reused, failed prints reground, packaging plastic-free</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12 5 5L20 6"/></svg>
+                <span data-i18n="about.story.check3">Designs tested in-house for at least a month before listing</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--paper-deep process-section">
+        <div class="container">
+          <div class="section-head">
+            <div class="section-head__copy">
+              <span class="eyebrow" data-reveal data-i18n="about.process.eyebrow"><span class="eyebrow__dot"></span>How a piece gets made</span>
+              <h2 class="h2" data-reveal data-i18n="about.process.title">From model to parcel.</h2>
+            </div>
+          </div>
+
+          <ol class="process-list">
+            <li class="process" data-reveal>
+              <span class="process__step">01</span>
+              <div>
+                <h3 data-i18n="about.process.1.title">Design &amp; slice</h3>
+                <p data-i18n="about.process.1.body">The model is checked for wall thickness, orientation and supports. Slicing takes longer than printing half the time.</p>
+              </div>
+            </li>
+            <li class="process" data-reveal style="--reveal-delay:70ms">
+              <span class="process__step">02</span>
+              <div>
+                <h3 data-i18n="about.process.2.title">Print &amp; monitor</h3>
+                <p data-i18n="about.process.2.body">Each machine is checked at the first layer and monitored remotely. Failed prints are restarted, not shipped.</p>
+              </div>
+            </li>
+            <li class="process" data-reveal style="--reveal-delay:140ms">
+              <span class="process__step">03</span>
+              <div>
+                <h3 data-i18n="about.process.3.title">Finish &amp; inspect</h3>
+                <p data-i18n="about.process.3.body">Supports removed, edges de-burred, threads checked, surfaces cleaned. The piece is weighed against the spec.</p>
+              </div>
+            </li>
+            <li class="process" data-reveal style="--reveal-delay:210ms">
+              <span class="process__step">04</span>
+              <div>
+                <h3 data-i18n="about.process.4.title">Pack &amp; send</h3>
+                <p data-i18n="about.process.4.body">Wrapped in tissue, held in a moulded pulp insert, sealed with paper tape. A card with care notes goes in the box.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="section quote-section">
+        <div class="container container--narrow">
+          <blockquote class="big-quote" data-reveal="scale">
+            <p data-i18n="about.quote.text">“The best object is the one you notice every day because it quietly works.”</p>
+            <footer><span></span><span data-i18n="about.quote.footer">LayerLab, studio notes</span></footer>
+          </blockquote>
+        </div>
+      </section>
+
+      <section class="section section--tight">
+        <div class="container">
+          <div class="info-cards">
+            <a class="info-card" href="faq.html" data-reveal>
+              <span class="info-card__label" data-i18n="about.cards.1.label">Questions</span>
+              <h2 class="h4" data-i18n="about.cards.1.title">Read the FAQ</h2>
+              <p data-i18n="about.cards.1.body">Lead times, shipping, returns, materials and custom work — answered plainly.</p>
+              <span class="link-arrow"><span data-i18n="about.cards.1.link">Open the FAQ</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+              </span>
+            </a>
+            <a class="info-card" href="contact.html" data-reveal style="--reveal-delay:80ms">
+              <span class="info-card__label" data-i18n="about.cards.2.label">Custom</span>
+              <h2 class="h4" data-i18n="about.cards.2.title">Commission a print</h2>
+              <p data-i18n="about.cards.2.body">Replacement parts, prototypes, props or a small run of favours — send the brief.</p>
+              <span class="link-arrow"><span data-i18n="about.cards.2.link">Contact the studio</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+              </span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div data-footer-mount></div>
+
+    <script src="assets/js/config.js"></script>
+    <script src="assets/js/utils.js"></script>
+    <script src="assets/js/data/products.js"></script>
+    <script src="assets/js/i18n.js"></script>
+    <script src="assets/js/data/i18n-pages.js"></script>
+    <script src="assets/js/data/i18n-products.js"></script>
+    <script src="assets/js/cart.js"></script>
+    <script src="assets/js/components.js"></script>
+    <script src="assets/js/ui.js"></script>
+  </body>
+</html>

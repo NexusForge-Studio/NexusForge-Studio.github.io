@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Shop all objects — LayerLab</title>
+    <meta name="description" content="Browse every made-to-order 3D printed object from LayerLab: planters, desk risers, cable clips, lamps and gifts. Filter by room, colour and price.">
+    <meta name="theme-color" content="#f4f1ea">
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&family=Inter:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/tokens.css">
+    <link rel="stylesheet" href="assets/css/base.css">
+    <link rel="stylesheet" href="assets/css/components.css">
+    <link rel="stylesheet" href="assets/css/layout.css">
+    <link rel="stylesheet" href="assets/css/shop.css">
+  </head>
+  <body data-page="shop" id="top">
+    <a class="skip-link" href="#main" data-i18n="common.skip">Skip to content</a>
+    <div data-header-mount></div>
+
+    <main id="main">
+      <section class="shop-hero">
+        <div class="container">
+          <nav class="breadcrumbs" data-i18n-aria="a11y.breadcrumb" aria-label="Breadcrumb">
+            <a href="index.html" data-i18n="crumb.home">Home</a>
+            <span class="breadcrumbs__sep" aria-hidden="true">/</span>
+            <span aria-current="page" data-i18n="crumb.shop">Shop</span>
+          </nav>
+
+          <div class="shop-hero__grid">
+            <div class="shop-hero__copy">
+              <span class="eyebrow" data-reveal data-i18n="shop.hero.eyebrow"><span class="eyebrow__dot"></span>Eight objects · printed to order</span>
+              <h1 class="h1" data-reveal data-i18n-html="shop.hero.titleHtml">The shop<span class="mark">.</span></h1>
+              <p class="lede" data-reveal data-i18n="shop.hero.lede">Small, useful, made-to-order things for the home, the desk and the shelf. Pick a corner below, or search for something specific.</p>
+            </div>
+            <aside class="shop-hero__note" data-reveal="right">
+              <span class="tag tag--lime" data-i18n="shop.hero.tag">No warehouse</span>
+              <p data-i18n="shop.hero.note">Everything is printed after you send the order request. That means a 2–3 day lead time, and no overstock going in the bin.</p>
+              <a class="link-arrow" href="faq.html#shipping" data-i18n="shop.hero.link">How shipping works
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+              </a>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--flush-top shop-body">
+        <div class="container">
+          <div class="shop-toolbar">
+            <div class="chip-row" data-shop-chips role="group" data-i18n-aria="shop.filterAria" aria-label="Filter by category"></div>
+            <div class="shop-toolbar__controls">
+              <label class="shop-search">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+                <input type="search" data-i18n-placeholder="shop.searchPlaceholder" placeholder="Search objects…" data-shop-search data-i18n-aria="shop.searchAria" aria-label="Search objects">
+              </label>
+              <label class="shop-sort">
+                <span data-i18n="shop.sortLabel">Sort</span>
+                <select class="select" data-shop-sort data-i18n-aria="shop.sortAria" aria-label="Sort products">
+                  <option value="featured" data-i18n="shop.sort.featured">Featured</option>
+                  <option value="price-asc" data-i18n="shop.sort.priceAsc">Price: low to high</option>
+                  <option value="price-desc" data-i18n="shop.sort.priceDesc">Price: high to low</option>
+                  <option value="rating" data-i18n="shop.sort.rating">Top rated</option>
+                  <option value="name" data-i18n="shop.sort.name">Name A–Z</option>
+                </select>
+              </label>
+            </div>
+          </div>
+
+          <div class="shop-meta">
+            <span data-shop-count>8 objects</span>
+            <span class="shop-meta__note" data-i18n="shop.metaNote">Every price includes VAT · free shipping over €60</span>
+          </div>
+
+          <div class="product-grid product-grid--3" data-shop-grid aria-live="polite"></div>
+
+          <div class="empty-state shop-empty" data-shop-empty hidden>
+            <span class="empty-state__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8 12 3 3 8v8l9 5 9-5Z"/><path d="m3 8 9 5 9-5M12 13v8"/></svg>
+            </span>
+            <h2 class="h3" data-i18n="shop.empty.title">Nothing in that corner yet</h2>
+            <p data-i18n="shop.empty.body">Try a different word or clear the filter. If you're looking for something custom, we can probably print it.</p>
+            <div style="display:flex;flex-wrap:wrap;gap:.6rem;justify-content:center">
+              <button class="btn btn--accent" type="button" data-shop-clear data-i18n="shop.empty.clear">Clear filters</button>
+              <a class="btn btn--ghost" href="contact.html" data-i18n="shop.empty.custom">Request a custom print</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--tight shop-help">
+        <div class="container">
+          <div class="shop-help__grid">
+            <div class="shop-help__card">
+              <span class="shop-help__icon">✦</span>
+              <h2 class="h4" data-i18n="shop.help.1.title">Not sure about colour?</h2>
+              <p data-i18n="shop.help.1.body">Order a free material chip set and see the palette in daylight before you commit.</p>
+              <a class="link-arrow" href="contact.html" data-i18n="shop.help.1.link">Request chips
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+              </a>
+            </div>
+            <div class="shop-help__card">
+              <span class="shop-help__icon">↺</span>
+              <h2 class="h4" data-i18n="shop.help.2.title">Wrong size?</h2>
+              <p data-i18n="shop.help.2.body">Unused pieces can come back within 30 days. We'll refund or swap the size.</p>
+              <a class="link-arrow" href="faq.html#returns" data-i18n="shop.help.2.link">Returns policy
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+              </a>
+            </div>
+            <div class="shop-help__card">
+              <span class="shop-help__icon">✉</span>
+              <h2 class="h4" data-i18n="shop.help.3.title">Need a batch?</h2>
+              <p data-i18n="shop.help.3.body">Wedding favours, studio props, replacement parts — tell us the quantity and deadline.</p>
+              <a class="link-arrow" href="contact.html" data-i18n="shop.help.3.link">Talk to the studio
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div data-footer-mount></div>
+
+    <script src="assets/js/config.js"></script>
+    <script src="assets/js/utils.js"></script>
+    <script src="assets/js/data/products.js"></script>
+    <script src="assets/js/i18n.js"></script>
+    <script src="assets/js/data/i18n-pages.js"></script>
+    <script src="assets/js/data/i18n-products.js"></script>
+    <script src="assets/js/cart.js"></script>
+    <script src="assets/js/components.js"></script>
+    <script src="assets/js/ui.js"></script>
+    <script src="assets/js/shop.js"></script>
+  </body>
+</html>

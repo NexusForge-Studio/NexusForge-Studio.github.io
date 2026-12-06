@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>LayerLab — Made-to-order FDM printing</title>
+    <meta name="description" content="Small-batch, made-to-order 3D printed objects for the home, desk and shelf. Plant-based PLA, packed by hand, shipped across the EU.">
+    <meta name="theme-color" content="#f4f1ea">
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&family=Inter:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/tokens.css">
+    <link rel="stylesheet" href="assets/css/base.css">
+    <link rel="stylesheet" href="assets/css/components.css">
+    <link rel="stylesheet" href="assets/css/layout.css">
+    <link rel="stylesheet" href="assets/css/home.css">
+  </head>
+  <body data-page="home" id="top">
+    <a class="skip-link" href="#main" data-i18n="common.skip">Skip to content</a>
+    <div data-header-mount></div>
+
+    <main id="main">
+      <section class="hero">
+        <div class="container hero__grid">
+          <div class="hero__copy">
+            <span class="eyebrow" data-reveal data-i18n="home.hero.eyebrow"><span class="eyebrow__dot"></span>Small-batch FDM · since 2021</span>
+            <h1 class="display hero__title" data-reveal data-i18n-html="home.hero.titleHtml">
+              Objects worth
+              <span class="serif">printing</span>
+              <span class="mark">twice.</span>
+            </h1>
+            <p class="lede" data-reveal data-i18n="home.hero.lede">
+              Planters, risers, lamps and small useful things — printed to order on a twelve-machine farm,
+              checked by hand, and sent out in recycled kraft.
+            </p>
+            <div class="hero__actions" data-reveal>
+              <a class="btn btn--accent btn--lg" href="shop.html" data-i18n="home.hero.shop">
+                Shop all objects
+                <svg class="btn__icon btn__icon--arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </a>
+              <a class="btn btn--ghost btn--lg" href="about.html" data-i18n="home.hero.how">How it's made</a>
+            </div>
+            <dl class="hero__stats" data-reveal>
+              <div>
+                <dt>12</dt>
+                <dd data-i18n="home.hero.statPrinters">printers running</dd>
+              </div>
+              <div>
+                <dt>0.2<small data-i18n="unit.mm">mm</small></dt>
+                <dd data-i18n="home.hero.statLayer">layer height</dd>
+              </div>
+              <div>
+                <dt>2–3<small data-i18n="unit.d">d</small></dt>
+                <dd data-i18n="home.hero.statDoor">to your door</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="hero__visual" data-reveal="scale">
+            <div class="hero__media">
+              <img src="assets/img/workshop.svg" alt="The LayerLab print farm: three printers on a workbench with filament spools on a pegboard" width="1600" height="1000" data-i18n-alt="home.hero.imgAlt">
+            </div>
+
+            <div class="hero__ticket">
+              <span class="hero__ticket-dot" aria-hidden="true"></span>
+              <div>
+                <strong>PRINT #4821</strong>
+                <span data-i18n="home.hero.ticket">Hexa Planter · 14h 20m left</span>
+              </div>
+              <span class="hero__ticket-temp">215°C</span>
+            </div>
+
+            <a class="hero__mini" href="product.html?p=moon-lamp">
+              <img src="assets/img/moon-lamp.svg" alt="" width="800" height="1000">
+              <span>
+                <em data-i18n="home.hero.shelf">Currently on the shelf</em>
+                <span data-i18n="home.hero.shelfItem">Moon Lamp — €48</span>
+              </span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <div class="marquee" data-marquee aria-hidden="true"></div>
+
+      <section class="section" aria-labelledby="featured-title">
+        <div class="container">
+          <div class="section-head">
+            <div class="section-head__copy">
+              <span class="eyebrow" data-reveal data-i18n="home.featured.eyebrow"><span class="eyebrow__dot"></span>The current print queue</span>
+              <h2 class="h2" id="featured-title" data-reveal data-i18n="home.featured.title">Made to be used, not just looked at.</h2>
+              <p class="lede" data-reveal data-i18n="home.featured.lede">Eight objects, each with a job to do. Everything is printed after you order — no warehouse, no overstock.</p>
+            </div>
+            <div class="section-head__aside" data-reveal>
+              <a class="link-arrow" href="shop.html" data-i18n="home.featured.link">Browse all eight
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+              </a>
+            </div>
+          </div>
+          <div class="product-grid product-grid--4" data-home-featured></div>
+        </div>
+      </section>
+
+      <section class="section section--paper-deep">
+        <div class="container">
+          <div class="section-head">
+            <div class="section-head__copy">
+              <span class="eyebrow" data-reveal data-i18n="home.cat.eyebrow"><span class="eyebrow__dot"></span>Shop by corner of the home</span>
+              <h2 class="h2" data-reveal data-i18n="home.cat.title">Four places, eight objects.</h2>
+            </div>
+            <div class="section-head__aside" data-reveal>
+              <p class="text-muted" style="max-width:26ch;font-size:.875rem" data-i18n="home.cat.note">Pick a corner and we'll show you what belongs there.</p>
+            </div>
+          </div>
+
+          <div class="category-grid">
+            <a class="category-card" href="shop.html?category=Home" data-reveal="scale">
+              <img src="assets/img/planter-hexa.svg" alt="" width="800" height="1000" loading="lazy">
+              <div class="category-card__body">
+                <div>
+                  <span class="category-card__label" data-i18n="cat.Home">Home</span>
+                  <span class="category-card__meta" data-category-count="Home">00 objects</span>
+                </div>
+                <span class="category-card__arrow">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+                </span>
+              </div>
+            </a>
+
+            <a class="category-card" href="shop.html?category=Desk" data-reveal="scale" style="--reveal-delay:70ms">
+              <img src="assets/img/shelf-arc.svg" alt="" width="800" height="1000" loading="lazy">
+              <div class="category-card__body">
+                <div>
+                  <span class="category-card__label" data-i18n="cat.Desk">Desk</span>
+                  <span class="category-card__meta" data-category-count="Desk">00 objects</span>
+                </div>
+                <span class="category-card__arrow">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+                </span>
+              </div>
+            </a>
+
+            <a class="category-card" href="shop.html?category=Gaming" data-reveal="scale" style="--reveal-delay:140ms">
+              <img src="assets/img/controller-dock.svg" alt="" width="800" height="1000" loading="lazy">
+              <div class="category-card__body">
+                <div>
+                  <span class="category-card__label" data-i18n="cat.Gaming">Gaming</span>
+                  <span class="category-card__meta" data-category-count="Gaming">00 objects</span>
+                </div>
+                <span class="category-card__arrow">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+                </span>
+              </div>
+            </a>
+
+            <a class="category-card" href="shop.html?category=Gifts" data-reveal="scale" style="--reveal-delay:210ms">
+              <img src="assets/img/dragon-lowpoly.svg" alt="" width="800" height="1000" loading="lazy">
+              <div class="category-card__body">
+                <div>
+                  <span class="category-card__label" data-i18n="cat.Gifts">Gifts</span>
+                  <span class="category-card__meta" data-category-count="Gifts">00 objects</span>
+                </div>
+                <span class="category-card__arrow">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+                </span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section usp-section" data-i18n-aria="home.usp.aria" aria-label="Why LayerLab">
+        <div class="container">
+          <div class="usp-grid">
+            <div class="usp" data-reveal>
+              <span class="usp__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 9 5-9 5-9-5Z"/><path d="m3 13 9 5 9-5M3 18l9 5 9-5"/></svg>
+              </span>
+              <h3 data-i18n="home.usp.print.title">Printed after you order</h3>
+              <p data-i18n="home.usp.print.body">No warehouse stock. Your piece goes into the queue the moment the request lands.</p>
+            </div>
+            <div class="usp" data-reveal style="--reveal-delay:70ms">
+              <span class="usp__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 4C10 4 4 8 4 15a5 5 0 0 0 5 5c7 0 11-6 11-16Z"/><path d="M4 20C7 14 11 11 17 8"/></svg>
+              </span>
+              <h3 data-i18n="home.usp.material.title">Plant-based materials</h3>
+              <p data-i18n="home.usp.material.body">PLA+ and PETG, chosen for the job. Spools are reused and offcuts get reground.</p>
+            </div>
+            <div class="usp" data-reveal style="--reveal-delay:140ms">
+              <span class="usp__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h11v10H3zM14 9h4l3 3v4h-7"/><circle cx="7" cy="18" r="1.6"/><circle cx="17.5" cy="18" r="1.6"/></svg>
+              </span>
+              <h3 data-i18n="home.usp.shipping.title">Free shipping over €60</h3>
+              <p data-i18n="home.usp.shipping.body">Flat €4.90 inside the EU, tracked. Local pickup is free if you're nearby.</p>
+            </div>
+            <div class="usp" data-reveal style="--reveal-delay:210ms">
+              <span class="usp__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 5.7"/><path d="M20 4v7h-7"/></svg>
+              </span>
+              <h3 data-i18n="home.usp.returns.title">30-day returns</h3>
+              <p data-i18n="home.usp.returns.body">If it doesn't fit the space, send it back unused and we'll refund it.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--flush-top how-section">
+        <div class="container">
+          <div class="section-head">
+            <div class="section-head__copy">
+              <span class="eyebrow" data-reveal data-i18n="home.how.eyebrow"><span class="eyebrow__dot"></span>From request to doorstep</span>
+              <h2 class="h2" data-reveal data-i18n="home.how.title">Three steps, no checkout maze.</h2>
+            </div>
+          </div>
+
+          <ol class="steps">
+            <li class="step" data-reveal>
+              <span class="step__number">01</span>
+              <h3 data-i18n="home.how.step1.title">Pick your objects</h3>
+              <p data-i18n="home.how.step1.body">Add what you want to the cart and choose colour and size. Prices update as you go.</p>
+            </li>
+            <li class="step" data-reveal style="--reveal-delay:90ms">
+              <span class="step__number">02</span>
+              <h3 data-i18n="home.how.step2.title">Send the request</h3>
+              <p data-i18n="home.how.step2.body">One click opens a prefilled email or WhatsApp message. We confirm stock, shipping and lead time.</p>
+            </li>
+            <li class="step" data-reveal style="--reveal-delay:180ms">
+              <span class="step__number">03</span>
+              <h3 data-i18n="home.how.step3.title">We print &amp; ship</h3>
+              <p data-i18n="home.how.step3.body">You get an invoice, then a tracking number once the piece has been checked and packed.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="section split-section">
+        <div class="container split">
+          <div class="split__media" data-reveal="left">
+            <img src="assets/img/detail-layers.svg" alt="Macro photograph of 3D printed layer lines in lime filament" width="800" height="1000" loading="lazy" data-i18n-alt="home.split.imgAlt">
+            <div class="split__badge">
+              <span>0.2</span>
+              <small data-i18n="home.split.layers">mm layers</small>
+            </div>
+          </div>
+          <div class="split__copy" data-reveal="right">
+            <span class="eyebrow" data-i18n="home.split.eyebrow"><span class="eyebrow__dot"></span>Material honesty</span>
+            <h2 class="h2" data-i18n="home.split.title">You can see how it was made.</h2>
+            <p class="lede" data-i18n="home.split.lede">Layer lines aren't hidden here. They are the texture of a process that builds an object one thin line at a time — and they're why each piece feels slightly different.</p>
+            <ul class="check-list">
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12 5 5L20 6"/></svg>
+                <span data-i18n="home.split.check1">Plant-based PLA+, printed at 0.2 mm for a tactile, matte finish</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12 5 5L20 6"/></svg>
+                <span data-i18n="home.split.check2">PETG and TPU where strength or flex matters</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12 5 5L20 6"/></svg>
+                <span data-i18n="home.split.check3">Every piece inspected, de-burred and weighed before packing</span>
+              </li>
+            </ul>
+            <a class="btn btn--ghost" href="about.html" data-i18n="home.split.button">Inside the workshop</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section dark band-section">
+        <div class="container band">
+          <div class="band__copy" data-reveal="left">
+            <span class="eyebrow eyebrow--light" data-i18n="home.band.eyebrow"><span class="eyebrow__dot"></span>Packed like a gift</span>
+            <h2 class="h2" data-i18n="home.band.title">Recycled kraft, moulded pulp, zero plastic tape.</h2>
+            <p class="lede" data-i18n="home.band.lede">Every order ships in a box you can recycle kerbside. The insert is pressed paper, the tape is paper, and the only plastic inside is the object you ordered.</p>
+            <div class="band__actions">
+              <a class="btn btn--light" href="faq.html#shipping" data-i18n="home.band.shipping">Shipping details</a>
+              <a class="btn btn--ghost btn--on-dark" href="shop.html" data-i18n="home.band.shop">Shop the objects</a>
+            </div>
+          </div>
+          <div class="band__media" data-reveal="right">
+            <img src="assets/img/detail-packaging.svg" alt="LayerLab order packed in recycled kraft with lime paper tape" width="800" height="1000" loading="lazy" data-i18n-alt="home.band.imgAlt">
+          </div>
+        </div>
+      </section>
+
+      <section class="section reviews-section" aria-labelledby="reviews-title">
+        <div class="container">
+          <div class="section-head">
+            <div class="section-head__copy">
+              <span class="eyebrow" data-reveal data-i18n="home.reviews.eyebrow"><span class="eyebrow__dot"></span>Field notes</span>
+              <h2 class="h2" id="reviews-title" data-reveal data-i18n="home.reviews.title">People notice the small things.</h2>
+            </div>
+            <div class="section-head__aside" data-reveal>
+              <div class="rating">
+                <span class="rating__stars" aria-hidden="true">★★★★★</span>
+                <span>4.9</span>
+                <span class="rating__count" data-i18n="home.reviews.count">· 730 reviews</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="review-grid">
+            <article class="review-card" data-reveal="scale">
+              <div class="review-card__stars" data-i18n-aria="reviews.starsAria" data-i18n-n="5" aria-label="5 out of 5 stars">★★★★★</div>
+              <h3 class="review-card__title" data-i18n="home.reviews.1.title">"The finish surprised me"</h3>
+              <p class="review-card__body" data-i18n="home.reviews.1.body">I expected something rough and plasticky. Instead the planter has a soft matte surface and the terracotta colour is genuinely warm.</p>
+              <div class="review-card__meta"><span data-i18n="home.reviews.1.name">Marta K.</span><span data-i18n="home.reviews.1.product">Hexa Planter</span><span class="review-card__verified" data-i18n="reviews.verified">✓ Verified</span></div>
+            </article>
+            <article class="review-card" data-reveal="scale" style="--reveal-delay:80ms">
+              <div class="review-card__stars" data-i18n-aria="reviews.starsAria" data-i18n-n="5" aria-label="5 out of 5 stars">★★★★★</div>
+              <h3 class="review-card__title" data-i18n="home.reviews.2.title">"Ordering was painless"</h3>
+              <p class="review-card__body" data-i18n="home.reviews.2.body">No account, no checkout form. I sent the cart over WhatsApp, got a reply in an hour, and the shelf arrived two days later.</p>
+              <div class="review-card__meta"><span data-i18n="home.reviews.2.name">Lukas M.</span><span data-i18n="home.reviews.2.product">Arc Desk Shelf</span><span class="review-card__verified" data-i18n="reviews.verified">✓ Verified</span></div>
+            </article>
+            <article class="review-card" data-reveal="scale" style="--reveal-delay:160ms">
+              <div class="review-card__stars" data-i18n-aria="reviews.starsAria" data-i18n-n="5" aria-label="5 out of 5 stars">★★★★★</div>
+              <h3 class="review-card__title" data-i18n="home.reviews.3.title">"Bought a second one"</h3>
+              <p class="review-card__body" data-i18n="home.reviews.3.body">The dragon was meant to be a gift. My brother got a photo of it instead, and I ordered another the same night.</p>
+              <div class="review-card__meta"><span data-i18n="home.reviews.3.name">Rafael D.</span><span data-i18n="home.reviews.3.product">Low-Poly Wyrm</span><span class="review-card__verified" data-i18n="reviews.verified">✓ Verified</span></div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section cta-section">
+        <div class="container">
+          <div class="cta-card" data-reveal="scale">
+            <div class="cta-card__copy">
+              <span class="eyebrow" data-i18n="home.cta.eyebrow"><span class="eyebrow__dot"></span>Custom work</span>
+              <h2 class="h2" data-i18n="home.cta.title">Need something that doesn't exist yet?</h2>
+              <p class="lede" data-i18n="home.cta.lede">Send a sketch, a dimension or a broken part. If it can be printed, we'll quote it — small runs and one-offs welcome.</p>
+            </div>
+            <div class="cta-card__actions">
+              <a class="btn btn--accent btn--lg" href="contact.html" data-i18n="home.cta.primary">Start a custom request</a>
+              <a class="btn btn--ghost btn--lg" href="faq.html" data-i18n="home.cta.secondary">Read the FAQ</a>
+            </div>
+            <span class="cta-card__mark" aria-hidden="true">✦</span>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div data-footer-mount></div>
+
+    <script src="assets/js/config.js"></script>
+    <script src="assets/js/utils.js"></script>
+    <script src="assets/js/data/products.js"></script>
+    <script src="assets/js/i18n.js"></script>
+    <script src="assets/js/data/i18n-pages.js"></script>
+    <script src="assets/js/data/i18n-products.js"></script>
+    <script src="assets/js/cart.js"></script>
+    <script src="assets/js/components.js"></script>
+    <script src="assets/js/ui.js"></script>
+    <script src="assets/js/home.js"></script>
+  </body>
+</html>

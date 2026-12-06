@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" fill="none">
+  <defs>
+    <radialGradient id="glow" cx="0.5" cy="0.25" r="0.65">
+      <stop offset="0" stop-color="#D8FF4F" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#D8FF4F" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="50" height="50" patternUnits="userSpaceOnUse">
+      <path d="M50 0H0V50" stroke="#D8FF4F" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="dock" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2D3227"/>
+      <stop offset="0.5" stop-color="#242820"/>
+      <stop offset="1" stop-color="#181B14"/>
+    </linearGradient>
+    <linearGradient id="pad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3A4033"/>
+      <stop offset="1" stop-color="#242820"/>
+    </linearGradient>
+    <filter id="blur" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="24"/>
+    </filter>
+    <filter id="soft" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="1000" fill="#191C15"/>
+  <rect width="800" height="1000" fill="url(#grid)"/>
+  <rect width="800" height="1000" fill="url(#glow)"/>
+
+  <ellipse cx="400" cy="790" rx="240" ry="42" fill="#000" opacity="0.55" filter="url(#blur)"/>
+
+  <!-- dock -->
+  <path d="M294 774V458Q294 388 400 388Q506 388 506 458V774Z" fill="url(#dock)"/>
+  <path d="M338 740V482Q338 432 400 432Q462 432 462 482V740Z" fill="#12140F"/>
+  <path d="M294 458Q294 388 400 388Q506 388 506 458" stroke="#4A5240" stroke-width="3" fill="none"/>
+  <path d="M400 388V336Q400 318 424 318" stroke="#D8FF4F" stroke-width="6" stroke-linecap="round" fill="none" opacity="0.85"/>
+  <circle cx="430" cy="318" r="8" fill="#D8FF4F"/>
+  <path d="M340 470V730" stroke="#D8FF4F" stroke-width="3" opacity="0.35"/>
+  <path d="M460 470V730" stroke="#D8FF4F" stroke-width="3" opacity="0.35"/>
+
+  <!-- base -->
+  <ellipse cx="400" cy="786" rx="206" ry="40" fill="#12140F"/>
+  <ellipse cx="400" cy="776" rx="206" ry="40" fill="#2A2F24"/>
+  <ellipse cx="400" cy="772" rx="164" ry="28" fill="#1B1E17"/>
+  <ellipse cx="400" cy="772" rx="164" ry="28" stroke="#454C3B" stroke-width="2"/>
+  <text x="400" y="782" fill="#D8FF4F" font-family="'JetBrains Mono', monospace" font-size="11" letter-spacing="4" text-anchor="middle" opacity="0.85">LAYERLAB / 05</text>
+
+  <!-- controller shadow -->
+  <ellipse cx="400" cy="706" rx="140" ry="26" fill="#000" opacity="0.5" filter="url(#soft)"/>
+
+  <!-- controller -->
+  <path d="M400 488C330 488 300 520 296 566L282 640C276 690 300 722 330 720C356 718 370 692 380 666L394 628C398 620 402 620 406 628L420 666C430 692 444 718 470 720C500 722 524 690 518 640L504 566C500 520 470 488 400 488Z" fill="url(#pad)" stroke="#4A5240" stroke-width="2.5"/>
+  <path d="M338 508C370 496 430 496 462 508" stroke="#65705A" stroke-opacity="0.5" stroke-width="3" stroke-linecap="round"/>
+  <path d="M300 636C312 660 320 684 316 704" stroke="#D8FF4F" stroke-opacity="0.5" stroke-width="3" stroke-linecap="round"/>
+  <path d="M500 636C488 660 480 684 484 704" stroke="#D8FF4F" stroke-opacity="0.5" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- d-pad -->
+  <g fill="#12140F">
+    <rect x="324" y="538" width="45" height="16" rx="5"/>
+    <rect x="339" y="523" width="16" height="46" rx="5"/>
+  </g>
+  <circle cx="347" cy="545" r="6" fill="#2A2F24"/>
+
+  <!-- face buttons -->
+  <g>
+    <circle cx="458" cy="524" r="9" fill="#BD6B4B"/>
+    <circle cx="481" cy="547" r="9" fill="#D8FF4F"/>
+    <circle cx="458" cy="570" r="9" fill="#A9B79A"/>
+    <circle cx="435" cy="547" r="9" fill="#E5A83C"/>
+  </g>
+
+  <!-- sticks -->
+  <g>
+    <circle cx="370" cy="612" r="24" fill="#1B1E17" stroke="#4A5240" stroke-width="2"/>
+    <circle cx="370" cy="612" r="13" fill="#30362A" stroke="#D8FF4F" stroke-width="2"/>
+    <circle cx="435" cy="618" r="24" fill="#1B1E17" stroke="#4A5240" stroke-width="2"/>
+    <circle cx="435" cy="618" r="13" fill="#30362A" stroke="#D8FF4F" stroke-width="2"/>
+  </g>
+
+  <!-- touch pad -->
+  <rect x="386" y="512" width="36" height="26" rx="7" fill="#1B1E17" stroke="#4A5240" stroke-width="2"/>
+  <path d="M394 522H414" stroke="#D8FF4F" stroke-opacity="0.5" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- cradle arms -->
+  <path d="M286 704Q286 748 400 748Q514 748 514 704" stroke="#2D3227" stroke-width="22" stroke-linecap="round" fill="none"/>
+  <path d="M300 704Q300 736 400 736Q500 736 500 704" stroke="#D8FF4F" stroke-width="3" stroke-linecap="round" fill="none" opacity="0.55"/>
+
+  <!-- labels -->
+  <g stroke="#D8FF4F" stroke-opacity="0.5" stroke-width="1.5">
+    <path d="M62 132V62H132"/>
+    <path d="M738 868V938H668"/>
+    <path d="M612 430H714M612 430L596 414M612 430L596 446"/>
+  </g>
+  <g fill="#F4F1EA" font-family="'JetBrains Mono', monospace">
+    <text x="62" y="888" font-size="19" letter-spacing="3">CONTROLLER DOCK</text>
+    <text x="62" y="920" font-size="14" letter-spacing="2" opacity="0.55">UNIVERSAL CRADLE / MATTE PLA</text>
+    <text x="700" y="92" font-size="16" letter-spacing="2" text-anchor="middle">05</text>
+    <text x="62" y="168" font-size="12" letter-spacing="2" opacity="0.55">FITS PS5 / XBOX / SWITCH PRO</text>
+    <text x="624" y="418" font-size="12" letter-spacing="2" opacity="0.6" text-anchor="end">HEADPHONE HOOK</text>
+  </g>
+  <circle cx="700" cy="78" r="30" stroke="#D8FF4F" stroke-opacity="0.4" stroke-width="1.5"/>
+  <g transform="translate(602 860)">
+    <rect width="136" height="34" rx="17" fill="#D8FF4F"/>
+    <text x="68" y="22" fill="#12140F" font-family="'JetBrains Mono', monospace" font-size="11" letter-spacing="1.6" text-anchor="middle">NON-SLIP BASE</text>
+  </g>
+</svg>

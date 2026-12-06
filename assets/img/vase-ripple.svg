@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F2E7D8"/>
+      <stop offset="1" stop-color="#E8D8C4"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.3" cy="0.12" r="0.75">
+      <stop offset="0" stop-color="#FFF9F0" stop-opacity="1"/>
+      <stop offset="1" stop-color="#FFF9F0" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="50" height="50" patternUnits="userSpaceOnUse">
+      <path d="M50 0H0V50" stroke="#7A4A34" stroke-opacity="0.09" stroke-width="1"/>
+    </pattern>
+    <pattern id="layers" width="620" height="18" patternUnits="userSpaceOnUse">
+      <path d="M0 9C155 2 310 16 465 9S620 2 620 9" stroke="#41513B" stroke-opacity="0.22" stroke-width="1.4" fill="none"/>
+    </pattern>
+    <linearGradient id="vase" x1="0" y1="0" x2="1" y2="0.2">
+      <stop offset="0" stop-color="#B8C5A7"/>
+      <stop offset="0.45" stop-color="#A3B391"/>
+      <stop offset="1" stop-color="#7C8F6F"/>
+    </linearGradient>
+    <filter id="blur" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="24"/>
+    </filter>
+    <clipPath id="vaseClip">
+      <path d="M400 238C318 248 280 314 296 392C310 462 258 520 276 596C294 674 330 742 400 772C470 742 506 674 524 596C542 520 490 462 504 392C520 314 482 248 400 238Z"/>
+    </clipPath>
+  </defs>
+
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <rect width="800" height="1000" fill="url(#grid)"/>
+  <rect width="800" height="1000" fill="url(#glow)"/>
+
+  <ellipse cx="400" cy="782" rx="190" ry="38" fill="#59392B" opacity="0.25" filter="url(#blur)"/>
+
+  <!-- vase -->
+  <path d="M400 238C318 248 280 314 296 392C310 462 258 520 276 596C294 674 330 742 400 772C470 742 506 674 524 596C542 520 490 462 504 392C520 314 482 248 400 238Z" fill="url(#vase)"/>
+  <g clip-path="url(#vaseClip)">
+    <rect x="240" y="236" width="340" height="548" fill="url(#layers)"/>
+    <path d="M334 260C300 340 330 418 310 492C292 562 308 660 366 748C330 660 326 580 348 506C370 430 352 350 372 270Z" fill="#DDE5D2" opacity="0.55"/>
+    <path d="M436 258C466 330 448 410 466 488C484 566 470 660 424 750C458 660 466 578 446 502C426 426 440 342 420 272Z" fill="#5D6D53" opacity="0.35"/>
+    <path d="M400 238C390 380 410 560 400 772" stroke="#43513D" stroke-opacity="0.22" stroke-width="2"/>
+  </g>
+
+  <!-- rim -->
+  <ellipse cx="400" cy="240" rx="92" ry="25" fill="#D7E0CC"/>
+  <ellipse cx="400" cy="241" rx="76" ry="18" fill="#414D3B"/>
+  <ellipse cx="400" cy="245" rx="62" ry="13" fill="#2D3529"/>
+  <path d="M308 240C308 254 348 268 400 268C452 268 492 254 492 240" stroke="#5B6C51" stroke-opacity="0.5" stroke-width="2" fill="none"/>
+
+  <!-- sticker -->
+  <g transform="translate(614 214) rotate(-7)">
+    <rect width="118" height="34" rx="17" fill="#D8FF4F"/>
+    <text x="59" y="22" fill="#12140F" font-family="'JetBrains Mono', monospace" font-size="11" letter-spacing="1.6" text-anchor="middle">VASE MODE</text>
+  </g>
+
+  <!-- technical marks -->
+  <g stroke="#5A3A2B" stroke-opacity="0.5" stroke-width="1.5">
+    <path d="M62 132V62H132"/>
+    <path d="M738 868V938H668"/>
+    <path d="M682 248H706M682 768H706M694 248V768"/>
+    <path d="M688 248L694 240L700 248M688 768L694 776L700 768"/>
+  </g>
+  <g fill="#4C3125" font-family="'JetBrains Mono', monospace">
+    <text x="62" y="888" font-size="19" letter-spacing="3">RIPPLE VASE</text>
+    <text x="62" y="920" font-size="14" letter-spacing="2" opacity="0.65">SAGE PLA / 0.6 MM LAYERS</text>
+    <text x="718" y="514" font-size="13" letter-spacing="2" opacity="0.6" transform="rotate(90 718 514)">280 MM</text>
+    <text x="700" y="92" font-size="16" letter-spacing="2" text-anchor="middle">02</text>
+    <text x="62" y="168" font-size="12" letter-spacing="2" opacity="0.6">SPIRAL / ONE CONTINUOUS LINE</text>
+  </g>
+  <circle cx="700" cy="78" r="30" stroke="#5A3A2B" stroke-opacity="0.45" stroke-width="1.5"/>
+</svg>

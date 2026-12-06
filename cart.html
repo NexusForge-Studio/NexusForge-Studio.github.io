@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Order request — LayerLab</title>
+    <meta name="description" content="Review your LayerLab order request, choose shipping or pickup, and send it by email or WhatsApp. No online payment.">
+    <meta name="robots" content="noindex">
+    <meta name="theme-color" content="#f4f1ea">
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&family=Inter:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/tokens.css">
+    <link rel="stylesheet" href="assets/css/base.css">
+    <link rel="stylesheet" href="assets/css/components.css">
+    <link rel="stylesheet" href="assets/css/layout.css">
+    <link rel="stylesheet" href="assets/css/cart.css">
+  </head>
+  <body data-page="cart" id="top">
+    <a class="skip-link" href="#main" data-i18n="common.skip">Skip to content</a>
+    <div data-header-mount></div>
+
+    <main id="main">
+      <section class="order-hero">
+        <div class="container">
+          <nav class="breadcrumbs" data-i18n-aria="a11y.breadcrumb" aria-label="Breadcrumb">
+            <a href="index.html" data-i18n="crumb.home">Home</a>
+            <span class="breadcrumbs__sep" aria-hidden="true">/</span>
+            <a href="shop.html" data-i18n="crumb.shop">Shop</a>
+            <span class="breadcrumbs__sep" aria-hidden="true">/</span>
+            <span aria-current="page" data-i18n="crumb.order">Order request</span>
+          </nav>
+
+          <div class="order-hero__grid">
+            <div>
+              <span class="eyebrow" data-reveal data-i18n="cart.hero.eyebrow"><span class="eyebrow__dot"></span>Step 2 of 3 · review &amp; send</span>
+              <h1 class="h1" data-reveal data-i18n-html="cart.hero.titleHtml">Your order <span class="serif">request</span></h1>
+              <p class="lede" data-reveal data-i18n="cart.hero.lede">No checkout, no card form. Send the list and we reply with availability, an invoice and a delivery date.</p>
+            </div>
+            <ol class="order-steps" data-reveal="right">
+              <li class="is-done"><span>01</span><span data-i18n="cart.step.picked">Picked</span></li>
+              <li class="is-current"><span>02</span><span data-i18n="cart.step.review">Review</span></li>
+              <li><span>03</span><span data-i18n="cart.step.send">Send</span></li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--flush-top order-section">
+        <div class="container">
+          <div class="empty-state" data-cart-empty hidden>
+            <span class="empty-state__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8 12 3 3 8v8l9 5 9-5Z"/><path d="m3 8 9 5 9-5M12 13v8"/></svg>
+            </span>
+            <h2 class="h3" data-i18n="cart.empty.title">Your cart is empty</h2>
+            <p data-i18n="cart.empty.body">Add a few objects and come back here to turn them into an order request. The cable clips are a good place to start.</p>
+            <a class="btn btn--accent" href="shop.html"><span data-i18n="cart.empty.button">Browse the shop</span>
+              <svg class="btn__icon btn__icon--arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+
+          <div class="order-layout" data-cart-content hidden>
+            <div class="order-main">
+              <section class="order-block" aria-labelledby="cart-items-title">
+                <div class="order-block__head">
+                  <h2 class="h3" id="cart-items-title" data-i18n="cart.inCart">In the cart</h2>
+                  <span class="order-block__meta" data-i18n="cart.inCartMeta">Printed to order · 2–3 days</span>
+                </div>
+                <div data-cart-items></div>
+              </section>
+
+              <section class="order-block" aria-labelledby="details-title">
+                <div class="order-block__head">
+                  <h2 class="h3" id="details-title" data-i18n="cart.details">Your details</h2>
+                  <span class="order-block__meta" data-i18n="cart.detailsMeta">Only used to reply to this request</span>
+                </div>
+
+                <form class="order-form" data-order-form novalidate>
+                  <div class="form-row form-row--2">
+                    <label class="field">
+                      <span class="field__label" data-i18n="cart.form.name">Name</span>
+                      <input class="input" type="text" name="name" autocomplete="name" data-i18n-placeholder="cart.form.namePlaceholder" placeholder="Alex Morgan" required>
+                    </label>
+                    <label class="field">
+                      <span class="field__label" data-i18n="cart.form.email">Email</span>
+                      <input class="input" type="email" name="email" autocomplete="email" placeholder="alex@example.com" required>
+                    </label>
+                  </div>
+
+                  <div class="form-row form-row--2">
+                    <label class="field">
+                      <span class="field__label"><span data-i18n="cart.form.phone">Phone</span> <span class="text-muted" data-i18n="cart.form.phoneOptional">(optional)</span></span>
+                      <input class="input" type="tel" name="phone" autocomplete="tel" data-i18n-placeholder="cart.form.phonePlaceholder" placeholder="For delivery questions">
+                    </label>
+                    <div class="field">
+                      <span class="field__label" data-i18n="cart.form.preferredReply">Preferred reply</span>
+                      <span class="order-inline-choices">
+                        <label class="choice">
+                          <input type="radio" name="contact" value="email" data-contact-preference checked>
+                          <span class="choice__text"><strong data-i18n="cart.form.email">Email</strong></span>
+                        </label>
+                        <label class="choice">
+                          <input type="radio" name="contact" value="whatsapp" data-contact-preference>
+                          <span class="choice__text"><strong>WhatsApp</strong></span>
+                        </label>
+                      </span>
+                    </div>
+                  </div>
+
+                  <label class="field">
+                    <span class="field__label" data-i18n="cart.form.notes">Anything we should know?</span>
+                    <textarea class="textarea" name="notes" data-i18n-placeholder="cart.form.notesPlaceholder" placeholder="Gift note, deadline, colour match, delivery instructions…"></textarea>
+                    <span class="field__hint" data-i18n="cart.form.notesHint">If you need a specific shade, describe it here and we'll send photo options.</span>
+                  </label>
+                </form>
+
+                <div class="note order-note">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg>
+                  <span data-i18n="cart.noteText">This is a request, not a paid order. Nothing is charged online. We confirm price, shipping and lead time first, then send an invoice. Your cart stays saved on this device until you clear it.</span>
+                </div>
+              </section>
+            </div>
+
+            <aside class="order-aside" data-i18n-aria="a11y.orderSummary" aria-label="Order summary">
+              <div data-cart-summary></div>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--tight order-help">
+        <div class="container">
+          <div class="order-help__grid">
+            <div>
+              <h2 class="h4" data-i18n="cart.help.title">Prefer to talk?</h2>
+              <p data-i18n="cart.help.body">Message the studio directly — we can build the order for you.</p>
+            </div>
+            <div class="order-help__actions">
+              <a class="btn btn--ghost btn--sm" href="https://wa.me/31612345678" data-site-whatsapp target="_blank" rel="noopener" data-i18n="cart.help.whatsapp">WhatsApp the studio</a>
+              <a class="btn btn--ghost btn--sm" href="contact.html" data-i18n="cart.help.contact">Contact options</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div data-footer-mount></div>
+
+    <script src="assets/js/config.js"></script>
+    <script src="assets/js/utils.js"></script>
+    <script src="assets/js/data/products.js"></script>
+    <script src="assets/js/i18n.js"></script>
+    <script src="assets/js/data/i18n-pages.js"></script>
+    <script src="assets/js/data/i18n-products.js"></script>
+    <script src="assets/js/cart.js"></script>
+    <script src="assets/js/components.js"></script>
+    <script src="assets/js/ui.js"></script>
+    <script src="assets/js/cart-page.js"></script>
+  </body>
+</html>

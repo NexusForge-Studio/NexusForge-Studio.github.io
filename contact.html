@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contact — LayerLab</title>
+    <meta name="description" content="Contact LayerLab about an order, a custom print or a material question. Email, WhatsApp or the studio form — we reply within one working day.">
+    <meta name="theme-color" content="#f4f1ea">
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&family=Inter:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/tokens.css">
+    <link rel="stylesheet" href="assets/css/base.css">
+    <link rel="stylesheet" href="assets/css/components.css">
+    <link rel="stylesheet" href="assets/css/layout.css">
+    <link rel="stylesheet" href="assets/css/pages.css">
+  </head>
+  <body data-page="contact" id="top">
+    <a class="skip-link" href="#main" data-i18n="common.skip">Skip to content</a>
+    <div data-header-mount></div>
+
+    <main id="main">
+      <section class="page-hero page-hero--compact">
+        <div class="container">
+          <nav class="breadcrumbs" data-i18n-aria="a11y.breadcrumb" aria-label="Breadcrumb">
+            <a href="index.html" data-i18n="crumb.home">Home</a>
+            <span class="breadcrumbs__sep" aria-hidden="true">/</span>
+            <span aria-current="page" data-i18n="crumb.contact">Contact</span>
+          </nav>
+
+          <div class="page-hero__grid page-hero__grid--contact">
+            <div class="page-hero__copy">
+              <span class="eyebrow" data-reveal data-i18n="contact.hero.eyebrow"><span class="eyebrow__dot"></span>Replies within one working day</span>
+              <h1 class="h1" data-reveal data-i18n-html="contact.hero.titleHtml">Talk to the <span class="serif">studio</span>.</h1>
+              <p class="lede" data-reveal data-i18n="contact.hero.lede">Order questions, colour matching, custom parts or wholesale — it all lands in the same inbox. Tell us what you need and we'll answer plainly.</p>
+            </div>
+
+            <div class="contact-quick" data-reveal="right">
+              <a class="contact-quick__item" href="mailto:hello@layerlab.studio">
+                <span class="contact-quick__icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+                </span>
+                <span>
+                  <small data-i18n="contact.quick.email">Email</small>
+                  <strong>hello@layerlab.studio</strong>
+                </span>
+              </a>
+              <a class="contact-quick__item" href="https://wa.me/31612345678" data-site-whatsapp target="_blank" rel="noopener">
+                <span class="contact-quick__icon">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 1.8a8.2 8.2 0 1 1-4.2 15.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 0 1 12 3.8Zm-3 4.3c-.2 0-.5 0-.7.3-.3.3-.9.9-.9 2s.8 2.2 1 2.4c.1.2 1.6 2.6 4 3.5 1.9.8 2.3.6 2.7.6.5 0 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2l-.5-.3-1.8-.9c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.6.1a6.7 6.7 0 0 1-3.3-2.9c-.1-.2 0-.4.1-.5l.5-.6c.1-.2.1-.3.2-.5v-.4l-.9-2c-.2-.5-.4-.4-.6-.4Z"/></svg>
+                </span>
+                <span>
+                  <small data-i18n="contact.quick.whatsapp">WhatsApp</small>
+                  <strong data-site-phone>+31 6 1234 5678</strong>
+                </span>
+              </a>
+              <a class="contact-quick__item" href="tel:+31612345678" data-site-phone-href>
+                <span class="contact-quick__icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h3l2 5-2 1a12 12 0 0 0 6 6l1-2 5 2v3a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2Z"/></svg>
+                </span>
+                <span>
+                  <small data-i18n="contact.quick.phone">Phone</small>
+                  <strong data-site-phone>+31 6 1234 5678</strong>
+                </span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--flush-top contact-section">
+        <div class="container contact-layout">
+          <div class="contact-form-card" data-reveal>
+            <div class="contact-form-card__head">
+              <span class="eyebrow" data-i18n="contact.form.eyebrow"><span class="eyebrow__dot"></span>Send a message</span>
+              <h2 class="h3" data-i18n="contact.form.title">What can we make for you?</h2>
+            </div>
+
+            <form class="contact-form" data-contact-form novalidate>
+              <div class="form-row form-row--2">
+                <label class="field">
+                  <span class="field__label" data-i18n="contact.form.name">Name</span>
+                  <input class="input" type="text" name="name" autocomplete="name" data-i18n-placeholder="contact.form.namePlaceholder" placeholder="Alex Morgan" required>
+                </label>
+                <label class="field">
+                  <span class="field__label" data-i18n="contact.form.email">Email</span>
+                  <input class="input" type="email" name="email" autocomplete="email" placeholder="alex@example.com" required>
+                </label>
+              </div>
+
+              <label class="field">
+                <span class="field__label" data-i18n="contact.form.topic">What is it about?</span>
+                <select class="select" name="topic">
+                  <option data-i18n="contact.topic.order">An existing order</option>
+                  <option data-i18n="contact.topic.custom">A custom print</option>
+                  <option data-i18n="contact.topic.materials">Materials &amp; colours</option>
+                  <option data-i18n="contact.topic.wholesale">Wholesale / batch</option>
+                  <option data-i18n="contact.topic.other">Something else</option>
+                </select>
+              </label>
+
+              <label class="field">
+                <span class="field__label" data-i18n="contact.form.message">Message</span>
+                <textarea class="textarea" name="message" data-i18n-placeholder="contact.form.messagePlaceholder" placeholder="Tell us the size, quantity, colour and deadline if you have one. A rough sketch is fine — you can email a file after we reply." required></textarea>
+              </label>
+
+              <div class="contact-form__foot">
+                <button class="btn btn--accent btn--lg" type="submit">
+                  <span data-contact-submit-label data-i18n="contact.form.submit">Send message</span>
+                  <svg class="btn__icon btn__icon--arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                </button>
+                <p class="field__hint" data-i18n="contact.form.hint">This opens your email app with the message prefilled. No account needed.</p>
+              </div>
+
+              <div class="contact-status" data-contact-status hidden role="status"></div>
+            </form>
+          </div>
+
+          <aside class="contact-aside">
+            <div class="contact-panel" data-reveal="right">
+              <h2 class="h4" data-i18n="contact.hours.title">Studio hours</h2>
+              <ul class="contact-hours">
+                <li><span data-i18n="contact.hours.monFri">Mon–Fri</span><span>09:00–17:00 CET</span></li>
+                <li><span data-i18n="contact.hours.saturday">Saturday</span><span data-i18n="contact.hours.byMessage">By message</span></li>
+                <li><span data-i18n="contact.hours.sunday">Sunday</span><span data-i18n="contact.hours.closed">Closed</span></li>
+              </ul>
+              <p class="contact-panel__note" data-i18n="contact.hours.note">Messages sent outside these hours get answered the next working morning. Custom quotes can take an extra day.</p>
+            </div>
+
+            <div class="contact-panel contact-panel--dark" data-reveal="right" style="--reveal-delay:80ms">
+              <span class="tag tag--lime" data-i18n="contact.shipping.tag">Shipping</span>
+              <h2 class="h4" data-i18n="contact.shipping.title">Ships across the EU</h2>
+              <p data-i18n="contact.shipping.body">Flat €4.90, free over €60. Local pickup is free from the studio — we'll send the address when the order is confirmed.</p>
+              <a class="link-arrow" href="faq.html#shipping"><span data-i18n="contact.shipping.link">Shipping &amp; returns</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+              </a>
+            </div>
+
+            <div class="contact-panel" data-reveal="right" style="--reveal-delay:160ms">
+              <h2 class="h4" data-i18n="contact.email.title">Email address</h2>
+              <div class="contact-copy">
+                <code>hello@layerlab.studio</code>
+                <button class="btn btn--ghost btn--sm" type="button" data-copy-email data-i18n="contact.email.copy">Copy</button>
+              </div>
+              <p class="contact-panel__note" data-i18n="contact.email.note">Prefer a different channel? The WhatsApp link above goes straight to the same phone.</p>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section section--tight">
+        <div class="container">
+          <div class="info-cards">
+            <a class="info-card" href="faq.html" data-reveal>
+              <span class="info-card__label" data-i18n="contact.cards.1.label">Before you write</span>
+              <h2 class="h4" data-i18n="contact.cards.1.title">The answer might be in the FAQ</h2>
+              <p data-i18n="contact.cards.1.body">Lead times, shipping costs, returns and material questions are all covered there.</p>
+              <span class="link-arrow"><span data-i18n="contact.cards.1.link">Read the FAQ</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+              </span>
+            </a>
+            <a class="info-card" href="cart.html" data-reveal style="--reveal-delay:80ms">
+              <span class="info-card__label" data-i18n="contact.cards.2.label">Ready to order</span>
+              <h2 class="h4" data-i18n="contact.cards.2.title">Send an order request</h2>
+              <p data-i18n="contact.cards.2.body">Build a cart, add your details, and send the list by email or WhatsApp. No payment online.</p>
+              <span class="link-arrow"><span data-i18n="contact.cards.2.link">Open the cart</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+              </span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div data-footer-mount></div>
+
+    <script src="assets/js/config.js"></script>
+    <script src="assets/js/utils.js"></script>
+    <script src="assets/js/data/products.js"></script>
+    <script src="assets/js/i18n.js"></script>
+    <script src="assets/js/data/i18n-pages.js"></script>
+    <script src="assets/js/data/i18n-products.js"></script>
+    <script src="assets/js/cart.js"></script>
+    <script src="assets/js/components.js"></script>
+    <script src="assets/js/ui.js"></script>
+    <script src="assets/js/contact.js"></script>
+  </body>
+</html>

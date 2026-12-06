@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#EDE2D3"/>
+      <stop offset="1" stop-color="#E2D2BE"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.35" cy="0.2" r="0.7">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="50" height="50" patternUnits="userSpaceOnUse">
+      <path d="M50 0H0V50" stroke="#7A4A34" stroke-opacity="0.075" stroke-width="1"/>
+    </pattern>
+    <filter id="blur" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="22"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <rect width="800" height="1000" fill="url(#grid)"/>
+  <rect width="800" height="1000" fill="url(#glow)"/>
+
+  <ellipse cx="420" cy="792" rx="270" ry="42" fill="#6B5744" opacity="0.22" filter="url(#blur)"/>
+
+  <!-- far wing -->
+  <g>
+    <path d="M350 512L300 280L400 340Z" fill="#6F8D2E"/>
+    <path d="M400 340L300 280L462 308Z" fill="#82A336"/>
+    <path d="M400 340L462 308L472 430Z" fill="#93B53D"/>
+    <path d="M350 512L400 340L472 430Z" fill="#7A992F"/>
+    <path d="M350 512L472 430L522 388L512 492Z" fill="#64812A"/>
+    <path d="M462 308L522 388L472 430Z" fill="#73912C"/>
+  </g>
+
+  <!-- tail -->
+  <g>
+    <path d="M498 588L600 618L684 692L742 638L700 716L608 690L516 650Z" fill="#A7D51F"/>
+    <path d="M600 618L684 692L700 716L608 690Z" fill="#8DBB19"/>
+    <path d="M684 692L742 638L700 716Z" fill="#7AA714"/>
+    <path d="M516 650L608 690L700 716L560 660Z" fill="#B7E62F"/>
+    <path d="M600 618L684 692L560 660Z" fill="#9CC51C"/>
+    <path d="M660 610L672 578L690 612Z" fill="#D8FF4F"/>
+    <path d="M700 646L714 612L728 652Z" fill="#C2EE2B"/>
+    <path d="M620 590L632 558L650 594Z" fill="#C2EE2B"/>
+  </g>
+
+  <!-- body -->
+  <g>
+    <path d="M300 542L320 498L402 488L482 528L512 598L464 652L380 652L318 612Z" fill="#C2EE2B"/>
+    <path d="M320 498L402 488L380 558L318 612Z" fill="#D8FF4F"/>
+    <path d="M402 488L482 528L432 600L380 558Z" fill="#B7E62F"/>
+    <path d="M318 612L380 558L432 600L380 652Z" fill="#A7D51F"/>
+    <path d="M432 600L482 528L512 598L464 652Z" fill="#93C21F"/>
+    <path d="M318 612L380 652L432 600" fill="#B7E62F" opacity="0.7"/>
+    <path d="M402 488L380 558L432 600" fill="#C2EE2B" opacity="0.7"/>
+    <!-- belly plates -->
+    <path d="M340 598L390 640L420 618L372 576Z" fill="#E8F7B0"/>
+    <path d="M372 576L420 618L446 590L404 550Z" fill="#DDEB9C"/>
+  </g>
+
+  <!-- back spikes -->
+  <g fill="#D8FF4F">
+    <path d="M332 500L350 462L368 502Z"/>
+    <path d="M382 486L402 442L422 490Z"/>
+    <path d="M438 496L460 452L478 506Z"/>
+    <path d="M490 526L516 490L522 542Z"/>
+  </g>
+
+  <!-- neck & head -->
+  <g>
+    <path d="M300 542L320 498L258 470L236 512Z" fill="#B7E62F"/>
+    <path d="M258 470L320 498L300 542L250 512Z" fill="#A7D51F"/>
+    <path d="M258 470L320 498L286 438L246 448Z" fill="#C2EE2B"/>
+    <path d="M246 448L286 438L258 402L224 428Z" fill="#D8FF4F"/>
+    <path d="M224 428L258 402L214 414L188 438Z" fill="#C2EE2B"/>
+    <path d="M188 438L214 414L196 452L160 470Z" fill="#B7E62F"/>
+    <path d="M188 438L160 470L204 488L214 414Z" fill="#A7D51F"/>
+    <path d="M160 470L204 488L216 518L180 508L158 488Z" fill="#93C21F"/>
+    <path d="M216 518L204 488L246 506L258 530Z" fill="#B7E62F"/>
+    <path d="M204 488L214 414L246 448L246 506Z" fill="#C2EE2B"/>
+    <path d="M214 414L224 428L246 448Z" fill="#D8FF4F"/>
+    <path d="M214 414L196 452L188 438Z" fill="#B7E62F"/>
+    <!-- horn -->
+    <path d="M246 448L256 392L276 438Z" fill="#D8FF4F"/>
+    <path d="M256 392L286 438L276 438Z" fill="#A7D51F"/>
+    <!-- eye -->
+    <path d="M232 446L250 452L238 462Z" fill="#12140F"/>
+    <path d="M232 446L238 452L230 456Z" fill="#F4F1EA"/>
+    <!-- teeth -->
+    <path d="M164 482L174 490L166 496Z" fill="#F4F1EA"/>
+    <path d="M178 486L188 494L180 500Z" fill="#F4F1EA"/>
+  </g>
+
+  <!-- legs -->
+  <g>
+    <path d="M332 618L376 640L362 760L330 760L314 664Z" fill="#A7D51F"/>
+    <path d="M332 618L376 640L356 704L314 664Z" fill="#93C21F"/>
+    <path d="M362 760L400 760L404 782L326 782L322 760Z" fill="#C2EE2B"/>
+    <path d="M468 640L506 650L512 764L482 764L462 680Z" fill="#8DBB19"/>
+    <path d="M468 640L506 650L492 706L462 680Z" fill="#7AA714"/>
+    <path d="M482 764L526 764L530 786L466 786L462 764Z" fill="#A7D51F"/>
+    <!-- claws -->
+    <path d="M322 782L330 794L336 782Z" fill="#12140F"/>
+    <path d="M340 782L348 794L354 782Z" fill="#12140F"/>
+    <path d="M466 786L474 798L480 786Z" fill="#12140F"/>
+    <path d="M484 786L492 798L498 786Z" fill="#12140F"/>
+  </g>
+
+  <!-- near wing -->
+  <g>
+    <path d="M364 522L336 338L430 374Z" fill="#D8FF4F"/>
+    <path d="M430 374L336 338L474 350Z" fill="#C2EE2B"/>
+    <path d="M430 374L474 350L484 452Z" fill="#B7E62F"/>
+    <path d="M364 522L430 374L484 452Z" fill="#C2EE2B"/>
+    <path d="M364 522L484 452L508 512L460 548Z" fill="#A7D51F"/>
+    <path d="M474 350L508 512L484 452Z" fill="#B7E62F"/>
+    <path d="M430 374L484 452L460 548L400 470Z" fill="#D8FF4F" opacity="0.55"/>
+  </g>
+
+  <!-- callout -->
+  <g stroke="#5A3A2B" stroke-opacity="0.5" stroke-width="1.5">
+    <path d="M62 132V62H132"/>
+    <path d="M738 868V938H668"/>
+    <path d="M486 356L600 268H700"/>
+    <circle cx="486" cy="356" r="3.5" fill="#5A3A2B" stroke="none"/>
+  </g>
+  <text x="600" y="252" fill="#5A3A2B" font-family="'JetBrains Mono', monospace" font-size="12" letter-spacing="2" opacity="0.65">248 FACETS</text>
+
+  <!-- labels -->
+  <g fill="#4C3125" font-family="'JetBrains Mono', monospace">
+    <text x="62" y="888" font-size="19" letter-spacing="3">LOW-POLY WYRM</text>
+    <text x="62" y="920" font-size="14" letter-spacing="2" opacity="0.65">LIME PLA / 0.2 MM / 150 MM TALL</text>
+    <text x="700" y="92" font-size="16" letter-spacing="2" text-anchor="middle">06</text>
+    <text x="62" y="168" font-size="12" letter-spacing="2" opacity="0.6">DESIGNED IN-HOUSE / PRINTED SOLID</text>
+  </g>
+  <circle cx="700" cy="78" r="30" stroke="#5A3A2B" stroke-opacity="0.45" stroke-width="1.5"/>
+</svg>

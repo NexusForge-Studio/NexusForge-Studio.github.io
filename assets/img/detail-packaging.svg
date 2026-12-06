@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F1ECE2"/>
+      <stop offset="1" stop-color="#E6DED1"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.3" cy="0.15" r="0.7">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="50" height="50" patternUnits="userSpaceOnUse">
+      <path d="M50 0H0V50" stroke="#5A3A2B" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+    <filter id="blur" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="24"/>
+    </filter>
+    <filter id="soft" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="6"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <rect width="800" height="1000" fill="url(#grid)"/>
+  <rect width="800" height="1000" fill="url(#glow)"/>
+
+  <ellipse cx="420" cy="810" rx="260" ry="44" fill="#6F5843" opacity="0.22" filter="url(#blur)"/>
+
+  <!-- box -->
+  <path d="M230 510L430 440L590 492L380 560Z" fill="#DABF96"/>
+  <path d="M380 560L590 492V720L380 790Z" fill="#C9A97C"/>
+  <path d="M230 510L380 560V790L230 735Z" fill="#B08D5F"/>
+  <path d="M230 510L430 440L590 492L380 560Z" fill="none" stroke="#96764E" stroke-width="2"/>
+  <path d="M380 560V790M230 510V735M590 492V720" stroke="#96764E" stroke-opacity="0.7" stroke-width="2"/>
+
+  <!-- top seam -->
+  <path d="M305 475L490 540" stroke="#8F704A" stroke-opacity="0.55" stroke-width="2" stroke-dasharray="5 6"/>
+
+  <!-- tissue paper -->
+  <path d="M286 496C292 470 312 462 322 484C332 462 352 466 356 490C374 476 392 488 388 508L300 522Z" fill="#F4EDDF"/>
+  <path d="M300 522L388 508L394 518L304 532Z" fill="#DFD2BB"/>
+
+  <!-- lime tape -->
+  <path d="M362 505L426 482L462 495L398 518Z" fill="#D8FF4F"/>
+  <path d="M398 518L462 495V714L398 738Z" fill="#C2EE2B"/>
+  <path d="M398 518L462 495" stroke="#8FB21F" stroke-width="2" opacity="0.5"/>
+  <path d="M404 540L454 522M404 566L454 548M404 592L454 574M404 618L454 600M404 644L454 626M404 670L454 652M404 696L454 678" stroke="#F4FFD1" stroke-opacity="0.55" stroke-width="2"/>
+
+  <!-- label -->
+  <g transform="translate(408 590) rotate(-18)">
+    <rect width="120" height="76" rx="6" fill="#FFFDF8"/>
+    <rect x="10" y="10" width="26" height="26" rx="5" fill="#12140F"/>
+    <path d="M23 17L30 21V27L23 31L16 27V21Z" stroke="#D8FF4F" stroke-width="1.4" fill="none"/>
+    <text x="44" y="22" fill="#12140F" font-family="'JetBrains Mono', monospace" font-size="10" letter-spacing="1">LAYER</text>
+    <text x="44" y="33" fill="#12140F" font-family="'JetBrains Mono', monospace" font-size="10" letter-spacing="1">LAB</text>
+    <text x="10" y="58" fill="#6C6F64" font-family="'JetBrains Mono', monospace" font-size="7" letter-spacing="1.2">PRINTED TO ORDER</text>
+    <text x="10" y="67" fill="#6C6F64" font-family="'JetBrains Mono', monospace" font-size="7" letter-spacing="1.2">PACKED BY HAND</text>
+  </g>
+
+  <!-- card leaning -->
+  <g transform="translate(276 672) rotate(8)">
+    <rect width="96" height="62" rx="4" fill="#FFFDF8"/>
+    <path d="M12 20H60M12 30H74M12 40H52" stroke="#C9B9A4" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="76" cy="18" r="8" fill="#D8FF4F"/>
+  </g>
+
+  <!-- small printed cube -->
+  <g transform="translate(620 716)">
+    <path d="M0 26L36 8L72 24L36 44Z" fill="#C2EE2B"/>
+    <path d="M36 44L72 24V60L36 82Z" fill="#9BC427"/>
+    <path d="M0 26L36 44V82L0 62Z" fill="#B7E62F"/>
+    <path d="M0 26L36 8L72 24L36 44Z" fill="none" stroke="#7E9C33" stroke-width="1.5"/>
+  </g>
+
+  <!-- labels -->
+  <g stroke="#5A3A2B" stroke-opacity="0.5" stroke-width="1.5">
+    <path d="M62 132V62H132"/>
+    <path d="M738 868V938H668"/>
+  </g>
+  <g fill="#4C3125" font-family="'JetBrains Mono', monospace">
+    <text x="62" y="888" font-size="19" letter-spacing="3">PACKED BY HAND</text>
+    <text x="62" y="920" font-size="14" letter-spacing="2" opacity="0.65">RECYCLED KRAFT / PLASTIC-FREE</text>
+    <text x="62" y="168" font-size="12" letter-spacing="2" opacity="0.6">TISSUE WRAP / REUSABLE BOX</text>
+  </g>
+  <text x="700" y="92" fill="#4C3125" font-family="'JetBrains Mono', monospace" font-size="16" letter-spacing="2" text-anchor="middle">B</text>
+  <circle cx="700" cy="78" r="30" stroke="#5A3A2B" stroke-opacity="0.45" stroke-width="1.5"/>
+  <g transform="translate(598 148)">
+    <rect width="136" height="34" rx="17" fill="#D8FF4F"/>
+    <text x="68" y="22" fill="#12140F" font-family="'JetBrains Mono', monospace" font-size="11" letter-spacing="1.6" text-anchor="middle">PLASTIC-FREE</text>
+  </g>
+</svg>

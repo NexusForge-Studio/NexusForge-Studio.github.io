@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" fill="none">
+  <defs>
+    <radialGradient id="glow" cx="0.78" cy="0.18" r="0.7">
+      <stop offset="0" stop-color="#D8FF4F" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#D8FF4F" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="50" height="50" patternUnits="userSpaceOnUse">
+      <path d="M50 0H0V50" stroke="#D8FF4F" stroke-opacity="0.055" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="clip" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#30352A"/>
+      <stop offset="1" stop-color="#1E221A"/>
+    </linearGradient>
+    <filter id="blur" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="9"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="1000" fill="#12140F"/>
+  <rect width="800" height="1000" fill="url(#grid)"/>
+  <rect width="800" height="1000" fill="url(#glow)"/>
+
+  <!-- cable runs -->
+  <g stroke="#D8FF4F" stroke-width="10" stroke-linecap="round">
+    <path d="M112 392H688"/>
+    <path d="M172 552H748"/>
+    <path d="M126 712H676"/>
+    <path d="M112 392C80 392 80 712 126 712"/>
+  </g>
+  <g stroke="#F0FFAD" stroke-width="3" stroke-linecap="round" opacity="0.65">
+    <path d="M112 388H688"/>
+    <path d="M172 548H748"/>
+    <path d="M126 708H676"/>
+  </g>
+
+  <!-- clips -->
+  <g>
+    <g transform="translate(210 360)">
+      <rect x="0" y="10" width="154" height="64" rx="32" fill="#000" opacity="0.55" filter="url(#blur)"/>
+      <rect width="154" height="64" rx="32" fill="url(#clip)" stroke="#454C3B"/>
+      <rect x="5" y="5" width="144" height="54" rx="27" fill="none" stroke="#586148" stroke-opacity="0.4"/>
+      <path d="M122 10H154V54H122Q138 32 122 10Z" fill="#12140F"/>
+      <circle cx="122" cy="32" r="16" fill="#12140F" stroke="#D8FF4F" stroke-width="5"/>
+      <circle cx="30" cy="32" r="4" fill="#0F110C"/>
+      <circle cx="48" cy="32" r="4" fill="#0F110C"/>
+    </g>
+    <g transform="translate(450 360)">
+      <rect x="0" y="10" width="154" height="64" rx="32" fill="#000" opacity="0.55" filter="url(#blur)"/>
+      <rect width="154" height="64" rx="32" fill="url(#clip)" stroke="#454C3B"/>
+      <rect x="5" y="5" width="144" height="54" rx="27" fill="none" stroke="#586148" stroke-opacity="0.4"/>
+      <path d="M122 10H154V54H122Q138 32 122 10Z" fill="#12140F"/>
+      <circle cx="122" cy="32" r="16" fill="#12140F" stroke="#D8FF4F" stroke-width="5"/>
+      <circle cx="30" cy="32" r="4" fill="#0F110C"/>
+      <circle cx="48" cy="32" r="4" fill="#0F110C"/>
+    </g>
+
+    <g transform="translate(250 520)">
+      <rect x="0" y="10" width="154" height="64" rx="32" fill="#000" opacity="0.55" filter="url(#blur)"/>
+      <rect width="154" height="64" rx="32" fill="url(#clip)" stroke="#454C3B"/>
+      <rect x="5" y="5" width="144" height="54" rx="27" fill="none" stroke="#586148" stroke-opacity="0.4"/>
+      <path d="M122 10H154V54H122Q138 32 122 10Z" fill="#12140F"/>
+      <circle cx="122" cy="32" r="16" fill="#12140F" stroke="#D8FF4F" stroke-width="5"/>
+      <circle cx="30" cy="32" r="4" fill="#0F110C"/>
+      <circle cx="48" cy="32" r="4" fill="#0F110C"/>
+    </g>
+    <g transform="translate(490 520)">
+      <rect x="0" y="10" width="154" height="64" rx="32" fill="#000" opacity="0.55" filter="url(#blur)"/>
+      <rect width="154" height="64" rx="32" fill="url(#clip)" stroke="#454C3B"/>
+      <rect x="5" y="5" width="144" height="54" rx="27" fill="none" stroke="#586148" stroke-opacity="0.4"/>
+      <path d="M122 10H154V54H122Q138 32 122 10Z" fill="#12140F"/>
+      <circle cx="122" cy="32" r="16" fill="#12140F" stroke="#D8FF4F" stroke-width="5"/>
+      <circle cx="30" cy="32" r="4" fill="#0F110C"/>
+      <circle cx="48" cy="32" r="4" fill="#0F110C"/>
+    </g>
+
+    <g transform="translate(200 680)">
+      <rect x="0" y="10" width="154" height="64" rx="32" fill="#000" opacity="0.55" filter="url(#blur)"/>
+      <rect width="154" height="64" rx="32" fill="url(#clip)" stroke="#454C3B"/>
+      <rect x="5" y="5" width="144" height="54" rx="27" fill="none" stroke="#586148" stroke-opacity="0.4"/>
+      <path d="M122 10H154V54H122Q138 32 122 10Z" fill="#12140F"/>
+      <circle cx="122" cy="32" r="16" fill="#12140F" stroke="#D8FF4F" stroke-width="5"/>
+      <circle cx="30" cy="32" r="4" fill="#0F110C"/>
+      <circle cx="48" cy="32" r="4" fill="#0F110C"/>
+    </g>
+    <g transform="translate(440 680)">
+      <rect x="0" y="10" width="154" height="64" rx="32" fill="#000" opacity="0.55" filter="url(#blur)"/>
+      <rect width="154" height="64" rx="32" fill="url(#clip)" stroke="#454C3B"/>
+      <rect x="5" y="5" width="144" height="54" rx="27" fill="none" stroke="#586148" stroke-opacity="0.4"/>
+      <path d="M122 10H154V54H122Q138 32 122 10Z" fill="#12140F"/>
+      <circle cx="122" cy="32" r="16" fill="#12140F" stroke="#D8FF4F" stroke-width="5"/>
+      <circle cx="30" cy="32" r="4" fill="#0F110C"/>
+      <circle cx="48" cy="32" r="4" fill="#0F110C"/>
+    </g>
+  </g>
+
+  <!-- callout -->
+  <g stroke="#D8FF4F" stroke-opacity="0.5" stroke-width="1.5">
+    <path d="M646 312L646 250H720"/>
+    <circle cx="646" cy="314" r="3.5" fill="#D8FF4F" stroke="none"/>
+    <path d="M62 132V62H132"/>
+  </g>
+  <text x="646" y="238" fill="#D8FF4F" font-family="'JetBrains Mono', monospace" font-size="12" letter-spacing="2" opacity="0.7">TPU GRIP</text>
+
+  <!-- labels -->
+  <g fill="#F4F1EA" font-family="'JetBrains Mono', monospace">
+    <text x="62" y="888" font-size="19" letter-spacing="3">TIDY CABLE CLIPS</text>
+    <text x="62" y="920" font-size="14" letter-spacing="2" opacity="0.55">6-PACK / SELF-ADHESIVE / PETG</text>
+    <text x="700" y="92" font-size="16" letter-spacing="2" text-anchor="middle">04</text>
+    <text x="62" y="168" font-size="12" letter-spacing="2" opacity="0.55">FITS 3–7 MM CABLES</text>
+  </g>
+  <circle cx="700" cy="78" r="30" stroke="#D8FF4F" stroke-opacity="0.4" stroke-width="1.5"/>
+  <g transform="translate(600 860)">
+    <rect width="138" height="34" rx="17" fill="#D8FF4F"/>
+    <text x="69" y="22" fill="#12140F" font-family="'JetBrains Mono', monospace" font-size="11" letter-spacing="1.6" text-anchor="middle">UNDER 1 € / CLIP</text>
+  </g>
+</svg>

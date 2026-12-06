@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Page not found — LayerLab</title>
+    <meta name="description" content="That page is not on the farm. Browse the LayerLab shop or head back to the studio.">
+    <meta name="robots" content="noindex">
+    <meta name="theme-color" content="#f4f1ea">
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&family=Inter:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/tokens.css">
+    <link rel="stylesheet" href="assets/css/base.css">
+    <link rel="stylesheet" href="assets/css/components.css">
+    <link rel="stylesheet" href="assets/css/layout.css">
+    <link rel="stylesheet" href="assets/css/pages.css">
+  </head>
+  <body data-page="notfound" id="top">
+    <a class="skip-link" href="#main" data-i18n="common.skip">Skip to content</a>
+    <div data-header-mount></div>
+
+    <main id="main">
+      <section class="notfound">
+        <div class="container">
+          <div class="notfound__inner">
+            <span class="notfound__code" aria-hidden="true">404</span>
+            <span class="eyebrow" data-i18n="notfound.eyebrow"><span class="eyebrow__dot"></span>Nothing printed here</span>
+            <h1 data-i18n="notfound.title">That page is not on the farm.</h1>
+            <p data-i18n="notfound.body">The link may be old, mistyped, or the object moved. Everything currently in the print queue is one click away.</p>
+            <div class="notfound__actions">
+              <a class="btn btn--accent btn--lg" href="shop.html">
+                <span data-i18n="notfound.shop">Browse the shop</span>
+                <svg class="btn__icon btn__icon--arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </a>
+              <a class="btn btn--ghost btn--lg" href="index.html" data-i18n="notfound.home">Back home</a>
+            </div>
+            <nav class="notfound__suggestions" data-i18n-aria="a11y.suggested" aria-label="Suggested pages">
+              <a href="shop.html?category=Home" data-i18n="notfound.homeObjects">Home objects</a>
+              <a href="shop.html?category=Desk" data-i18n="notfound.deskObjects">Desk objects</a>
+              <a href="shop.html?category=Gifts" data-i18n="notfound.gifts">Gifts</a>
+              <a href="faq.html" data-i18n="notfound.faq">FAQ</a>
+              <a href="contact.html" data-i18n="notfound.contact">Contact</a>
+            </nav>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div data-footer-mount></div>
+
+    <script src="assets/js/config.js"></script>
+    <script src="assets/js/utils.js"></script>
+    <script src="assets/js/data/products.js"></script>
+    <script src="assets/js/i18n.js"></script>
+    <script src="assets/js/data/i18n-pages.js"></script>
+    <script src="assets/js/data/i18n-products.js"></script>
+    <script src="assets/js/cart.js"></script>
+    <script src="assets/js/components.js"></script>
+    <script src="assets/js/ui.js"></script>
+  </body>
+</html>
