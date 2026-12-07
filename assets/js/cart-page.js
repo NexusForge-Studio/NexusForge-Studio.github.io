@@ -156,13 +156,20 @@
     ].join("\n");
   };
 
+  const encodeViberText = (str) => {
+  return encodeURIComponent(str).replace(/[!'()*]/g, function(c) {
+    return '%' + c.charCodeAt(0).toString(16).toUpperCase();
+  });
+}
+
   const mailtoHref = () => {
     const subject = `${t("cart.orderSubject")} — ${site.brand}`;
     return `mailto:${site.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(orderText())}`;
   };
 
   const whatsappHref = () => `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(orderText())}`;
-  const viberHref = () => `https://viber.me/${site.viber}?draft=${encodeURIComponent(orderText())}`;
+  const viberHref = () => `https://viber.me/${site.viber}?draft=${encodeViberText(orderText())}`;
+  //const viberHref = console.log(orderText());
 
   const validate = () => {
     const form = $("[data-order-form]");
