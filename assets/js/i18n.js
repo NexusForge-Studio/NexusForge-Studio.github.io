@@ -328,6 +328,7 @@
     "cat.Desk": "Desk",
     "cat.Gaming": "Gaming",
     "cat.Gifts": "Gifts",
+    "cat.Pets": "Pets",
 
     "option.Colour": "Colour",
     "option.Size": "Size",
@@ -563,6 +564,7 @@
     "cat.Desk": "Бюро",
     "cat.Gaming": "Гейминг",
     "cat.Gifts": "Подаръци",
+    "cat.Pets": "Домашни любимци",
 
     "option.Colour": "Цвят",
     "option.Size": "Размер",

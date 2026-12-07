@@ -2,6 +2,72 @@
    NexusForge Studio — Product catalogue
    This is the single source of truth for the storefront.
    Add a product here and it appears everywhere.
+
+   Product Template:
+   {
+      slug: "",
+      title: "",
+      category: "",
+      price: ,
+      compareAt: ,
+      rating: ,
+      reviewCount: ,
+      stock: ,
+      featured: ,
+      badge: "",
+      short: "",
+      description: [
+        "",
+        "",
+      ],
+      options: [
+        colour([
+          { label: "", value: "", price:  },
+          { label: "", value: "", price:  },
+        ]),
+        size([
+          { label: "", value: "", price:  },
+          { label: "", value: "", price:  },
+        ]),
+      ],
+      soldOut: [["", ""]],
+      images: [
+        { src: "", alt: "" },
+        { src: "", alt: "" },
+        { src: "", alt: "" },
+      ],
+      highlights: [
+        "",
+        "",
+        "",
+        "",
+      ],
+      specs: [
+        ["", ""],
+        ["", ""],
+        ["", ""],
+        ["", ""],
+        ["", ""],
+      ],
+      care: "",
+      related: ["", "", ""],
+      reviews: [
+        {
+          name: "",
+          rating: ,
+          date: "",
+          title: "",
+          body: "",
+        },
+        {
+          name: "",
+          rating: ,
+          date: "",
+          title: "",
+          body: "",
+        },
+      ],
+    },
    ===================================================== */
 
 (function () {
@@ -12,6 +78,11 @@
   const COLOR_TERRA = { label: "Terracotta", hex: "#BD6B4B" };
   const COLOR_SAGE = { label: "Sage", hex: "#A9B79A" };
   const COLOR_LIME = { label: "Lime", hex: "#D8FF4F" };
+  const COLOR_RED = { label: "Red", hex: "#FD2F2F"};
+  const COLOR_BLUE = { label: "Blue", hex: "#2fd4fd"};
+  const COLOR_GREEN = { label: "Green", hex: "#5ffd2f"};
+  const COLOR_PURPLE = { label: "Purple", hex: "#bc2ffd"};
+  const COLOR_PINK = { label: "Pink", hex: "#ff80ff" }
 
   const colour = (values) => ({
     name: "Colour",
@@ -563,6 +634,91 @@
           date: "April 2026",
           title: "Better than the photos",
           body: "Feels like a real object, not a novelty. The wood base is a nice touch and the cable is good quality.",
+        },
+      ],
+    },
+    {
+      slug: "paw-dog-id-tag",
+      title: "Paw Dog ID Tag",
+      category: "Pets",
+      price: 4.99,
+      compareAt: 0,
+      rating: 5,
+      reviewCount: 4,
+      stock: 1,
+      featured: true,
+      badge: "New",
+      short: "A beautiful dog ID tag for your companion.",
+      description: [
+        "A paw shaped dog ID tag in different colors.",
+        "3D text on the front with the pet's name and its owner's name and phone number on the back.",
+      ],
+      options: [
+        // colour([
+        //   { label: "Red", value: "red", price: 4.99 },
+        //   { label: "Blue", value: "blue", price: 4.99 },
+        //   { label: "Green", value: "green", price: 4.99 },
+        //   { label: "Purple", value: "purple", price: 4.99 },
+        // ]),
+        colour([
+          { ...COLOR_RED, price: 0 },
+          { ...COLOR_BLUE, price: 0 },
+          { ...COLOR_GREEN, price: 0 },
+          { ...COLOR_PURPLE, price: 0 },
+          { ...COLOR_PINK, price: 0 },
+        ]),
+      ],
+      soldOut: [["Pink",]],
+      images: [
+        { src: "assets/img/PawDogIDTag_1.jpeg", alt: "Red Paw Dog ID Tag" },
+        { src: "assets/img/PawDogIDTag_2.jpeg", alt: "Purple Paw Dog ID Tag" },
+        { src: "assets/img/PawDogIDTag_3.jpeg", alt: "Green Paw Dog ID Tag" },
+        { src: "assets/img/PawDogIDTag_4.jpeg", alt: "Backside of Paw Dog ID Tag" },
+        { src: "assets/img/detail-layers.svg", alt: "Macro view of printed layer lines" },
+        { src: "assets/img/workshop.svg", alt: "NexusForge Studio print farm" },
+      ],
+      highlights: [
+        "3 Color Design",
+        "5mm Keyring Hole",
+        "3D Relief Design",
+        "Pet's name on the front, owner's name and phone number on the back",
+      ],
+      specs: [
+        ["Material", "PLA (plant-based)"],
+        ["Layer height", "0.2 mm"],
+        ["Wall count", "3 perimeters"],
+        ["Weight", "8 g"]
+      ],
+      care: "Wipe with a damp cloth or wash with water. Do not put it in the dishwasher — heat above 55 °C will soften PLA.",
+      related: ["hexa-planter", "ripple-vase", "tidy-clips"],
+      reviews: [
+        {
+          name: "Rafael D.",
+          rating: 5,
+          date: "May 2026",
+          title: "Gift hit",
+          body: "Bought it for my brother and immediately ordered a second for myself. The facets catch the light really nicely.",
+        },
+        {
+          name: "Chloe T.",
+          rating: 5,
+          date: "April 2026",
+          title: "Heavy in a good way",
+          body: "Feels solid, not hollow or fragile. The packaging was lovely too.",
+        },
+        {
+          name: "Sami L.",
+          rating: 5,
+          date: "April 2026",
+          title: "Fits my Elite controller",
+          body: "I have a chunky third-party controller and it still sits nicely. The cable channel is a smart detail.",
+        },
+        {
+          name: "Nina G.",
+          rating: 4,
+          date: "March 2026",
+          title: "Bought two",
+          body: "One for the living room, one for the desk. Looks much better than a controller lying on the shelf.",
         },
       ],
     },
