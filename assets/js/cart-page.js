@@ -162,7 +162,7 @@
   };
 
   const whatsappHref = () => `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(orderText())}`;
-  const viberHref = () => `https://viber.me/${site.viber}?text=${encodeURIComponent(orderText())}`;
+  const viberHref = () => `https://viber.me/${site.viber}?draft=${encodeURIComponent(orderText())}`;
 
   const validate = () => {
     const form = $("[data-order-form]");
