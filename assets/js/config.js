@@ -9,9 +9,9 @@ window.SITE = {
 
   // Contact
   email: "hello@NexusForge Studio.studio",
-  phone: "+31 6 1234 5678",
-  phoneHref: "+31612345678",
-  whatsapp: "31612345678", // digits only, international format
+  phone: "+359 889 223 644",
+  phoneHref: "+359889223644",
+  whatsapp: "359889223644", // digits only, international format
   viber: "359889223644",
 
   // Social — leave blank to hide
