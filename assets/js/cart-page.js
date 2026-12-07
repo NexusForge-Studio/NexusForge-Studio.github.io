@@ -187,6 +187,7 @@
       button.addEventListener("click", () => {
         if (!validate()) return;
         window.open(whatsappHref(), "_blank", "noopener");
+        console.log(whatsappHref());
         LL.ui.toast(t("cart.toastWhatsapp"));
       })
     );
@@ -195,6 +196,7 @@
       button.addEventListener("click", () => {
         if (!validate()) return;
         window.open(viberHref(), "_blank", "noopener");
+        console.log(viberHref());
         LL.ui.toast(t("cart.toastViber"));
       })
     );
