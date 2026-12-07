@@ -108,6 +108,7 @@
         <div class="order-summary__actions">
           <button class="btn btn--accent btn--block" type="button" data-send-email>${icon("mail")} ${esc(t("cart.sendEmail"))}</button>
           <button class="btn btn--ghost btn--block" type="button" data-send-whatsapp>${icon("whatsapp")} ${esc(t("cart.sendWhatsapp"))}</button>
+          <button class="btn btn--ghost btn--block" type="button" data-send-viber>${icon("viber")} ${esc(t("cart.sendViber"))}</button>
           <button class="btn btn--ghost btn--sm btn--block" type="button" data-copy-order>${esc(t("cart.copy"))}</button>
         </div>
 
@@ -161,6 +162,7 @@
   };
 
   const whatsappHref = () => `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(orderText())}`;
+  const viberHref = () => `https://viber.me/${site.viber}?text=${encodeURIComponent(orderText())}`;
 
   const validate = () => {
     const form = $("[data-order-form]");
@@ -186,6 +188,14 @@
         if (!validate()) return;
         window.open(whatsappHref(), "_blank", "noopener");
         LL.ui.toast(t("cart.toastWhatsapp"));
+      })
+    );
+
+    $$("[data-send-viber]").forEach((button) =>
+      button.addEventListener("click", () => {
+        if (!validate()) return;
+        window.open(viberHref(), "_blank", "noopener");
+        LL.ui.toast(t("cart.toastViber"));
       })
     );
 

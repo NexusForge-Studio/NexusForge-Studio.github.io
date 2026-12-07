@@ -12,6 +12,7 @@ window.SITE = {
   phone: "+31 6 1234 5678",
   phoneHref: "+31612345678",
   whatsapp: "31612345678", // digits only, international format
+  viber: "359889223644",
 
   // Social — leave blank to hide
   instagram: "https://instagram.com/",
