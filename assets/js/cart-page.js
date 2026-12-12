@@ -30,7 +30,7 @@
         <div class="order-line__head">
           <div>
             <h3 class="order-line__title"><a href="product.html?p=${esc(item.slug)}">${esc(title)}</a></h3>
-            <p class="order-line__options">${esc(item.optionText)}</p>
+            <p class="order-line__options">${(item.detailText || item.optionText || "").split("\n").map(esc).join("<br>")}</p>
           </div>
           <button class="order-line__remove" type="button" data-cart-remove="${esc(item.key)}">${esc(t("cart.remove"))}</button>
         </div>
@@ -128,9 +128,13 @@
     const shipping = state.delivery === "pickup" ? 0 : summary.shipping;
     const total = summary.subtotal + shipping;
 
-    const lines = summary.items.map((item) => {
+    const lines = [];
+    summary.items.forEach((item) => {
       const title = LL.i18n ? LL.i18n.title(item.product) : item.product.title;
-      return `• ${title} — ${item.optionText} × ${item.qty} — ${money(item.lineTotal)}`;
+      lines.push(`- ${title} x ${item.qty} - ${money(item.lineTotal)}`);
+      (item.detailText || item.optionText || "").split("\n").filter(Boolean).forEach((part) => {
+        lines.push(`  ${part}`);
+      });
     });
 
     const details = [];

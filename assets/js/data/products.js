@@ -669,6 +669,11 @@
         ]),
       ],
       soldOut: [["Pink",]],
+      personalization: [
+        { id: "petName", required: true, maxLength: 5 },
+        { id: "ownerName", required: true, maxLength: 7 },
+        { id: "ownerPhone", required: true, maxLength: 13, type: "tel", autocomplete: "tel", inputMode: "numeric", pattern: "numbers" },
+      ],
       images: [
         { src: "assets/img/PawDogIDTag_1.jpeg", alt: "Red Paw Dog ID Tag" },
         { src: "assets/img/PawDogIDTag_2.jpeg", alt: "Purple Paw Dog ID Tag" },

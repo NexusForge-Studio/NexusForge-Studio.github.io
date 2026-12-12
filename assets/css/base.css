@@ -93,6 +93,10 @@ video {
   max-width: 100%;
 }
 
+svg {
+  max-width: 24px;
+}
+
 img {
   height: auto;
 }
