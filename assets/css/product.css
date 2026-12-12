@@ -162,6 +162,73 @@
   margin-top: 0.35rem;
 }
 
+.pdp-personalization {
+  margin-top: 0.2rem;
+  padding: 1rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  background: color-mix(in srgb, var(--paper-deep) 55%, transparent);
+  display: grid;
+  gap: 0.85rem;
+}
+
+.pdp-personalization__head {
+  display: grid;
+  gap: 0.2rem;
+}
+
+.pdp-personalization__title {
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.pdp-personalization__hint {
+  font-size: 0.78rem;
+  color: var(--muted);
+  line-height: 1.45;
+}
+
+.pdp-personalization__fields {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.pdp-personalization .field__label-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.pdp-personalization .field__counter {
+  margin-left: auto;
+  font-size: 0.74rem;
+  line-height: 1.2;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.pdp-personalization .field__counter.is-at-limit {
+  color: #b42318;
+}
+
+.pdp-personalization .field__error {
+  min-height: 1.1em;
+  font-size: 0.74rem;
+  line-height: 1.35;
+  color: #b42318;
+}
+
+.pdp-personalization .field__error:empty {
+  min-height: 0;
+}
+
+.pdp-personalization .input[aria-invalid="true"] {
+  border-color: #d92d20;
+  box-shadow: 0 0 0 3px rgba(217, 45, 32, 0.08);
+}
+
 .pdp-info__buy {
   display: flex;
   flex-wrap: wrap;

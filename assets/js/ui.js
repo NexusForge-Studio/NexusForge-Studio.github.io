@@ -302,7 +302,7 @@
       </a>
       <div class="cart-line__info">
         <div class="cart-line__title"><a href="product.html?p=${esc(item.slug)}">${esc(LL.i18n.title(item.product))}</a></div>
-        <div class="cart-line__options">${esc(item.optionText)}</div>
+        <div class="cart-line__options">${(item.detailText || item.optionText || "").split("\n").map(esc).join("<br>")}</div>
         <div class="cart-line__bottom">
           <div class="qty qty--sm">
             <button class="qty__btn" type="button" data-cart-step="-1" data-key="${esc(item.key)}" data-i18n-aria="drawer.decrease" aria-label="Decrease quantity">${icon("minus")}</button>

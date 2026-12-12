@@ -137,6 +137,47 @@
     </div>
   `;
 
+  const personalizationHTML = (product) => {
+    const fields = Array.isArray(product.personalization) ? product.personalization : [];
+    if (!fields.length) return "";
+    return `
+      <div class="pdp-personalization" data-pdp-personalization>
+        <div class="pdp-personalization__head">
+          <p class="pdp-personalization__title">${esc(t("product.personalizationTitle"))}</p>
+          <p class="pdp-personalization__hint">${esc(t("product.personalizationHint"))}</p>
+        </div>
+        <div class="pdp-personalization__fields">
+          ${fields
+            .map((field) => {
+              const id = `pdp-${field.id}`;
+              const label = t(`product.personalization.${field.id}`);
+              const placeholder = t(`product.personalization.${field.id}Placeholder`);
+              const type = field.type || "text";
+              const autocomplete = field.autocomplete ? ` autocomplete="${esc(field.autocomplete)}"` : "";
+              const inputMode = field.inputMode ? ` inputmode="${esc(field.inputMode)}"` : "";
+              const pattern = field.pattern ? ` data-pattern="${esc(field.pattern)}"` : "";
+              const maxLength = field.maxLength ? Number(field.maxLength) : 0;
+              const maxAttr = maxLength ? ` data-maxlength="${maxLength}"` : "";
+              const required = field.required ? " required" : "";
+              const counter = maxLength
+                ? `<span class="field__counter" data-pdp-personalization-count="${esc(field.id)}">(0 / ${maxLength})</span>`
+                : "";
+              return `
+                <label class="field" for="${esc(id)}">
+                  <span class="field__label-row">
+                    <span class="field__label">${esc(label)}</span>
+                    ${counter}
+                  </span>
+                  <input class="input" id="${esc(id)}" name="${esc(field.id)}" type="${esc(type)}" data-pdp-personalization-field="${esc(field.id)}" placeholder="${esc(placeholder)}"${maxAttr}${autocomplete}${inputMode}${pattern}${required}>
+                  <span class="field__error" data-pdp-personalization-error="${esc(field.id)}" aria-live="polite"></span>
+                </label>`;
+            })
+            .join("")}
+        </div>
+      </div>
+    `;
+  };
+
   const infoHTML = (product, selection) => {
     const unit = LL.variants.unitPrice(product, selection);
     const compare =
@@ -163,6 +204,8 @@
         <div class="pdp-info__options" data-pdp-options>
           ${LL.components.optionGroups(product, selection)}
         </div>
+
+        ${personalizationHTML(product)}
 
         <div class="pdp-info__buy">
           <div class="qty">
@@ -216,39 +259,44 @@
     `;
   };
 
-  const reviewsHTML = (product) => `
-    <section class="section section--tight pdp-reviews">
-      <div class="container">
-        <div class="section-head">
-          <div class="section-head__copy">
-            <span class="eyebrow"><span class="eyebrow__dot"></span>${esc(t("product.fieldNotes"))}</span>
-            <h2 class="h3">${esc(t("product.whatPeople"))}</h2>
+  const reviewsHTML = (product) => {
+    const reviews = reviewsOf(product) || [];
+    if (!reviews.length) return "";
+    const count = product.reviewCount || reviews.length;
+    return `
+      <section class="section section--tight pdp-reviews">
+        <div class="container">
+          <div class="section-head">
+            <div class="section-head__copy">
+              <span class="eyebrow"><span class="eyebrow__dot"></span>${esc(t("product.fieldNotes"))}</span>
+              <h2 class="h3">${esc(t("product.whatPeople"))}</h2>
+            </div>
+            <div class="section-head__aside">
+              ${LL.components.rating(product, { hideCount: true })}
+              <span class="pdp-reviews__based">${esc(t("product.basedOn", { n: count }))}</span>
+            </div>
           </div>
-          <div class="section-head__aside">
-            ${LL.components.rating(product, { hideCount: true })}
-            <span class="pdp-reviews__based">${esc(t("product.basedOn", { n: product.reviewCount }))}</span>
+          <div class="review-grid">
+            ${reviews
+              .map(
+                (review, index) => `
+                <article class="review-card" data-reveal="scale" style="--reveal-delay:${index * 80}ms">
+                  <div class="review-card__stars" aria-label="${esc(t("product.reviewStarsAria", { n: review.rating }))}">${LL.stars(review.rating)}</div>
+                  <h3 class="review-card__title">${esc(review.title)}</h3>
+                  <p class="review-card__body">${esc(review.body)}</p>
+                  <div class="review-card__meta">
+                    <span>${esc(review.name)}</span>
+                    <span>${esc(review.date)}</span>
+                    <span class="review-card__verified">${icon("check")} ${esc(t("product.verified"))}</span>
+                  </div>
+                </article>`
+              )
+              .join("")}
           </div>
         </div>
-        <div class="review-grid">
-          ${reviewsOf(product)
-            .map(
-              (review, index) => `
-              <article class="review-card" data-reveal="scale" style="--reveal-delay:${index * 80}ms">
-                <div class="review-card__stars" aria-label="${esc(t("product.reviewStarsAria", { n: review.rating }))}">${LL.stars(review.rating)}</div>
-                <h3 class="review-card__title">${esc(review.title)}</h3>
-                <p class="review-card__body">${esc(review.body)}</p>
-                <div class="review-card__meta">
-                  <span>${esc(review.name)}</span>
-                  <span>${esc(review.date)}</span>
-                  <span class="review-card__verified">${icon("check")} ${esc(t("product.verified"))}</span>
-                </div>
-              </article>`
-            )
-            .join("")}
-        </div>
-      </div>
-    </section>
-  `;
+      </section>
+    `;
+  };
 
   const jsonLd = (product) =>
     JSON.stringify({
@@ -485,18 +533,101 @@
       qtyInput.value = LL.clamp(Number(qtyInput.value) || 1, 1, 99);
     });
 
+    const readPersonalization = () => {
+      const out = {};
+      $$("[data-pdp-personalization-field]", root).forEach((field) => {
+        out[field.dataset.pdpPersonalizationField] = field.value;
+      });
+      return out;
+    };
+
+    const setPersonalizationError = (id, message) => {
+      const err = $(`[data-pdp-personalization-error="${id}"]`, root);
+      const field = $(`[data-pdp-personalization-field="${id}"]`, root);
+      if (err) err.textContent = message || "";
+      if (field) {
+        if (message) field.setAttribute("aria-invalid", "true");
+        else field.removeAttribute("aria-invalid");
+      }
+    };
+
+    const clearPersonalizationErrors = () => {
+      $$("[data-pdp-personalization-error]", root).forEach((node) => {
+        node.textContent = "";
+      });
+      $$("[data-pdp-personalization-field]", root).forEach((field) => {
+        field.removeAttribute("aria-invalid");
+      });
+    };
+
+    const showPersonalizationErrors = (missingIds) => {
+      clearPersonalizationErrors();
+      (missingIds || []).forEach((id) => {
+        const label = t(`product.personalization.${id}`);
+        setPersonalizationError(id, t("product.personalization.required", { field: label }));
+      });
+      const firstMissing = (missingIds || [])[0];
+      if (firstMissing) {
+        $(`[data-pdp-personalization-field="${firstMissing}"]`, root)?.focus();
+      }
+    };
+
+    const updatePersonalizationCount = (field) => {
+      const id = field.dataset.pdpPersonalizationField;
+      const max = Number(field.dataset.maxlength || 0);
+      const count = $(`[data-pdp-personalization-count="${id}"]`, root);
+      if (!count || !max) return;
+      count.textContent = `(${field.value.length} / ${max})`;
+      count.classList.toggle("is-at-limit", field.value.length >= max);
+    };
+
+    $$("[data-pdp-personalization-field]", root).forEach((field) => {
+      updatePersonalizationCount(field);
+      field.addEventListener("input", () => {
+        const id = field.dataset.pdpPersonalizationField;
+        const max = Number(field.dataset.maxlength || 0);
+        const numbersOnly = field.dataset.pattern === "numbers";
+        let value = field.value;
+        let error = "";
+
+        if (numbersOnly) {
+          const sanitized = value.replace(/[^\d+]/g, "").replace(/(?!^)\+/g, "");
+          if (sanitized !== value) {
+            value = sanitized;
+            field.value = value;
+            error = t("product.personalization.numbersOnly");
+          }
+        }
+
+        if (max && value.length > max) {
+          field.value = value.slice(0, max);
+          if (!error) error = t("product.personalization.maxReached", { max });
+        }
+
+        setPersonalizationError(id, error);
+        updatePersonalizationCount(field);
+      });
+    });
+
     addButton.addEventListener("click", () => {
       if (LL.variants.isSoldOut(product, selection)) return;
-      const result = LL.cart.add(product, selection, Number(qtyInput.value) || 1);
-      if (result.ok) {
-        addButton.classList.add("is-added");
-        const original = addButton.innerHTML;
-        addButton.innerHTML = `${icon("check")} ${esc(t("product.added"))}`;
-        setTimeout(() => {
-          addButton.classList.remove("is-added");
-          addButton.innerHTML = original;
-        }, 1600);
+      const personalization = readPersonalization();
+      const result = LL.cart.add(product, selection, Number(qtyInput.value) || 1, { personalization });
+      if (!result.ok) {
+        if (result.reason === "missing-personalization") {
+          showPersonalizationErrors(result.missing);
+        }
+        return;
       }
+      clearPersonalizationErrors();
+      if (LL.ui && typeof LL.ui.openCart === "function") LL.ui.openCart();
+      addButton.classList.add("is-added");
+      const original = addButton.innerHTML;
+      addButton.innerHTML = `${icon("check")} ${esc(t("product.added"))}`;
+      setTimeout(() => {
+        addButton.classList.remove("is-added");
+        addButton.innerHTML = original;
+      }, 1600);
     });
 
     /* Accordion default open item ------------------------- */

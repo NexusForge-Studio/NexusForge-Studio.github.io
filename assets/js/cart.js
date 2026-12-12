@@ -18,8 +18,36 @@
     return group.values.find((entry) => optionId(entry) === id) || null;
   };
 
+  const normalizePersonalization = (product, personalization) => {
+    const fields = Array.isArray(product.personalization) ? product.personalization : [];
+    if (!fields.length) return {};
+    const source = personalization && typeof personalization === "object" ? personalization : {};
+    const out = {};
+    fields.forEach((field) => {
+      const raw = source[field.id];
+      const value = typeof raw === "string" ? raw.trim() : "";
+      if (value) out[field.id] = value.slice(0, field.maxLength || 120);
+    });
+    return out;
+  };
+
+  const personalizationKey = (product, personalization) => {
+    const fields = Array.isArray(product.personalization) ? product.personalization : [];
+    if (!fields.length) return "";
+    const normalized = normalizePersonalization(product, personalization);
+    return fields.map((field) => `${field.id}=${normalized[field.id] || ""}`).join("|");
+  };
+
+  const personalizationMissing = (product, personalization) => {
+    const fields = Array.isArray(product.personalization) ? product.personalization : [];
+    const normalized = normalizePersonalization(product, personalization);
+    return fields.filter((field) => field.required && !normalized[field.id]).map((field) => field.id);
+  };
+
   const variants = {
     optionId,
+    normalizePersonalization,
+    personalizationMissing,
 
     defaultSelection(product) {
       const selection = {};
@@ -29,9 +57,10 @@
       return selection;
     },
 
-    key(product, selection) {
+    key(product, selection, personalization) {
       const parts = product.options.map((group) => `${group.name}=${selection[group.name]}`);
-      return [product.slug, ...parts].join("|");
+      const pKey = personalizationKey(product, personalization);
+      return [product.slug, ...parts, pKey].filter(Boolean).join("|");
     },
 
     unitPrice(product, selection) {
@@ -85,17 +114,31 @@
     const product = window.PRODUCT_MAP ? window.PRODUCT_MAP[item.slug] : null;
     if (!product) return null;
     const selection = item.options || variants.defaultSelection(product);
+    const personalization = normalizePersonalization(product, item.personalization);
     const unit = variants.unitPrice(product, selection);
-    const optionText = Object.keys(selection)
-      .map((name) => `${name}: ${variants.optionLabel(product, name, selection[name])}`)
-      .join(" · ");
+    const optionParts = Object.keys(selection)
+      .map((name) => `${name}: ${variants.optionLabel(product, name, selection[name])}`);
+    const i18n = LL.i18n;
+    const personalizationParts = (product.personalization || [])
+      .map((field) => {
+        const value = personalization[field.id];
+        if (!value) return null;
+        const label = i18n ? i18n.t(`product.personalization.${field.id}`) : field.label || field.id;
+        return `${label}: ${value}`;
+      })
+      .filter(Boolean);
+    const optionText = optionParts.join("\n");
+    const detailText = optionParts.concat(personalizationParts).join("\n");
     return {
       ...item,
       product,
       selection,
+      personalization,
       unit,
       lineTotal: unit * item.qty,
       optionText,
+      personalizationParts,
+      detailText,
     };
   };
 
@@ -143,18 +186,25 @@
 
     add(product, selection, qty = 1, options = {}) {
       const chosen = selection || variants.defaultSelection(product);
+      const personalization = normalizePersonalization(product, options.personalization);
+      const missing = personalizationMissing(product, personalization);
+      if (missing.length) {
+        return { ok: false, reason: "missing-personalization", missing };
+      }
       if (variants.isSoldOut(product, chosen)) {
         return { ok: false, reason: "sold-out" };
       }
 
-      const key = variants.key(product, chosen);
+      const key = variants.key(product, chosen, personalization);
       const items = read();
       const existing = items.find((item) => item.key === key);
 
       if (existing) {
         existing.qty = LL.clamp(existing.qty + qty, 1, 99);
       } else {
-        items.push({ key, slug: product.slug, options: chosen, qty: LL.clamp(qty, 1, 99) });
+        const line = { key, slug: product.slug, options: chosen, qty: LL.clamp(qty, 1, 99) };
+        if (Object.keys(personalization).length) line.personalization = personalization;
+        items.push(line);
       }
 
       write(items);
