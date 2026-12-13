@@ -76,7 +76,7 @@
                   <span class="order-block__meta" data-i18n="cart.detailsMeta">Only used to reply to this request</span>
                 </div>
 
-                <form class="order-form" data-order-form novalidate>
+                <form class="order-form" id="order-form" data-order-form novalidate>
                   <div class="form-row form-row--2">
                     <label class="field">
                       <span class="field__label" data-i18n="cart.form.name">Name</span>
@@ -105,6 +105,45 @@
                           <span class="choice__text"><strong>WhatsApp</strong></span>
                         </label>
                       </span>
+                    </div>
+                  </div>
+
+                  <div class="order-courier" data-courier>
+                    <div class="order-courier__inner">
+                      <div class="order-courier__head">
+                        <span class="order-courier__title" data-i18n="cart.courier.title">Delivery details</span>
+                        <span class="order-courier__hint" data-i18n="cart.courier.hint">We ship with Econt or Speedy — pick the office you want to collect from.</span>
+                      </div>
+
+                      <label class="field">
+                        <span class="field__label" data-i18n="cart.courier.carrier">Courier</span>
+                        <select class="select" id="order-courier" data-courier-select>
+                          <option value="" data-i18n="cart.courier.choose">Choose a courier</option>
+                          <option value="econt" data-i18n="cart.courier.econt">Econt</option>
+                          <option value="speedy" data-i18n="cart.courier.speedy">Speedy</option>
+                        </select>
+                      </label>
+
+                      <div class="order-courier__offices" data-courier-offices>
+                        <div class="order-courier__offices-inner">
+                          <div class="form-row form-row--2">
+                            <label class="field">
+                              <span class="field__label" data-i18n="cart.courier.city">City</span>
+                              <select class="select" id="order-courier-city" data-courier-city disabled>
+                                <option value="" data-i18n="cart.courier.cityPlaceholder">Choose a city</option>
+                              </select>
+                            </label>
+                            <label class="field">
+                              <span class="field__label" data-i18n="cart.courier.office">Office</span>
+                              <select class="select" id="order-courier-office" data-courier-office disabled>
+                                <option value="" data-i18n="cart.courier.officePlaceholder">Choose an office</option>
+                              </select>
+                            </label>
+                          </div>
+                        </div>
+                      </div>
+
+                      <p class="order-courier__error" data-courier-error role="alert" hidden></p>
                     </div>
                   </div>
 
