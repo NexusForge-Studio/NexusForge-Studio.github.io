@@ -759,15 +759,15 @@
       //soldOut: [["", ""]],
       images: [
         { src: "assets/img/reindeer-antler-bowl/reindeer-image-1.JPG", alt: "reindeer-image-1" },
-        { src: "assets/img/reindeer-antler-bowl/reindeer-image-2.jpg", alt: "reindeer-image-2" },
-        { src: "assets/img/reindeer-antler-bowl/reindeer-image-3.jpg", alt: "reindeer-image-3" },
-        { src: "assets/img/reindeer-antler-bowl/reindeer-image-4.jpg", alt: "reindeer-image-4" },
-        { src: "assets/img/reindeer-antler-bowl/reindeer-image-5.jpg", alt: "reindeer-image-5" },
-        { src: "assets/img/reindeer-antler-bowl/reindeer-image-6.jpg", alt: "reindeer-image-6" },
-        { src: "assets/img/reindeer-antler-bowl/reindeer-image-7.jpg", alt: "reindeer-image-7" },
-        { src: "assets/img/reindeer-antler-bowl/reindeer-image-8.jpg", alt: "reindeer-image-8" },
-        { src: "assets/img/reindeer-antler-bowl/reindeer-image-9.jpg", alt: "reindeer-image-9" },
-        { src: "assets/img/reindeer-antler-bowl/reindeer-image-10.jpg", alt: "reindeer-image-10" },
+        { src: "assets/img/reindeer-antler-bowl/reindeer-image-2.JPG", alt: "reindeer-image-2" },
+        { src: "assets/img/reindeer-antler-bowl/reindeer-image-3.JPG", alt: "reindeer-image-3" },
+        { src: "assets/img/reindeer-antler-bowl/reindeer-image-4.JPG", alt: "reindeer-image-4" },
+        { src: "assets/img/reindeer-antler-bowl/reindeer-image-5.JPG", alt: "reindeer-image-5" },
+        { src: "assets/img/reindeer-antler-bowl/reindeer-image-6.JPG", alt: "reindeer-image-6" },
+        { src: "assets/img/reindeer-antler-bowl/reindeer-image-7.JPG", alt: "reindeer-image-7" },
+        { src: "assets/img/reindeer-antler-bowl/reindeer-image-8.JPG", alt: "reindeer-image-8" },
+        { src: "assets/img/reindeer-antler-bowl/reindeer-image-9.JPG", alt: "reindeer-image-9" },
+        { src: "assets/img/reindeer-antler-bowl/reindeer-image-10.JPG", alt: "reindeer-image-10" },
         //video
       ],
       highlights: [
@@ -827,11 +827,11 @@
       //soldOut: [["", ""]],
       images: [
         { src: "assets/img/elegant-reindeer-figure/elegant-reindeer-figure-1.JPG", alt: "elegant-reindeer-figure-1" },
-        { src: "assets/img/elegant-reindeer-figure/elegant-reindeer-figure-2.jpg", alt: "elegant-reindeer-figure-2" },
-        { src: "assets/img/elegant-reindeer-figure/elegant-reindeer-figure-3.jpg", alt: "elegant-reindeer-figure-3" },
-        { src: "assets/img/elegant-reindeer-figure/elegant-reindeer-figure-4.jpg", alt: "elegant-reindeer-figure-4" },
-        { src: "assets/img/elegant-reindeer-figure/elegant-reindeer-figure-5.jpg", alt: "elegant-reindeer-figure-5" },
-        { src: "assets/img/elegant-reindeer-figure/elegant-reindeer-figure-6.jpg", alt: "elegant-reindeer-figure-6" },
+        { src: "assets/img/elegant-reindeer-figure/elegant-reindeer-figure-2.JPG", alt: "elegant-reindeer-figure-2" },
+        { src: "assets/img/elegant-reindeer-figure/elegant-reindeer-figure-3.JPG", alt: "elegant-reindeer-figure-3" },
+        { src: "assets/img/elegant-reindeer-figure/elegant-reindeer-figure-4.JPG", alt: "elegant-reindeer-figure-4" },
+        { src: "assets/img/elegant-reindeer-figure/elegant-reindeer-figure-5.JPG", alt: "elegant-reindeer-figure-5" },
+        { src: "assets/img/elegant-reindeer-figure/elegant-reindeer-figure-6.JPG", alt: "elegant-reindeer-figure-6" },
         //video
       ],
       highlights: [
