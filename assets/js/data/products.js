@@ -82,7 +82,11 @@
   const COLOR_BLUE = { label: "Blue", hex: "#2fd4fd"};
   const COLOR_GREEN = { label: "Green", hex: "#5ffd2f"};
   const COLOR_PURPLE = { label: "Purple", hex: "#bc2ffd"};
-  const COLOR_PINK = { label: "Pink", hex: "#ff80ff" }
+  const COLOR_PINK = { label: "Pink", hex: "#ff80ff" };
+  const COLOR_BIEGE = { label: "Biege", hex: "#ECE7DD" };
+  const COLOR_BLACK = { label: "Black", hex: "#000000" };
+  const COLOR_WHITE = { label: "White", hex: "#FFFFFF" };
+  const COLOR_GREY = { label: "Grey", hex: "#A0A0A0" };
 
   const colour = (values) => ({
     name: "Colour",
@@ -112,7 +116,7 @@
       rating: 4.9,
       reviewCount: 128,
       stock: 14,
-      featured: true,
+      featured: false,
       badge: "Best seller",
       short: "A faceted, self-watering planter that keeps herbs happy and windowsills tidy.",
       description: [
@@ -183,7 +187,7 @@
       rating: 4.8,
       reviewCount: 86,
       stock: 9,
-      featured: true,
+      featured: false,
       badge: "New",
       short: "One continuous spiral, printed tall and thin. Holds dried stems and single branches.",
       description: [
@@ -249,7 +253,7 @@
       rating: 4.9,
       reviewCount: 64,
       stock: 7,
-      featured: true,
+      featured: false,
       badge: "Studio pick",
       short: "A riser that tucks under your monitor and lifts the keyboard to a cleaner line.",
       description: [
@@ -317,7 +321,7 @@
       rating: 4.7,
       reviewCount: 212,
       stock: 40,
-      featured: true,
+      featured: false,
       badge: "6-pack",
       short: "Six springy TPU clips that hold cables where you want them, without adhesive residue.",
       description: [
@@ -379,7 +383,7 @@
       rating: 4.8,
       reviewCount: 94,
       stock: 11,
-      featured: true,
+      featured: false,
       badge: "Universal",
       short: "A weighted cradle that stands your controller upright and keeps the charging port in reach.",
       description: [
@@ -582,7 +586,7 @@
       rating: 4.9,
       reviewCount: 119,
       stock: 8,
-      featured: true,
+      featured: false,
       badge: "Glows warm",
       short: "A 15 cm lithophane moon on a wooden base. USB-C, dimmable, warm white.",
       description: [
@@ -695,7 +699,7 @@
         ["Weight", "8 g"]
       ],
       care: "Wipe with a damp cloth or wash with water. Do not put it in the dishwasher — heat above 55 °C will soften PLA.",
-      related: ["hexa-planter", "ripple-vase", "tidy-clips"],
+      related: ["reindeer-antler-bowl", "hexa-planter", "ripple-vase", "tidy-clips"],
       reviews: [
         {
           name: "Rafael D.",
@@ -726,6 +730,138 @@
           body: "One for the living room, one for the desk. Looks much better than a controller lying on the shelf.",
         },
       ],
+    },
+    {
+      slug: "reindeer-antler-bowl",
+      title: "Reindeer Antler Bowl",
+      category: "Gifts",
+      price: 14.99,
+      compareAt: null,
+      rating: 0,
+      reviewCount: null,
+      stock: 1,
+      featured: true,
+      badge: "New",
+      short: "A modern holiday candy bowl featuring a clean, sculptural pair of reindeer antlers rising from the back of a smooth, rounded dish.",
+      description: [
+        "The minimalist silhouette blends festive charm with contemporary design, making it ideal for holding wrapped candies, ornaments, or small seasonal décor.",
+        "The antlers add height and visual interest while keeping the overall form print-friendly and sturdy.",
+      ],
+      options: [
+        colour([
+          { ...COLOR_BIEGE, price: 0 },
+          { ...COLOR_GREEN, price: 0 },
+          { ...COLOR_WHITE, price: 0 },
+          { ...COLOR_BLACK, price: 0 },
+          { ...COLOR_GREY, price: 0 },
+        ]),
+      ],
+      //soldOut: [["", ""]],
+      images: [
+        { src: "assets/img/reindeer-antler-bowl/reindeer-image-1.JPG", alt: "reindeer-image-1" },
+        { src: "assets/img/reindeer-antler-bowl/reindeer-image-2.jpg", alt: "reindeer-image-2" },
+        { src: "assets/img/reindeer-antler-bowl/reindeer-image-3.jpg", alt: "reindeer-image-3" },
+        { src: "assets/img/reindeer-antler-bowl/reindeer-image-4.jpg", alt: "reindeer-image-4" },
+        { src: "assets/img/reindeer-antler-bowl/reindeer-image-5.jpg", alt: "reindeer-image-5" },
+        { src: "assets/img/reindeer-antler-bowl/reindeer-image-6.jpg", alt: "reindeer-image-6" },
+        { src: "assets/img/reindeer-antler-bowl/reindeer-image-7.jpg", alt: "reindeer-image-7" },
+        { src: "assets/img/reindeer-antler-bowl/reindeer-image-8.jpg", alt: "reindeer-image-8" },
+        { src: "assets/img/reindeer-antler-bowl/reindeer-image-9.jpg", alt: "reindeer-image-9" },
+        { src: "assets/img/reindeer-antler-bowl/reindeer-image-10.jpg", alt: "reindeer-image-10" },
+        //video
+      ],
+      highlights: [
+        "Minimalist silhouette blends festive charm with contemporary design",
+        "Ideal for holding wrapped candies, ornaments, or small seasonal décor",
+      ],
+      specs: [
+        ["Material", "PLA (plant-based)"],
+        ["Layer height", "0.2 mm"],
+        ["Wall count", "3 perimeters"],
+        ["Weight", "8 g"]
+      ],
+      care: "Wipe with a damp cloth or wash with water. Do not put it in the dishwasher — heat above 55 °C will soften PLA.",
+      related: ["paw-dog-id-tag",],
+      // reviews: [
+      //   {
+      //     name: "",
+      //     rating: ,
+      //     date: "",
+      //     title: "",
+      //     body: "",
+      //   },
+      //   {
+      //     name: "",
+      //     rating: ,
+      //     date: "",
+      //     title: "",
+      //     body: "",
+      //   },
+      // ],
+    },
+    {
+      slug: "elegant-reindeer-figure",
+      title: "Elegant Reindeer Figure",
+      category: "Home",
+      price: 19.99,
+      compareAt: null,
+      rating: 0,
+      reviewCount: null,
+      stock: 1,
+      featured: true,
+      badge: "New",
+      short: "An elegant reindeer with an impressive antler and a modern slightly stylized design language.",
+      description: [
+        "The clean surfaces of the body combine with the natural silhouette of the deer making the model a beautiful decoration for all year round, especially the large widely branched antler creates an eye-catching impressive focal point.",
+        "The figure works wonderfully as forest, autumn or winter decoration.",
+      ],
+      options: [
+        colour([
+          { ...COLOR_BIEGE, price: 0 },
+          { ...COLOR_GREEN, price: 0 },
+          { ...COLOR_WHITE, price: 0 },
+          { ...COLOR_BLACK, price: 0 },
+          { ...COLOR_GREY, price: 0 },
+        ]),
+      ],
+      //soldOut: [["", ""]],
+      images: [
+        { src: "assets/img/elegant-reindeer-figure/elegant-reindeer-figure-1.JPG", alt: "elegant-reindeer-figure-1" },
+        { src: "assets/img/elegant-reindeer-figure/elegant-reindeer-figure-2.jpg", alt: "elegant-reindeer-figure-2" },
+        { src: "assets/img/elegant-reindeer-figure/elegant-reindeer-figure-3.jpg", alt: "elegant-reindeer-figure-3" },
+        { src: "assets/img/elegant-reindeer-figure/elegant-reindeer-figure-4.jpg", alt: "elegant-reindeer-figure-4" },
+        { src: "assets/img/elegant-reindeer-figure/elegant-reindeer-figure-5.jpg", alt: "elegant-reindeer-figure-5" },
+        { src: "assets/img/elegant-reindeer-figure/elegant-reindeer-figure-6.jpg", alt: "elegant-reindeer-figure-6" },
+        //video
+      ],
+      highlights: [
+        "Perfect for Autumn or Winter season decoration.",
+        "Ideal as a gift, decoration, or everyday helper.",
+      ],
+      specs: [
+        ["Material", "PLA (plant-based)"],
+        ["Layer height", "0.2 mm"],
+        ["Wall count", "3 perimeters"],
+        ["Weight", "8 g"]
+      ],
+      care: "Wipe with a damp cloth or wash with water. Do not put it in the dishwasher — heat above 55 °C will soften PLA.",
+      related: ["reindeer-antler-bowl", "paw-dog-id-tag",],
+      // reviews: [
+      //   {
+      //     name: "",
+      //     rating: ,
+      //     date: "",
+      //     title: "",
+      //     body: "",
+      //   },
+      //   {
+      //     name: "",
+      //     rating: ,
+      //     date: "",
+      //     title: "",
+      //     body: "",
+      //   },
+      // ],
     },
   ];
 

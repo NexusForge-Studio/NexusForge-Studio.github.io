@@ -30,7 +30,8 @@
 
 .pdp-gallery__main {
   position: relative;
-  aspect-ratio: 4 / 5;
+  /* aspect-ratio: 4 / 5; */
+  aspect-ratio: 6 / 5;
   border: 1px solid var(--line);
   border-radius: var(--radius-xl);
   overflow: hidden;
@@ -90,7 +91,8 @@
 
 .pdp-gallery__thumb {
   position: relative;
-  aspect-ratio: 4 / 5;
+  /* aspect-ratio: 4 / 5; */
+  aspect-ratio: 6 / 5;
   padding: 0;
   border: 1px solid transparent;
   border-radius: var(--radius-sm);
@@ -453,6 +455,7 @@
   max-height: 100%;
   object-fit: contain;
   border-radius: var(--radius-md);
+  aspect-ratio: 6 / 4;
 }
 
 .lightbox__nav {
