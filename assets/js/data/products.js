@@ -1,5 +1,5 @@
 /* =====================================================
-   NexusForge Studio — Product catalogue
+   NexusForge Studio â Product catalogue
    This is the single source of truth for the storefront.
    Add a product here and it appears everywhere.
 
@@ -132,9 +132,9 @@
           { ...COLOR_LIME, price: 2 },
         ]),
         size([
-          { label: "Small · 12 cm", value: "small", price: 0 },
-          { label: "Medium · 16 cm", value: "medium", price: 6 },
-          { label: "Large · 20 cm", value: "large", price: 12 },
+          { label: "Small Â· 12 cm", value: "small", price: 0 },
+          { label: "Medium Â· 16 cm", value: "medium", price: 6 },
+          { label: "Large Â· 20 cm", value: "large", price: 12 },
         ]),
       ],
       soldOut: [
@@ -159,7 +159,7 @@
         ["Weight", "310 g"],
         ["Reservoir", "180 ml"],
       ],
-      care: "Wipe with a damp cloth. Do not put it in the dishwasher — heat above 55 °C will soften PLA.",
+      care: "Wipe with a damp cloth. Do not put it in the dishwasher â heat above 55 Â°C will soften PLA.",
       related: ["ripple-vase", "dune-hooks", "moon-lamp"],
       reviews: [
         {
@@ -202,11 +202,13 @@
           { ...COLOR_INK, price: 2 },
         ]),
         size([
-          { label: "Slim · 22 cm", value: "slim", price: 0 },
-          { label: "Tall · 28 cm", value: "tall", price: 8 },
+          { label: "Slim Â· 22 cm", value: "slim", price: 0 },
+          { label: "Tall Â· 28 cm", value: "tall", price: 8 },
         ]),
       ],
-      soldOut: [["Bone", "Tall"]],
+      soldOut: [
+        ["Bone", "Tall"],
+      ],
       images: [
         { src: "assets/img/vase-ripple.svg", alt: "Sage Ripple Vase with a single stem" },
         { src: "assets/img/detail-layers.svg", alt: "Macro view of printed layer lines" },
@@ -344,14 +346,14 @@
       ],
       highlights: [
         "6 clips + 2 spare adhesive pads",
-        "Fits cables from 3–7 mm",
+        "Fits cables from 3â7 mm",
         "Flexible TPU, no sharp edges",
         "Peels off without residue",
       ],
       specs: [
         ["Material", "TPU (flexible)"],
         ["Layer height", "0.16 mm"],
-        ["Clip size", "28 × 16 × 14 mm"],
+        ["Clip size", "28 Ã 16 Ã 14 mm"],
         ["Pack", "6 clips"],
         ["Adhesive", "3M low-tack"],
       ],
@@ -419,11 +421,11 @@
       specs: [
         ["Material", "PLA+ (plant-based)"],
         ["Layer height", "0.2 mm"],
-        ["Footprint", "16 × 12 cm"],
+        ["Footprint", "16 Ã 12 cm"],
         ["Weight", "420 g"],
         ["Base", "Silicone pads"],
       ],
-      care: "Wipe with a dry cloth. Avoid leaving it in a hot car — PLA softens in strong heat.",
+      care: "Wipe with a dry cloth. Avoid leaving it in a hot car â PLA softens in strong heat.",
       related: ["tidy-clips", "arc-shelf", "moon-lamp"],
       reviews: [
         {
@@ -466,8 +468,8 @@
           { ...COLOR_SAGE, price: 0 },
         ]),
         size([
-          { label: "Desk · 15 cm", value: "desk", price: 0 },
-          { label: "Shelf · 22 cm", value: "shelf", price: 10 },
+          { label: "Desk Â· 15 cm", value: "desk", price: 0 },
+          { label: "Shelf Â· 22 cm", value: "shelf", price: 10 },
         ]),
       ],
       soldOut: [
@@ -539,7 +541,9 @@
           { label: "Screw mount", value: "screw", price: 0 },
         ]),
       ],
-      soldOut: [["Ink", "Adhesive"]],
+      soldOut: [
+        ["Ink", "Adhesive"],
+      ],
       images: [
         { src: "assets/img/hooks-dune.svg", alt: "Three terracotta Dune wall hooks holding a tote and keys" },
         { src: "assets/img/detail-layers.svg", alt: "Macro view of printed layer lines" },
@@ -590,7 +594,7 @@
       badge: "Glows warm",
       short: "A 15 cm lithophane moon on a wooden base. USB-C, dimmable, warm white.",
       description: [
-        "The Moon Lamp is printed as a thin lithophane shell, so the surface glows with the moon's texture when the warm LED inside is on. In daylight it reads as a pale, matte sphere — at night it becomes the softest light in the room.",
+        "The Moon Lamp is printed as a thin lithophane shell, so the surface glows with the moon's texture when the warm LED inside is on. In daylight it reads as a pale, matte sphere â at night it becomes the softest light in the room.",
         "The base is printed in a wood-fibre filament and holds a USB-C dimmer. It comes with a warm white bulb already fitted and a braided cable in the box.",
       ],
       options: [
@@ -603,7 +607,9 @@
           { label: "20 cm", value: "20", price: 14 },
         ]),
       ],
-      soldOut: [["Amber", "20"]],
+      soldOut: [
+        ["Amber", "20"],
+      ],
       images: [
         { src: "assets/img/moon-lamp.svg", alt: "Glowing Moon Lamp on a wooden base" },
         { src: "assets/img/detail-layers.svg", alt: "Macro view of printed layer lines" },
@@ -658,12 +664,6 @@
         "3D text on the front with the pet's name and its owner's name and phone number on the back.",
       ],
       options: [
-        // colour([
-        //   { label: "Red", value: "red", price: 4.99 },
-        //   { label: "Blue", value: "blue", price: 4.99 },
-        //   { label: "Green", value: "green", price: 4.99 },
-        //   { label: "Purple", value: "purple", price: 4.99 },
-        // ]),
         colour([
           { ...COLOR_RED, price: 0 },
           { ...COLOR_BLUE, price: 0 },
@@ -672,11 +672,8 @@
           { ...COLOR_PINK, price: 0 },
         ]),
       ],
-      soldOut: [["Pink",]],
-      personalization: [
-        { id: "petName", required: true, maxLength: 5 },
-        { id: "ownerName", required: true, maxLength: 7 },
-        { id: "ownerPhone", required: true, maxLength: 13, type: "tel", autocomplete: "tel", inputMode: "numeric", pattern: "numbers" },
+      soldOut: [
+        ["Pink"],
       ],
       images: [
         { src: "assets/img/PawDogIDTag_1.jpeg", alt: "Red Paw Dog ID Tag" },
@@ -696,9 +693,9 @@
         ["Material", "PLA (plant-based)"],
         ["Layer height", "0.2 mm"],
         ["Wall count", "3 perimeters"],
-        ["Weight", "8 g"]
+        ["Weight", "8 g"],
       ],
-      care: "Wipe with a damp cloth or wash with water. Do not put it in the dishwasher — heat above 55 °C will soften PLA.",
+      care: "Wipe with a damp cloth or wash with water. Do not put it in the dishwasher â heat above 55 Â°C will soften PLA.",
       related: ["reindeer-antler-bowl", "hexa-planter", "ripple-vase", "tidy-clips"],
       reviews: [
         {
@@ -730,6 +727,11 @@
           body: "One for the living room, one for the desk. Looks much better than a controller lying on the shelf.",
         },
       ],
+      personalization: [
+        { id: "petName", required: true, maxLength: 5 },
+        { id: "ownerName", required: true, maxLength: 7 },
+        { id: "ownerPhone", required: true, maxLength: 13, type: "tel", autocomplete: "tel", inputMode: "numeric", pattern: "numbers" },
+      ],
     },
     {
       slug: "reindeer-antler-bowl",
@@ -744,7 +746,7 @@
       badge: "New",
       short: "A modern holiday candy bowl featuring a clean, sculptural pair of reindeer antlers rising from the back of a smooth, rounded dish.",
       description: [
-        "The minimalist silhouette blends festive charm with contemporary design, making it ideal for holding wrapped candies, ornaments, or small seasonal décor.",
+        "The minimalist silhouette blends festive charm with contemporary design, making it ideal for holding wrapped candies, ornaments, or small seasonal dÃ©cor.",
         "The antlers add height and visual interest while keeping the overall form print-friendly and sturdy.",
       ],
       options: [
@@ -756,7 +758,6 @@
           { ...COLOR_GREY, price: 0 },
         ]),
       ],
-      //soldOut: [["", ""]],
       images: [
         { src: "assets/img/reindeer-antler-bowl/reindeer-image-1.JPG", alt: "reindeer-image-1" },
         { src: "assets/img/reindeer-antler-bowl/reindeer-image-2.JPG", alt: "reindeer-image-2" },
@@ -768,36 +769,19 @@
         { src: "assets/img/reindeer-antler-bowl/reindeer-image-8.JPG", alt: "reindeer-image-8" },
         { src: "assets/img/reindeer-antler-bowl/reindeer-image-9.JPG", alt: "reindeer-image-9" },
         { src: "assets/img/reindeer-antler-bowl/reindeer-image-10.JPG", alt: "reindeer-image-10" },
-        //video
       ],
       highlights: [
         "Minimalist silhouette blends festive charm with contemporary design",
-        "Ideal for holding wrapped candies, ornaments, or small seasonal décor",
+        "Ideal for holding wrapped candies, ornaments, or small seasonal dÃ©cor",
       ],
       specs: [
         ["Material", "PLA (plant-based)"],
         ["Layer height", "0.2 mm"],
         ["Wall count", "3 perimeters"],
-        ["Weight", "8 g"]
+        ["Weight", "8 g"],
       ],
-      care: "Wipe with a damp cloth or wash with water. Do not put it in the dishwasher — heat above 55 °C will soften PLA.",
-      related: ["paw-dog-id-tag",],
-      // reviews: [
-      //   {
-      //     name: "",
-      //     rating: ,
-      //     date: "",
-      //     title: "",
-      //     body: "",
-      //   },
-      //   {
-      //     name: "",
-      //     rating: ,
-      //     date: "",
-      //     title: "",
-      //     body: "",
-      //   },
-      // ],
+      care: "Wipe with a damp cloth or wash with water. Do not put it in the dishwasher â heat above 55 Â°C will soften PLA.",
+      related: ["paw-dog-id-tag"],
     },
     {
       slug: "elegant-reindeer-figure",
@@ -824,7 +808,6 @@
           { ...COLOR_GREY, price: 0 },
         ]),
       ],
-      //soldOut: [["", ""]],
       images: [
         { src: "assets/img/elegant-reindeer-figure/elegant-reindeer-figure-1.JPG", alt: "elegant-reindeer-figure-1" },
         { src: "assets/img/elegant-reindeer-figure/elegant-reindeer-figure-2.JPG", alt: "elegant-reindeer-figure-2" },
@@ -832,7 +815,6 @@
         { src: "assets/img/elegant-reindeer-figure/elegant-reindeer-figure-4.JPG", alt: "elegant-reindeer-figure-4" },
         { src: "assets/img/elegant-reindeer-figure/elegant-reindeer-figure-5.JPG", alt: "elegant-reindeer-figure-5" },
         { src: "assets/img/elegant-reindeer-figure/elegant-reindeer-figure-6.JPG", alt: "elegant-reindeer-figure-6" },
-        //video
       ],
       highlights: [
         "Perfect for Autumn or Winter season decoration.",
@@ -842,27 +824,11 @@
         ["Material", "PLA (plant-based)"],
         ["Layer height", "0.2 mm"],
         ["Wall count", "3 perimeters"],
-        ["Weight", "8 g"]
+        ["Weight", "15 g"],
       ],
-      care: "Wipe with a damp cloth or wash with water. Do not put it in the dishwasher — heat above 55 °C will soften PLA.",
-      related: ["reindeer-antler-bowl", "paw-dog-id-tag",],
-      // reviews: [
-      //   {
-      //     name: "",
-      //     rating: ,
-      //     date: "",
-      //     title: "",
-      //     body: "",
-      //   },
-      //   {
-      //     name: "",
-      //     rating: ,
-      //     date: "",
-      //     title: "",
-      //     body: "",
-      //   },
-      // ],
-    },
+      care: "Wipe with a damp cloth or wash with water. Do not put it in the dishwasher â heat above 55 Â°C will soften PLA.",
+      related: ["reindeer-antler-bowl", "paw-dog-id-tag"],
+    }
   ];
 
   /* Derived helpers -------------------------------------- */
