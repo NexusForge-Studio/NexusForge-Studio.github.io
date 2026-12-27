@@ -206,7 +206,9 @@
           { label: "Tall · 28 cm", value: "tall", price: 8 },
         ]),
       ],
-      soldOut: [["Bone", "Tall"]],
+      soldOut: [
+        ["Bone", "Tall"],
+      ],
       images: [
         { src: "assets/img/vase-ripple.svg", alt: "Sage Ripple Vase with a single stem" },
         { src: "assets/img/detail-layers.svg", alt: "Macro view of printed layer lines" },
@@ -539,7 +541,9 @@
           { label: "Screw mount", value: "screw", price: 0 },
         ]),
       ],
-      soldOut: [["Ink", "Adhesive"]],
+      soldOut: [
+        ["Ink", "Adhesive"],
+      ],
       images: [
         { src: "assets/img/hooks-dune.svg", alt: "Three terracotta Dune wall hooks holding a tote and keys" },
         { src: "assets/img/detail-layers.svg", alt: "Macro view of printed layer lines" },
@@ -603,7 +607,9 @@
           { label: "20 cm", value: "20", price: 14 },
         ]),
       ],
-      soldOut: [["Amber", "20"]],
+      soldOut: [
+        ["Amber", "20"],
+      ],
       images: [
         { src: "assets/img/moon-lamp.svg", alt: "Glowing Moon Lamp on a wooden base" },
         { src: "assets/img/detail-layers.svg", alt: "Macro view of printed layer lines" },
@@ -658,12 +664,6 @@
         "3D text on the front with the pet's name and its owner's name and phone number on the back.",
       ],
       options: [
-        // colour([
-        //   { label: "Red", value: "red", price: 4.99 },
-        //   { label: "Blue", value: "blue", price: 4.99 },
-        //   { label: "Green", value: "green", price: 4.99 },
-        //   { label: "Purple", value: "purple", price: 4.99 },
-        // ]),
         colour([
           { ...COLOR_RED, price: 0 },
           { ...COLOR_BLUE, price: 0 },
@@ -672,11 +672,8 @@
           { ...COLOR_PINK, price: 0 },
         ]),
       ],
-      soldOut: [["Pink",]],
-      personalization: [
-        { id: "petName", required: true, maxLength: 5 },
-        { id: "ownerName", required: true, maxLength: 7 },
-        { id: "ownerPhone", required: true, maxLength: 13, type: "tel", autocomplete: "tel", inputMode: "numeric", pattern: "numbers" },
+      soldOut: [
+        ["Pink"],
       ],
       images: [
         { src: "assets/img/PawDogIDTag_1.jpeg", alt: "Red Paw Dog ID Tag" },
@@ -696,7 +693,7 @@
         ["Material", "PLA (plant-based)"],
         ["Layer height", "0.2 mm"],
         ["Wall count", "3 perimeters"],
-        ["Weight", "8 g"]
+        ["Weight", "8 g"],
       ],
       care: "Wipe with a damp cloth or wash with water. Do not put it in the dishwasher — heat above 55 °C will soften PLA.",
       related: ["reindeer-antler-bowl", "hexa-planter", "ripple-vase", "tidy-clips"],
@@ -730,6 +727,11 @@
           body: "One for the living room, one for the desk. Looks much better than a controller lying on the shelf.",
         },
       ],
+      personalization: [
+        { id: "petName", required: true, maxLength: 5 },
+        { id: "ownerName", required: true, maxLength: 7 },
+        { id: "ownerPhone", required: true, maxLength: 13, type: "tel", autocomplete: "tel", inputMode: "numeric", pattern: "numbers" },
+      ],
     },
     {
       slug: "reindeer-antler-bowl",
@@ -756,7 +758,6 @@
           { ...COLOR_GREY, price: 0 },
         ]),
       ],
-      //soldOut: [["", ""]],
       images: [
         { src: "assets/img/reindeer-antler-bowl/reindeer-image-1.JPG", alt: "reindeer-image-1" },
         { src: "assets/img/reindeer-antler-bowl/reindeer-image-2.JPG", alt: "reindeer-image-2" },
@@ -768,7 +769,6 @@
         { src: "assets/img/reindeer-antler-bowl/reindeer-image-8.JPG", alt: "reindeer-image-8" },
         { src: "assets/img/reindeer-antler-bowl/reindeer-image-9.JPG", alt: "reindeer-image-9" },
         { src: "assets/img/reindeer-antler-bowl/reindeer-image-10.JPG", alt: "reindeer-image-10" },
-        //video
       ],
       highlights: [
         "Minimalist silhouette blends festive charm with contemporary design",
@@ -778,26 +778,10 @@
         ["Material", "PLA (plant-based)"],
         ["Layer height", "0.2 mm"],
         ["Wall count", "3 perimeters"],
-        ["Weight", "8 g"]
+        ["Weight", "8 g"],
       ],
       care: "Wipe with a damp cloth or wash with water. Do not put it in the dishwasher — heat above 55 °C will soften PLA.",
-      related: ["paw-dog-id-tag",],
-      // reviews: [
-      //   {
-      //     name: "",
-      //     rating: ,
-      //     date: "",
-      //     title: "",
-      //     body: "",
-      //   },
-      //   {
-      //     name: "",
-      //     rating: ,
-      //     date: "",
-      //     title: "",
-      //     body: "",
-      //   },
-      // ],
+      related: ["paw-dog-id-tag"],
     },
     {
       slug: "elegant-reindeer-figure",
@@ -824,7 +808,6 @@
           { ...COLOR_GREY, price: 0 },
         ]),
       ],
-      //soldOut: [["", ""]],
       images: [
         { src: "assets/img/elegant-reindeer-figure/elegant-reindeer-figure-1.JPG", alt: "elegant-reindeer-figure-1" },
         { src: "assets/img/elegant-reindeer-figure/elegant-reindeer-figure-2.JPG", alt: "elegant-reindeer-figure-2" },
@@ -832,7 +815,6 @@
         { src: "assets/img/elegant-reindeer-figure/elegant-reindeer-figure-4.JPG", alt: "elegant-reindeer-figure-4" },
         { src: "assets/img/elegant-reindeer-figure/elegant-reindeer-figure-5.JPG", alt: "elegant-reindeer-figure-5" },
         { src: "assets/img/elegant-reindeer-figure/elegant-reindeer-figure-6.JPG", alt: "elegant-reindeer-figure-6" },
-        //video
       ],
       highlights: [
         "Perfect for Autumn or Winter season decoration.",
@@ -842,27 +824,11 @@
         ["Material", "PLA (plant-based)"],
         ["Layer height", "0.2 mm"],
         ["Wall count", "3 perimeters"],
-        ["Weight", "8 g"]
+        ["Weight", "15 g"],
       ],
       care: "Wipe with a damp cloth or wash with water. Do not put it in the dishwasher — heat above 55 °C will soften PLA.",
-      related: ["reindeer-antler-bowl", "paw-dog-id-tag",],
-      // reviews: [
-      //   {
-      //     name: "",
-      //     rating: ,
-      //     date: "",
-      //     title: "",
-      //     body: "",
-      //   },
-      //   {
-      //     name: "",
-      //     rating: ,
-      //     date: "",
-      //     title: "",
-      //     body: "",
-      //   },
-      // ],
-    },
+      related: ["reindeer-antler-bowl", "paw-dog-id-tag"],
+    }
   ];
 
   /* Derived helpers -------------------------------------- */
