@@ -809,12 +809,12 @@
         ]),
       ],
       images: [
-        { src: "assets/img/elegant-reindeer-figure/elegant-reindeer-figure-1.JPG", alt: "elegant-reindeer-figure-1" },
-        { src: "assets/img/elegant-reindeer-figure/elegant-reindeer-figure-2.JPG", alt: "elegant-reindeer-figure-2" },
-        { src: "assets/img/elegant-reindeer-figure/elegant-reindeer-figure-3.JPG", alt: "elegant-reindeer-figure-3" },
-        { src: "assets/img/elegant-reindeer-figure/elegant-reindeer-figure-4.JPG", alt: "elegant-reindeer-figure-4" },
-        { src: "assets/img/elegant-reindeer-figure/elegant-reindeer-figure-5.JPG", alt: "elegant-reindeer-figure-5" },
-        { src: "assets/img/elegant-reindeer-figure/elegant-reindeer-figure-6.JPG", alt: "elegant-reindeer-figure-6" },
+        { src: "https://ik.imagekit.io/nexusforgestudio/elegant-reindeer-figure/elegant-reindeer-figure-1.webp?updatedAt=1798501893129&ik-s=a91b86ff416997114c7d3646bb993fed2df8ffa0", alt: "elegant-reindeer-figure-1" },
+        { src: "https://ik.imagekit.io/nexusforgestudio/elegant-reindeer-figure/elegant-reindeer-figure-2.webp?updatedAt=1798501893151&ik-s=074a7674e632b85108fb83eb4f013ddc77c1fb7c", alt: "elegant-reindeer-figure-2" },
+        { src: "https://ik.imagekit.io/nexusforgestudio/elegant-reindeer-figure/elegant-reindeer-figure-3.webp?updatedAt=1798501893124&ik-s=3d96f0bdfd926a4124f2df0778771619e59cf814", alt: "elegant-reindeer-figure-3" },
+        { src: "https://ik.imagekit.io/nexusforgestudio/elegant-reindeer-figure/elegant-reindeer-figure-4.webp?updatedAt=1798501893171&ik-s=0e77f179e052fa809a5c245c0bfdab9e2b016514", alt: "elegant-reindeer-figure-4" },
+        { src: "https://ik.imagekit.io/nexusforgestudio/elegant-reindeer-figure/elegant-reindeer-figure-5.webp?updatedAt=1798501893198&ik-s=7b8bcdb64dc39cc7bbb15027f3e8aa44ccba8cb9", alt: "elegant-reindeer-figure-5" },
+        { src: "https://ik.imagekit.io/nexusforgestudio/elegant-reindeer-figure/elegant-reindeer-figure-6.webp?updatedAt=1798501893153&ik-s=2229b0adfb52d4e9af56045450b059fc37ee6b27", alt: "elegant-reindeer-figure-6" },
       ],
       highlights: [
         "Perfect for Autumn or Winter season decoration.",
