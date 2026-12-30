@@ -49,7 +49,7 @@
         <div class="product-card__body">
           <div class="product-card__kicker">
             <span>${esc(i18n() ? i18n().categoryLabel(product.category) : product.category)}</span>
-            <span>${product.rating.toFixed(1)} / 5</span>
+            ${product.rating ? `<span>${product.rating.toFixed(1)} / 5</span>` : "" }
           </div>
           <div class="product-card__title-row">
             <h3 class="product-card__title">
