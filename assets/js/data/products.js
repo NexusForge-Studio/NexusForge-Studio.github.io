@@ -847,7 +847,6 @@
         "Whether presented as a commemorative award or displayed as statement decor, it bridges traditional trophy symbolism with contemporary fabrication.",
       ],
       options: [
-,
         colour([
           { ...COLOR_BLACK, price: 0 },
         ]),
@@ -902,7 +901,6 @@
         "Whether you are a collector of wildlife figures, a fan of gothic and edgy decor, or looking for a standout gift for a Scorpio zodiac enthusiast, this figurine is sure to spark conversation. It blends effortlessly into minimalist, industrial, or nature-inspired interiors, offering a touch of wild elegance to your home or workspace.",
       ],
       options: [
-,
         colour([
           { ...COLOR_BLACK, price: 0 },
         ]),
