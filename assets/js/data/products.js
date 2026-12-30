@@ -824,7 +824,7 @@
         ["Material", "PLA (plant-based)"],
         ["Layer height", "0.2 mm"],
         ["Wall count", "3 perimeters"],
-        ["Weight", "15 g"],
+        ["Weight", "65 g"],
       ],
       care: "Wipe with a damp cloth or wash with water. Do not put it in the dishwasher — heat above 55 °C will soften PLA.",
       related: ["reindeer-antler-bowl", "paw-dog-id-tag"],
