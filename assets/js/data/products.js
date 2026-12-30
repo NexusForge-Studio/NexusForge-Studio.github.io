@@ -848,6 +848,9 @@
       ],
       options: [
 ,
+        colour([
+          { ...COLOR_BLACK, price: 0 },
+        ]),
       ],
       soldOut: [],
       images: [
@@ -900,6 +903,9 @@
       ],
       options: [
 ,
+        colour([
+          { ...COLOR_BLACK, price: 0 },
+        ]),
       ],
       soldOut: [],
       images: [
