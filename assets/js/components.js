@@ -71,7 +71,7 @@
   const rating = (product, options = {}) => `
     <span class="rating">
       <span class="rating__stars" aria-hidden="true">${LL.stars(product.rating)}</span>
-      <span>${product.rating.toFixed(1)}</span>
+      ${product.rating ? `<span>${product.rating.toFixed(1)}</span>` : ""}
       ${options.hideCount ? "" : `<span class="rating__count">(${product.reviewCount})</span>`}
     </span>
   `;
